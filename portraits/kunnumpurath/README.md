@@ -1,7 +1,7 @@
 # Kunnumpurath portrait crops
 
-120 portrait crops from 30 family photos. Filenames identify the PDF book page, source photo number and person number. Repeated appearances may show the same person.
+All 120 original crop images are preserved: 30 caption-matched crops have been renamed and moved to the repository root as `<memberId>.png`; 90 remain here with numbered filenames for review. The manifest links to both locations.
 
-Member identities are unassigned. Preserve all existing member photos; use a crop only for a missing member photo after confirming identity. No member profile or Supabase record has been changed by adding this folder.
+Preserve all existing member photos. Four of the retained crops correspond to already-photographed couples. Other unresolved crops require clearer names or individual positions. Matching is based on caption names and source family context, not face comparison. No Supabase records have been changed.
 
-Images preserve the original source pixels. Some faces have limited resolution. See manifest.json for crop coordinates, source filenames and quality notes.
+See `../../photo-imports/kunnumpurath-portraits/` for caption match details and pending reasons.

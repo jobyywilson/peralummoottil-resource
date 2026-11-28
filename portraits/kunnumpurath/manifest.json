@@ -2,7 +2,7 @@
   "source_directory": "Kunnumpurath family photos",
   "portrait_count": 120,
   "source_photo_count": 30,
-  "identities_assigned": false,
+  "identities_assigned": "30 caption-based name matches; remaining crops retained for review",
   "notes": "Portraits are crops of the original pixels. No facial reconstruction, retouching, background replacement or added image text. Numbering is by source photo, then row and left-to-right position. Quality varies with source resolution.",
   "portraits": [
     {
@@ -27,7 +27,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg"
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg",
+      "status": "existing_photo_preserved"
     },
     {
       "file": "KUN-p270-photo01-person02.png",
@@ -51,7 +52,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg"
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg",
+      "status": "existing_photo_preserved"
     },
     {
       "file": "KUN-p271-photo02-person01.png",
@@ -75,7 +77,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg"
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg",
+      "status": "existing_photo_preserved"
     },
     {
       "file": "KUN-p271-photo02-person02.png",
@@ -99,7 +102,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg"
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg",
+      "status": "existing_photo_preserved"
     },
     {
       "file": "KUN-p272-photo03-person01.png",
@@ -123,10 +127,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p272-photo03-person02.png",
+      "file": "../../7E-1.1.1.2.2.png",
       "source_photo_number": 3,
       "person_number": 2,
       "book_page": 272,
@@ -144,10 +149,12 @@
       ],
       "width": 414,
       "height": 459,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.1.1.2.2",
+      "person_name": "Abraham (Kunjootty)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Separate memorial panel named in the caption"
     },
     {
       "file": "KUN-p272-photo03-person03.png",
@@ -171,7 +178,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p272-photo03-person04.png",
@@ -195,7 +203,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person01.png",
@@ -219,7 +228,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person02.png",
@@ -243,7 +253,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person03.png",
@@ -267,7 +278,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person04.png",
@@ -291,7 +303,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person05.png",
@@ -315,7 +328,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person06.png",
@@ -339,7 +353,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person07.png",
@@ -363,7 +378,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p273-photo04-person08.png",
@@ -387,10 +403,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p274-photo05-person01.png",
+      "file": "../../7E-1.2.2.1.1.png",
       "source_photo_number": 5,
       "person_number": 1,
       "book_page": 274,
@@ -408,13 +425,15 @@
       ],
       "width": 146,
       "height": 166,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.1",
+      "person_name": "Chacko(George)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png"
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named couple panel: Chacko and Aleykutty"
     },
     {
-      "file": "KUN-p274-photo05-person02.png",
+      "file": "../../7E-1.2.2.1.1S.png",
       "source_photo_number": 5,
       "person_number": 2,
       "book_page": 274,
@@ -432,13 +451,15 @@
       ],
       "width": 170,
       "height": 193,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.1S",
+      "person_name": "Elikutty",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png"
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named couple panel; spouse-name spelling variant Elikutty"
     },
     {
-      "file": "KUN-p274-photo06-person01.png",
+      "file": "../../7E-1.2.2.1.2.png",
       "source_photo_number": 6,
       "person_number": 1,
       "book_page": 274,
@@ -456,13 +477,15 @@
       ],
       "width": 129,
       "height": 146,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.2",
+      "person_name": "Abraham(John)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png"
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Abraham and Susamma couple panel"
     },
     {
-      "file": "KUN-p274-photo06-person02.png",
+      "file": "../../7E-1.2.2.1.2S.png",
       "source_photo_number": 6,
       "person_number": 2,
       "book_page": 274,
@@ -480,13 +503,15 @@
       ],
       "width": 130,
       "height": 147,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.2S",
+      "person_name": "Susamma",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png"
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Abraham and Susamma couple panel"
     },
     {
-      "file": "KUN-p274-photo07-person01.png",
+      "file": "../../7E-1.2.2.1.3.png",
       "source_photo_number": 7,
       "person_number": 1,
       "book_page": 274,
@@ -504,10 +529,12 @@
       ],
       "width": 119,
       "height": 136,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.3",
+      "person_name": "Varghese(Achenkunju)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png"
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Name printed below this side of the couple panel"
     },
     {
       "file": "KUN-p274-photo07-person02.png",
@@ -531,10 +558,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png"
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p274-photo08-person01.png",
+      "file": "../../7E-1.2.2.1.4.png",
       "source_photo_number": 8,
       "person_number": 1,
       "book_page": 274,
@@ -552,13 +580,15 @@
       ],
       "width": 196,
       "height": 223,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.4",
+      "person_name": "Thomas(Thomachan)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png"
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Thomas and Susy couple panel"
     },
     {
-      "file": "KUN-p274-photo08-person02.png",
+      "file": "../../7E-1.2.2.1.4S.png",
       "source_photo_number": 8,
       "person_number": 2,
       "book_page": 274,
@@ -576,13 +606,15 @@
       ],
       "width": 195,
       "height": 229,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.4S",
+      "person_name": "Susy",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png"
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Thomas and Susy couple panel"
     },
     {
-      "file": "KUN-p274-photo09-person01.png",
+      "file": "../../6E-1.2.2.1.png",
       "source_photo_number": 9,
       "person_number": 1,
       "book_page": 274,
@@ -600,13 +632,15 @@
       ],
       "width": 188,
       "height": 214,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "6E-1.2.2.1",
+      "person_name": "Mathen",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png"
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Chacko Mathen and Rahel couple panel"
     },
     {
-      "file": "KUN-p274-photo09-person02.png",
+      "file": "../../6E-1.2.2.1S.png",
       "source_photo_number": 9,
       "person_number": 2,
       "book_page": 274,
@@ -624,13 +658,15 @@
       ],
       "width": 192,
       "height": 226,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "6E-1.2.2.1S",
+      "person_name": "Rahelemma",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png"
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named couple panel; Rahelemma spelling variant"
     },
     {
-      "file": "KUN-p274-photo10-person01.png",
+      "file": "../../7E-1.2.2.1.5S.png",
       "source_photo_number": 10,
       "person_number": 1,
       "book_page": 274,
@@ -648,13 +684,15 @@
       ],
       "width": 152,
       "height": 172,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.5S",
+      "person_name": "Maya Mathew",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png"
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Mathew and Maya couple panel"
     },
     {
-      "file": "KUN-p274-photo10-person02.png",
+      "file": "../../7E-1.2.2.1.5.png",
       "source_photo_number": 10,
       "person_number": 2,
       "book_page": 274,
@@ -672,10 +710,12 @@
       ],
       "width": 157,
       "height": 178,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-1.2.2.1.5",
+      "person_name": "Mathew",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png"
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Mathew and Maya couple panel"
     },
     {
       "file": "KUN-p274-photo11-person01.png",
@@ -699,7 +739,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png"
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p274-photo11-person02.png",
@@ -723,7 +764,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png"
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p274-photo12-person01.png",
@@ -747,7 +789,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png"
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p274-photo12-person02.png",
@@ -771,7 +814,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png"
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p274-photo13-person01.png",
@@ -795,7 +839,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png"
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p274-photo13-person02.png",
@@ -819,7 +864,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png"
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo14-person01.png",
@@ -845,7 +891,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo14-person02.png",
@@ -871,7 +918,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo14-person03.png",
@@ -897,7 +945,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo14-person04.png",
@@ -923,7 +972,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo14-person05.png",
@@ -949,7 +999,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo15-person01.png",
@@ -975,7 +1026,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo15-person02.png",
@@ -1001,7 +1053,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo15-person03.png",
@@ -1027,7 +1080,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p276-photo15-person04.png",
@@ -1053,10 +1107,11 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p278-photo16-person01.png",
+      "file": "../../9E-2.2.1.1.2.1.1.png",
       "source_photo_number": 16,
       "person_number": 1,
       "book_page": 278,
@@ -1074,13 +1129,15 @@
       ],
       "width": 122,
       "height": 139,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "9E-2.2.1.1.2.1.1",
+      "person_name": "Shibu Varghese",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption names the five people in left-to-right order; rightmost"
     },
     {
-      "file": "KUN-p278-photo16-person02.png",
+      "file": "../../9E-2.2.1.1.2.1.1S.png",
       "source_photo_number": 16,
       "person_number": 2,
       "book_page": 278,
@@ -1098,13 +1155,15 @@
       ],
       "width": 119,
       "height": 135,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "9E-2.2.1.1.2.1.1S",
+      "person_name": "Suja",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption left-to-right sequence; leftmost"
     },
     {
-      "file": "KUN-p278-photo16-person03.png",
+      "file": "../../10E-2.2.1.1.2.1.1.1.png",
       "source_photo_number": 16,
       "person_number": 3,
       "book_page": 278,
@@ -1122,15 +1181,17 @@
       ],
       "width": 107,
       "height": 122,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "10E-2.2.1.1.2.1.1.1",
+      "person_name": "ChristeenaShibu",
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption left-to-right sequence; second; Christeena spelling variant"
     },
     {
-      "file": "KUN-p278-photo16-person04.png",
+      "file": "../../8E-2.2.1.1.2.1S.png",
       "source_photo_number": 16,
       "person_number": 4,
       "book_page": 278,
@@ -1148,12 +1209,14 @@
       ],
       "width": 106,
       "height": 120,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.1.1.2.1S",
+      "person_name": "Elizabeth Varghese",
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption left-to-right sequence; centre"
     },
     {
       "file": "KUN-p278-photo16-person05.png",
@@ -1179,10 +1242,11 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p281-photo17-person01.png",
+      "file": "../../7E-2.2.2.1.4.png",
       "source_photo_number": 17,
       "person_number": 1,
       "book_page": 281,
@@ -1200,13 +1264,15 @@
       ],
       "width": 167,
       "height": 207,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.2.1.4",
+      "person_name": "Philip(Baby)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png"
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named K. V. Philip and Sosamma couple panel"
     },
     {
-      "file": "KUN-p281-photo17-person02.png",
+      "file": "../../7E-2.2.2.1.4S.png",
       "source_photo_number": 17,
       "person_number": 2,
       "book_page": 281,
@@ -1224,13 +1290,15 @@
       ],
       "width": 180,
       "height": 204,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.2.1.4S",
+      "person_name": "Sosamma",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png"
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named K. V. Philip and Sosamma couple panel"
     },
     {
-      "file": "KUN-p281-photo18-person01.png",
+      "file": "../../8E-2.2.2.1.4.1.png",
       "source_photo_number": 18,
       "person_number": 1,
       "book_page": 281,
@@ -1248,13 +1316,15 @@
       ],
       "width": 178,
       "height": 198,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.2.1.4.1",
+      "person_name": "Prasad K Philip",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named parents in the upper row of this family panel"
     },
     {
-      "file": "KUN-p281-photo18-person02.png",
+      "file": "../../8E-2.2.2.1.4.1S.png",
       "source_photo_number": 18,
       "person_number": 2,
       "book_page": 281,
@@ -1272,10 +1342,12 @@
       ],
       "width": 170,
       "height": 193,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.2.1.4.1S",
+      "person_name": "Lijo Jacob",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption wife Lijo; member Lijo Jacob in the same family"
     },
     {
       "file": "KUN-p281-photo18-person03.png",
@@ -1299,7 +1371,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p281-photo18-person04.png",
@@ -1323,10 +1396,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p281-photo19-person01.png",
+      "file": "../../8E-2.2.2.1.4.2.png",
       "source_photo_number": 19,
       "person_number": 1,
       "book_page": 281,
@@ -1344,13 +1418,15 @@
       ],
       "width": 181,
       "height": 205,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.2.1.4.2",
+      "person_name": "Pradeep K Philip",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named parents in this Pradeep family panel"
     },
     {
-      "file": "KUN-p281-photo19-person02.png",
+      "file": "../../8E-2.2.2.1.4.2S.png",
       "source_photo_number": 19,
       "person_number": 2,
       "book_page": 281,
@@ -1368,10 +1444,12 @@
       ],
       "width": 170,
       "height": 192,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.2.1.4.2S",
+      "person_name": "Liji A Chacko",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption wife Ligi A Chacko; Liji spelling variant"
     },
     {
       "file": "KUN-p281-photo19-person03.png",
@@ -1395,7 +1473,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p281-photo19-person04.png",
@@ -1419,7 +1498,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p281-photo20-person01.png",
@@ -1443,10 +1523,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p281-photo20-person02.png",
+      "file": "../../8E-2.2.2.1.4.3.png",
       "source_photo_number": 20,
       "person_number": 2,
       "book_page": 281,
@@ -1464,13 +1545,15 @@
       ],
       "width": 186,
       "height": 210,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "8E-2.2.2.1.4.3",
+      "person_name": "Pramod K Philip",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Pramod family panel; spelling variant"
     },
     {
-      "file": "KUN-p281-photo20-person03.png",
+      "file": "../../9E-2.2.2.1.4.3.1.png",
       "source_photo_number": 20,
       "person_number": 3,
       "book_page": 281,
@@ -1488,13 +1571,15 @@
       ],
       "width": 155,
       "height": 147,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "9E-2.2.2.1.4.3.1",
+      "person_name": "Ameya Sosa Pramod",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "The sole child named in this three-person panel"
     },
     {
-      "file": "KUN-p283-photo21-person01.png",
+      "file": "../../7E-2.2.2.2.5.png",
       "source_photo_number": 21,
       "person_number": 1,
       "book_page": 283,
@@ -1512,13 +1597,15 @@
       ],
       "width": 403,
       "height": 458,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.2.2.5",
+      "person_name": "K Abraham Thomas",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg"
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Pastor Abraham Thomas couple photograph caption and biography"
     },
     {
-      "file": "KUN-p283-photo21-person02.png",
+      "file": "../../7E-2.2.2.2.5S.png",
       "source_photo_number": 21,
       "person_number": 2,
       "book_page": 283,
@@ -1536,10 +1623,12 @@
       ],
       "width": 381,
       "height": 432,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.2.2.5S",
+      "person_name": "Sosamma",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg"
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Spouse named in the adjacent biography for this couple"
     },
     {
       "file": "KUN-p288-photo22-person01.png",
@@ -1563,7 +1652,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p288-photo22-person02.png",
@@ -1587,10 +1677,11 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
-      "file": "KUN-p288-photo22-person03.png",
+      "file": "../../7E-2.2.3.1.3.png",
       "source_photo_number": 22,
       "person_number": 3,
       "book_page": 288,
@@ -1608,13 +1699,15 @@
       ],
       "width": 194,
       "height": 219,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.3.1.3",
+      "person_name": "George (Kunjumon)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption names George and wife; parents row in family photo"
     },
     {
-      "file": "KUN-p288-photo22-person04.png",
+      "file": "../../7E-2.2.3.1.3S.png",
       "source_photo_number": 22,
       "person_number": 4,
       "book_page": 288,
@@ -1632,13 +1725,15 @@
       ],
       "width": 189,
       "height": 214,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.3.1.3S",
+      "person_name": "Amminikutty",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "status": "caption_based_name_match",
+      "match_evidence": "Caption explicitly names the wife Amminikutty (Mary)"
     },
     {
-      "file": "KUN-p289-photo23-person01.png",
+      "file": "../../7E-2.2.4.1.1.png",
       "source_photo_number": 23,
       "person_number": 1,
       "book_page": 289,
@@ -1656,13 +1751,15 @@
       ],
       "width": 119,
       "height": 135,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.4.1.1",
+      "person_name": "Samuel (Kunjoonjukutty)",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named Samuel and Mariamma couple panel"
     },
     {
-      "file": "KUN-p289-photo23-person02.png",
+      "file": "../../7E-2.2.4.1.1S.png",
       "source_photo_number": 23,
       "person_number": 2,
       "book_page": 289,
@@ -1680,10 +1777,12 @@
       ],
       "width": 119,
       "height": 135,
-      "member_id": null,
-      "person_name": null,
+      "member_id": "7E-2.2.4.1.1S",
+      "person_name": "Mariyamma",
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png",
+      "status": "caption_based_name_match",
+      "match_evidence": "Named couple panel; Mariyamma spelling variant"
     },
     {
       "file": "KUN-p289-photo24-person01.png",
@@ -1709,7 +1808,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo24-person02.png",
@@ -1735,7 +1835,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo24-person03.png",
@@ -1761,7 +1862,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo24-person04.png",
@@ -1787,7 +1889,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo24-person05.png",
@@ -1813,7 +1916,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo25-person01.png",
@@ -1839,7 +1943,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo25-person02.png",
@@ -1865,7 +1970,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo25-person03.png",
@@ -1891,7 +1997,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo25-person04.png",
@@ -1917,7 +2024,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo26-person01.png",
@@ -1943,7 +2051,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo26-person02.png",
@@ -1967,7 +2076,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo26-person03.png",
@@ -1991,7 +2101,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p289-photo26-person04.png",
@@ -2017,7 +2128,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person01.png",
@@ -2043,7 +2155,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person02.png",
@@ -2069,7 +2182,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person03.png",
@@ -2095,7 +2209,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person04.png",
@@ -2121,7 +2236,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person05.png",
@@ -2147,7 +2263,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person06.png",
@@ -2171,7 +2288,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person07.png",
@@ -2198,7 +2316,8 @@
         "small source face",
         "tight crop around adjacent people"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person08.png",
@@ -2222,7 +2341,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person09.png",
@@ -2248,7 +2368,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person10.png",
@@ -2274,7 +2395,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person11.png",
@@ -2300,7 +2422,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person12.png",
@@ -2326,7 +2449,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p291-photo27-person13.png",
@@ -2350,7 +2474,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person01.png",
@@ -2376,7 +2501,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person02.png",
@@ -2402,7 +2528,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person03.png",
@@ -2428,7 +2555,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person04.png",
@@ -2454,7 +2582,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person05.png",
@@ -2480,7 +2609,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person06.png",
@@ -2506,7 +2636,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person07.png",
@@ -2532,7 +2663,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person08.png",
@@ -2558,7 +2690,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p293-photo28-person09.png",
@@ -2584,7 +2717,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person01.png",
@@ -2608,7 +2742,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person02.png",
@@ -2632,7 +2767,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person03.png",
@@ -2656,7 +2792,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person04.png",
@@ -2680,7 +2817,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person05.png",
@@ -2704,7 +2842,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person06.png",
@@ -2730,7 +2869,8 @@
       "review_notes": [
         "small source face"
       ],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person07.png",
@@ -2754,7 +2894,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person08.png",
@@ -2778,7 +2919,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person09.png",
@@ -2802,7 +2944,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo29-person10.png",
@@ -2826,7 +2969,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person01.png",
@@ -2850,7 +2994,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person02.png",
@@ -2874,7 +3019,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person03.png",
@@ -2898,7 +3044,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person04.png",
@@ -2922,7 +3069,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person05.png",
@@ -2946,7 +3094,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     },
     {
       "file": "KUN-p295-photo30-person06.png",
@@ -2970,7 +3119,8 @@
       "member_id": null,
       "person_name": null,
       "review_notes": [],
-      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "status": "pending_caption_or_position_confirmation"
     }
   ],
   "update_policy": "Preserve all existing member photos. Only fill missing member photos after identity is confirmed."

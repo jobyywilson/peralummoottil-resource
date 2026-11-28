@@ -1,0 +1,4664 @@
+{
+  "naming_pattern": "<memberId>.png in repository root",
+  "identity_basis": "Printed caption names, family member records and source panel context. No face matching. Ambiguous sibling positions are not assigned.",
+  "existing_photo_policy": "Preserve any existing image for the member across local and origin/main filenames, including alternate extensions and case.",
+  "supabase_updates": false,
+  "review_note": "Caption-based matches should be reviewed before publishing. Source photos and crops remain available in the local review ZIP.",
+  "counts": {
+    "existing_photo_preserved": 4,
+    "pending_caption_or_position_confirmation": 86,
+    "caption_based_name_match": 30
+  },
+  "portraits": [
+    {
+      "source_photo_number": 1,
+      "person_number": 1,
+      "book_page": 270,
+      "face_box_px": [
+        62.76,
+        195.66,
+        222.32,
+        355.23
+      ],
+      "crop_box_px": [
+        0,
+        139,
+        291,
+        475
+      ],
+      "width": 291,
+      "height": 336,
+      "member_id": "7E-1.1.1.1.1S",
+      "person_name": "Achamma Thomas ",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p270-photo01-person01.png",
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg",
+      "caption": "Achamma Thomas and Thomas Varghese, Ambalakadavil.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.1.1",
+          "name": "Thomas (Kuttan)"
+        },
+        {
+          "id": "7E-1.1.1.1.1S",
+          "name": "Achamma Thomas "
+        }
+      ],
+      "status": "existing_photo_preserved",
+      "existing_files": [
+        "7E-1.1.1.1.1S.png"
+      ]
+    },
+    {
+      "source_photo_number": 1,
+      "person_number": 2,
+      "book_page": 270,
+      "face_box_px": [
+        453.36,
+        143.64,
+        584.71,
+        274.99
+      ],
+      "crop_box_px": [
+        397,
+        97,
+        624,
+        374
+      ],
+      "width": 227,
+      "height": 277,
+      "member_id": "7E-1.1.1.1.1",
+      "person_name": "Thomas (Kuttan)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p270-photo01-person02.png",
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg",
+      "caption": "Achamma Thomas and Thomas Varghese, Ambalakadavil.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.1.1",
+          "name": "Thomas (Kuttan)"
+        },
+        {
+          "id": "7E-1.1.1.1.1S",
+          "name": "Achamma Thomas "
+        }
+      ],
+      "status": "existing_photo_preserved",
+      "existing_files": [
+        "7E-1.1.1.1.1.png"
+      ]
+    },
+    {
+      "source_photo_number": 2,
+      "person_number": 1,
+      "book_page": 271,
+      "face_box_px": [
+        71.57,
+        78.82,
+        205.86,
+        213.11
+      ],
+      "crop_box_px": [
+        14,
+        31,
+        263,
+        314
+      ],
+      "width": 249,
+      "height": 283,
+      "member_id": "7E-1.1.1.1.2",
+      "person_name": "Mathen (Kunjanga)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p271-photo02-person01.png",
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg",
+      "caption": "The late Varghese Mathen and Eliyamma Mathen, Ambalakadavil, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.1.2",
+          "name": "Mathen (Kunjanga)"
+        },
+        {
+          "id": "7E-1.1.1.1.2S",
+          "name": "Aleyamma"
+        }
+      ],
+      "status": "existing_photo_preserved",
+      "existing_files": [
+        "7E-1.1.1.1.2.png"
+      ]
+    },
+    {
+      "source_photo_number": 2,
+      "person_number": 2,
+      "book_page": 271,
+      "face_box_px": [
+        298.44,
+        81.48,
+        439.71,
+        222.75
+      ],
+      "crop_box_px": [
+        238,
+        32,
+        497,
+        329
+      ],
+      "width": 259,
+      "height": 297,
+      "member_id": "7E-1.1.1.1.2S",
+      "person_name": "Aleyamma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p271-photo02-person02.png",
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg",
+      "caption": "The late Varghese Mathen and Eliyamma Mathen, Ambalakadavil, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.1.2",
+          "name": "Mathen (Kunjanga)"
+        },
+        {
+          "id": "7E-1.1.1.1.2S",
+          "name": "Aleyamma"
+        }
+      ],
+      "status": "existing_photo_preserved",
+      "existing_files": [
+        "7E-1.1.1.1.2S.png"
+      ]
+    },
+    {
+      "source_photo_number": 3,
+      "person_number": 1,
+      "book_page": 272,
+      "face_box_px": [
+        822.91,
+        71.78,
+        909.92,
+        158.79
+      ],
+      "crop_box_px": [
+        785,
+        41,
+        947,
+        225
+      ],
+      "width": 162,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p272-photo03-person01.png",
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "caption": "The late A. M. Abraham (Kunjootty), Annamma Abraham, Wilson Abraham and Sneha Wilson.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.2",
+          "name": "Abraham (Kunjootty)"
+        },
+        {
+          "id": "7E-1.1.1.2.2S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.2.1",
+          "name": "Wilson Mathew Abraham"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 3,
+      "person_number": 2,
+      "book_page": 272,
+      "face_box_px": [
+        40.05,
+        154.39,
+        302.13,
+        416.47
+      ],
+      "crop_box_px": [
+        0,
+        62,
+        414,
+        521
+      ],
+      "width": 414,
+      "height": 459,
+      "member_id": "7E-1.1.1.2.2",
+      "person_name": "Abraham (Kunjootty)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p272-photo03-person02.png",
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "caption": "The late A. M. Abraham (Kunjootty), Annamma Abraham, Wilson Abraham and Sneha Wilson.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.2",
+          "name": "Abraham (Kunjootty)"
+        },
+        {
+          "id": "7E-1.1.1.2.2S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.2.1",
+          "name": "Wilson Mathew Abraham"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Late A. M. Abraham / Kunjooty",
+      "match_evidence": "Separate memorial panel named in the caption",
+      "file": "7E-1.1.1.2.2.png",
+      "sha256": "b62e1166619005e688649b465d153486898219200420cac1c7edf8bccdeed7a8"
+    },
+    {
+      "source_photo_number": 3,
+      "person_number": 3,
+      "book_page": 272,
+      "face_box_px": [
+        474.25,
+        151.1,
+        560.07,
+        236.92
+      ],
+      "crop_box_px": [
+        437,
+        121,
+        597,
+        302
+      ],
+      "width": 160,
+      "height": 181,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p272-photo03-person03.png",
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "caption": "The late A. M. Abraham (Kunjootty), Annamma Abraham, Wilson Abraham and Sneha Wilson.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.2",
+          "name": "Abraham (Kunjootty)"
+        },
+        {
+          "id": "7E-1.1.1.2.2S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.2.1",
+          "name": "Wilson Mathew Abraham"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 3,
+      "person_number": 4,
+      "book_page": 272,
+      "face_box_px": [
+        666.02,
+        155.35,
+        740.11,
+        229.43
+      ],
+      "crop_box_px": [
+        634,
+        129,
+        772,
+        285
+      ],
+      "width": 138,
+      "height": 156,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p272-photo03-person04.png",
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg",
+      "caption": "The late A. M. Abraham (Kunjootty), Annamma Abraham, Wilson Abraham and Sneha Wilson.",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.2",
+          "name": "Abraham (Kunjootty)"
+        },
+        {
+          "id": "7E-1.1.1.2.2S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.2.1",
+          "name": "Wilson Mathew Abraham"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 1,
+      "book_page": 273,
+      "face_box_px": [
+        729.54,
+        76.44,
+        814.74,
+        161.64
+      ],
+      "crop_box_px": [
+        693,
+        46,
+        851,
+        226
+      ],
+      "width": 158,
+      "height": 180,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person01.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 2,
+      "book_page": 273,
+      "face_box_px": [
+        930.82,
+        114.23,
+        1013.37,
+        196.78
+      ],
+      "crop_box_px": [
+        895,
+        85,
+        1042,
+        259
+      ],
+      "width": 147,
+      "height": 174,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person02.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 3,
+      "book_page": 273,
+      "face_box_px": [
+        1152.51,
+        96.23,
+        1238.97,
+        182.69
+      ],
+      "crop_box_px": [
+        1115,
+        65,
+        1276,
+        238
+      ],
+      "width": 161,
+      "height": 173,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person03.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 4,
+      "book_page": 273,
+      "face_box_px": [
+        144.61,
+        194.11,
+        231.89,
+        281.38
+      ],
+      "crop_box_px": [
+        107,
+        163,
+        269,
+        347
+      ],
+      "width": 162,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person04.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 5,
+      "book_page": 273,
+      "face_box_px": [
+        379.25,
+        154.31,
+        469.26,
+        244.33
+      ],
+      "crop_box_px": [
+        340,
+        122,
+        508,
+        312
+      ],
+      "width": 168,
+      "height": 190,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person05.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 6,
+      "book_page": 273,
+      "face_box_px": [
+        592.69,
+        170.08,
+        672.04,
+        249.43
+      ],
+      "crop_box_px": [
+        558,
+        142,
+        706,
+        309
+      ],
+      "width": 148,
+      "height": 167,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person06.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 7,
+      "book_page": 273,
+      "face_box_px": [
+        1042.93,
+        238.31,
+        1124.83,
+        320.21
+      ],
+      "crop_box_px": [
+        1008,
+        209,
+        1160,
+        382
+      ],
+      "width": 152,
+      "height": 173,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person07.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 4,
+      "person_number": 8,
+      "book_page": 273,
+      "face_box_px": [
+        311.71,
+        516.97,
+        415.07,
+        620.33
+      ],
+      "crop_box_px": [
+        267,
+        480,
+        459,
+        698
+      ],
+      "width": 192,
+      "height": 218,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p273-photo04-person08.png",
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png",
+      "caption": "Annamma Varghese, Elizabeth Saji, Pheba Anna Saji, Jons Wishins Rajan, Saji Varghese, Abel K. Saji and Febin V. Saji. Memorial inset: A. M. Varghese (Sunny).",
+      "candidate_members": [
+        {
+          "id": "7E-1.1.1.2.3",
+          "name": "Varghese(Sunny)"
+        },
+        {
+          "id": "7E-1.1.1.2.3S",
+          "name": "Annamma"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1",
+          "name": "Saji Varghese"
+        },
+        {
+          "id": "8E-1.1.1.2.3.1S",
+          "name": "Elizabeth Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.1",
+          "name": "Pheba Anna Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.2",
+          "name": "Febin.V.Saji"
+        },
+        {
+          "id": "9E-1.1.1.2.3.1.3",
+          "name": "Abel K.Saji"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 5,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        88.89,
+        45.3,
+        167.23,
+        123.63
+      ],
+      "crop_box_px": [
+        55,
+        17,
+        201,
+        183
+      ],
+      "width": 146,
+      "height": 166,
+      "member_id": "7E-1.2.2.1.1",
+      "person_name": "Chacko(George)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo05-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png",
+      "caption": "Chacko and Elikutty, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.1",
+          "name": "Chacko(George)"
+        },
+        {
+          "id": "7E-1.2.2.1.1S",
+          "name": "Elikutty"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Chacko",
+      "match_evidence": "Named couple panel: Chacko and Aleykutty",
+      "file": "7E-1.2.2.1.1.png",
+      "sha256": "060cd0fa78235dee5d3e6874ace848b85176528802132b3fc244b8bfbf8e07cd"
+    },
+    {
+      "source_photo_number": 5,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        246.36,
+        103.1,
+        337.81,
+        194.55
+      ],
+      "crop_box_px": [
+        207,
+        71,
+        377,
+        264
+      ],
+      "width": 170,
+      "height": 193,
+      "member_id": "7E-1.2.2.1.1S",
+      "person_name": "Elikutty",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo05-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png",
+      "caption": "Chacko and Elikutty, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.1",
+          "name": "Chacko(George)"
+        },
+        {
+          "id": "7E-1.2.2.1.1S",
+          "name": "Elikutty"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Aleykutty",
+      "match_evidence": "Named couple panel; spouse-name spelling variant Elikutty",
+      "file": "7E-1.2.2.1.1S.png",
+      "sha256": "ce800f43dde638d1cc2abb6a3bcca03e582c28c73eeca500610079d88ebe740d"
+    },
+    {
+      "source_photo_number": 6,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        242.09,
+        36.28,
+        311.19,
+        105.38
+      ],
+      "crop_box_px": [
+        212,
+        12,
+        341,
+        158
+      ],
+      "width": 129,
+      "height": 146,
+      "member_id": "7E-1.2.2.1.2",
+      "person_name": "Abraham(John)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo06-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png",
+      "caption": "Abraham and Susamma, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.2",
+          "name": "Abraham(John)"
+        },
+        {
+          "id": "7E-1.2.2.1.2S",
+          "name": "Susamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Abraham",
+      "match_evidence": "Named Abraham and Susamma couple panel",
+      "file": "7E-1.2.2.1.2.png",
+      "sha256": "dce5bcb46f5a2c441537137063239722878a8d42e8961403fe087713cf285d1b"
+    },
+    {
+      "source_photo_number": 6,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        84.7,
+        79.68,
+        154.58,
+        149.57
+      ],
+      "crop_box_px": [
+        55,
+        55,
+        185,
+        202
+      ],
+      "width": 130,
+      "height": 147,
+      "member_id": "7E-1.2.2.1.2S",
+      "person_name": "Susamma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo06-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png",
+      "caption": "Abraham and Susamma, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.2",
+          "name": "Abraham(John)"
+        },
+        {
+          "id": "7E-1.2.2.1.2S",
+          "name": "Susamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Susamma",
+      "match_evidence": "Named Abraham and Susamma couple panel",
+      "file": "7E-1.2.2.1.2S.png",
+      "sha256": "7c2672964b428e129da88d4815e153e4eeed5b408b989c84853d282314cb69b7"
+    },
+    {
+      "source_photo_number": 7,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        104.7,
+        41.96,
+        168.73,
+        105.99
+      ],
+      "crop_box_px": [
+        77,
+        19,
+        196,
+        155
+      ],
+      "width": 119,
+      "height": 136,
+      "member_id": "7E-1.2.2.1.3",
+      "person_name": "Varghese(Achenkunju)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo07-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png",
+      "caption": "Varghese and Jaimole, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.3",
+          "name": "Varghese(Achenkunju)"
+        },
+        {
+          "id": "7E-1.2.2.1.3S",
+          "name": "Annamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Varghese",
+      "match_evidence": "Name printed below this side of the couple panel",
+      "file": "7E-1.2.2.1.3.png",
+      "sha256": "512a4210027097f33ad21cd07ae934479075b11481428b7b9489a136bc082326"
+    },
+    {
+      "source_photo_number": 7,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.33,
+        62.34,
+        317.32,
+        127.33
+      ],
+      "crop_box_px": [
+        224,
+        39,
+        345,
+        177
+      ],
+      "width": 121,
+      "height": 138,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo07-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png",
+      "caption": "Varghese and Jaimole, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.3",
+          "name": "Varghese(Achenkunju)"
+        },
+        {
+          "id": "7E-1.2.2.1.3S",
+          "name": "Annamma"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption Jaimole conflicts with the existing spouse name Annamma; not assigned."
+    },
+    {
+      "source_photo_number": 8,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        78.11,
+        48.37,
+        183.64,
+        153.9
+      ],
+      "crop_box_px": [
+        33,
+        11,
+        229,
+        234
+      ],
+      "width": 196,
+      "height": 223,
+      "member_id": "7E-1.2.2.1.4",
+      "person_name": "Thomas(Thomachan)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo08-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png",
+      "caption": "Thomas and Susy, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.4",
+          "name": "Thomas(Thomachan)"
+        },
+        {
+          "id": "7E-1.2.2.1.4S",
+          "name": "Susy"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Thomas",
+      "match_evidence": "Named Thomas and Susy couple panel",
+      "file": "7E-1.2.2.1.4.png",
+      "sha256": "ae52ae24bf524f314295aa1915aceecc1cb8bbb043493f8b111cafd25d7db526"
+    },
+    {
+      "source_photo_number": 8,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        337.84,
+        53.83,
+        446.32,
+        162.31
+      ],
+      "crop_box_px": [
+        291,
+        15,
+        486,
+        244
+      ],
+      "width": 195,
+      "height": 229,
+      "member_id": "7E-1.2.2.1.4S",
+      "person_name": "Susy",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo08-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png",
+      "caption": "Thomas and Susy, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.4",
+          "name": "Thomas(Thomachan)"
+        },
+        {
+          "id": "7E-1.2.2.1.4S",
+          "name": "Susy"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Susy",
+      "match_evidence": "Named Thomas and Susy couple panel",
+      "file": "7E-1.2.2.1.4S.png",
+      "sha256": "03a3fc5e118ee61dcc759a0af0561d6091b5f10a6ecb16cfa5e3c72b2f838d71"
+    },
+    {
+      "source_photo_number": 9,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        49.67,
+        41.2,
+        150.93,
+        142.47
+      ],
+      "crop_box_px": [
+        6,
+        5,
+        194,
+        219
+      ],
+      "width": 188,
+      "height": 214,
+      "member_id": "6E-1.2.2.1",
+      "person_name": "Mathen",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo09-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png",
+      "caption": "Chacko Mathen and Rahel, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "6E-1.2.2.1",
+          "name": "Mathen"
+        },
+        {
+          "id": "6E-1.2.2.1S",
+          "name": "Rahelemma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Chacko Mathen",
+      "match_evidence": "Named Chacko Mathen and Rahel couple panel",
+      "file": "6E-1.2.2.1.png",
+      "sha256": "c4da0be488ce50884dedeb003253e42e94b244ac5371a08121c71ad81b730d79"
+    },
+    {
+      "source_photo_number": 9,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        230.06,
+        59.37,
+        344.99,
+        174.3
+      ],
+      "crop_box_px": [
+        181,
+        19,
+        373,
+        245
+      ],
+      "width": 192,
+      "height": 226,
+      "member_id": "6E-1.2.2.1S",
+      "person_name": "Rahelemma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo09-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png",
+      "caption": "Chacko Mathen and Rahel, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "6E-1.2.2.1",
+          "name": "Mathen"
+        },
+        {
+          "id": "6E-1.2.2.1S",
+          "name": "Rahelemma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Rahel",
+      "match_evidence": "Named couple panel; Rahelemma spelling variant",
+      "file": "6E-1.2.2.1S.png",
+      "sha256": "599c107c8d9fb623fd1406f0ac097012282663bda9636a81f179baad324736ae"
+    },
+    {
+      "source_photo_number": 10,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        78.37,
+        68.28,
+        159.79,
+        149.7
+      ],
+      "crop_box_px": [
+        43,
+        39,
+        195,
+        211
+      ],
+      "width": 152,
+      "height": 172,
+      "member_id": "7E-1.2.2.1.5S",
+      "person_name": "Maya Mathew",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo10-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png",
+      "caption": "Mathew and Maya, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.5",
+          "name": "Mathew"
+        },
+        {
+          "id": "7E-1.2.2.1.5S",
+          "name": "Maya Mathew"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Maya",
+      "match_evidence": "Named Mathew and Maya couple panel",
+      "file": "7E-1.2.2.1.5S.png",
+      "sha256": "ce3e83866d02fa34ed96d36ebe7a067212800886e884f8b2e94c6b20e24c791d"
+    },
+    {
+      "source_photo_number": 10,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        251.39,
+        47.31,
+        335.36,
+        131.28
+      ],
+      "crop_box_px": [
+        215,
+        17,
+        372,
+        195
+      ],
+      "width": 157,
+      "height": 178,
+      "member_id": "7E-1.2.2.1.5",
+      "person_name": "Mathew",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo10-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png",
+      "caption": "Mathew and Maya, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.1.5",
+          "name": "Mathew"
+        },
+        {
+          "id": "7E-1.2.2.1.5S",
+          "name": "Maya Mathew"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Mathew",
+      "match_evidence": "Named Mathew and Maya couple panel",
+      "file": "7E-1.2.2.1.5.png",
+      "sha256": "a2119a59d8b4013cb9dbea049cd8760f2c4f1148c0a9b855c97748d904b896fc"
+    },
+    {
+      "source_photo_number": 11,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        97.81,
+        26.55,
+        165.16,
+        93.89
+      ],
+      "crop_box_px": [
+        69,
+        2,
+        194,
+        145
+      ],
+      "width": 125,
+      "height": 143,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo11-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png",
+      "caption": "Thomas and Leelamma, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 11,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.92,
+        105.07,
+        319.63,
+        171.78
+      ],
+      "crop_box_px": [
+        224,
+        81,
+        348,
+        222
+      ],
+      "width": 124,
+      "height": 141,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo11-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png",
+      "caption": "Thomas and Leelamma, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 12,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        91.26,
+        47.23,
+        178.09,
+        134.06
+      ],
+      "crop_box_px": [
+        54,
+        16,
+        215,
+        200
+      ],
+      "width": 161,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo12-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png",
+      "caption": "Scariakutty and Aleykutty, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 12,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        336.84,
+        142.23,
+        414.73,
+        220.12
+      ],
+      "crop_box_px": [
+        303,
+        114,
+        448,
+        250
+      ],
+      "width": 145,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo12-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png",
+      "caption": "Scariakutty and Aleykutty, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 13,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        72.48,
+        41.67,
+        148.08,
+        117.28
+      ],
+      "crop_box_px": [
+        40,
+        15,
+        181,
+        174
+      ],
+      "width": 141,
+      "height": 159,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo13-person01.png",
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png",
+      "caption": "Monachen and Gracy, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 13,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.08,
+        104.34,
+        336.77,
+        189.04
+      ],
+      "crop_box_px": [
+        216,
+        74,
+        373,
+        253
+      ],
+      "width": 157,
+      "height": 179,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p274-photo13-person02.png",
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png",
+      "caption": "Monachen and Gracy, from the Edathikkunnel family collage, Kurichy.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 14,
+      "person_number": 1,
+      "book_page": 276,
+      "face_box_px": [
+        99.05,
+        35.26,
+        137.91,
+        74.11
+      ],
+      "crop_box_px": [
+        82,
+        21,
+        155,
+        104
+      ],
+      "width": 73,
+      "height": 83,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo14-person01.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "caption": "Thomas Rajan (Raju), Annie Rajan, Chinchu Elan Rajan, Sudheesh John and Chikku Thomas Rajan.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.2",
+          "name": "Thomas Rajan (Raju)"
+        },
+        {
+          "id": "8E-1.2.2.3.2.1",
+          "name": "ChinchuElanRajan"
+        },
+        {
+          "id": "8E-1.2.2.3.2.2",
+          "name": "Chikku Thomas Rajan"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 14,
+      "person_number": 2,
+      "book_page": 276,
+      "face_box_px": [
+        178.17,
+        41.74,
+        217.38,
+        80.95
+      ],
+      "crop_box_px": [
+        161,
+        28,
+        235,
+        111
+      ],
+      "width": 74,
+      "height": 83,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo14-person02.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "caption": "Thomas Rajan (Raju), Annie Rajan, Chinchu Elan Rajan, Sudheesh John and Chikku Thomas Rajan.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.2",
+          "name": "Thomas Rajan (Raju)"
+        },
+        {
+          "id": "8E-1.2.2.3.2.1",
+          "name": "ChinchuElanRajan"
+        },
+        {
+          "id": "8E-1.2.2.3.2.2",
+          "name": "Chikku Thomas Rajan"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 14,
+      "person_number": 3,
+      "book_page": 276,
+      "face_box_px": [
+        79.18,
+        121.17,
+        120.75,
+        162.74
+      ],
+      "crop_box_px": [
+        61,
+        106,
+        139,
+        194
+      ],
+      "width": 78,
+      "height": 88,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo14-person03.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "caption": "Thomas Rajan (Raju), Annie Rajan, Chinchu Elan Rajan, Sudheesh John and Chikku Thomas Rajan.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.2",
+          "name": "Thomas Rajan (Raju)"
+        },
+        {
+          "id": "8E-1.2.2.3.2.1",
+          "name": "ChinchuElanRajan"
+        },
+        {
+          "id": "8E-1.2.2.3.2.2",
+          "name": "Chikku Thomas Rajan"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 14,
+      "person_number": 4,
+      "book_page": 276,
+      "face_box_px": [
+        196.4,
+        115.17,
+        237.64,
+        156.4
+      ],
+      "crop_box_px": [
+        178,
+        100,
+        256,
+        188
+      ],
+      "width": 78,
+      "height": 88,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo14-person04.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "caption": "Thomas Rajan (Raju), Annie Rajan, Chinchu Elan Rajan, Sudheesh John and Chikku Thomas Rajan.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.2",
+          "name": "Thomas Rajan (Raju)"
+        },
+        {
+          "id": "8E-1.2.2.3.2.1",
+          "name": "ChinchuElanRajan"
+        },
+        {
+          "id": "8E-1.2.2.3.2.2",
+          "name": "Chikku Thomas Rajan"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 14,
+      "person_number": 5,
+      "book_page": 276,
+      "face_box_px": [
+        150.2,
+        191.31,
+        193.38,
+        234.5
+      ],
+      "crop_box_px": [
+        131,
+        176,
+        212,
+        267
+      ],
+      "width": 81,
+      "height": 91,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo14-person05.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png",
+      "caption": "Thomas Rajan (Raju), Annie Rajan, Chinchu Elan Rajan, Sudheesh John and Chikku Thomas Rajan.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.2",
+          "name": "Thomas Rajan (Raju)"
+        },
+        {
+          "id": "8E-1.2.2.3.2.1",
+          "name": "ChinchuElanRajan"
+        },
+        {
+          "id": "8E-1.2.2.3.2.2",
+          "name": "Chikku Thomas Rajan"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 15,
+      "person_number": 1,
+      "book_page": 276,
+      "face_box_px": [
+        55.63,
+        38.92,
+        90.21,
+        73.5
+      ],
+      "crop_box_px": [
+        40,
+        26,
+        101,
+        83
+      ],
+      "width": 61,
+      "height": 57,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo15-person01.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "caption": "Thomas Thomas (Thampi), Naisy Thomas, Tessy Allen Thomas and Tony Thomas.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.3",
+          "name": "Thomas Thomas (Thampy)"
+        },
+        {
+          "id": "8E-1.2.2.3.3.1",
+          "name": "Tessy Allen Thomas"
+        },
+        {
+          "id": "8E-1.2.2.3.3.2",
+          "name": "Tony Thomas"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 15,
+      "person_number": 2,
+      "book_page": 276,
+      "face_box_px": [
+        101.53,
+        24.07,
+        137.67,
+        60.21
+      ],
+      "crop_box_px": [
+        91,
+        11,
+        154,
+        83
+      ],
+      "width": 63,
+      "height": 72,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo15-person02.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "caption": "Thomas Thomas (Thampi), Naisy Thomas, Tessy Allen Thomas and Tony Thomas.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.3",
+          "name": "Thomas Thomas (Thampy)"
+        },
+        {
+          "id": "8E-1.2.2.3.3.1",
+          "name": "Tessy Allen Thomas"
+        },
+        {
+          "id": "8E-1.2.2.3.3.2",
+          "name": "Tony Thomas"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 15,
+      "person_number": 3,
+      "book_page": 276,
+      "face_box_px": [
+        163.9,
+        28.61,
+        200.39,
+        65.1
+      ],
+      "crop_box_px": [
+        148,
+        15,
+        216,
+        93
+      ],
+      "width": 68,
+      "height": 78,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo15-person03.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "caption": "Thomas Thomas (Thampi), Naisy Thomas, Tessy Allen Thomas and Tony Thomas.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.3",
+          "name": "Thomas Thomas (Thampy)"
+        },
+        {
+          "id": "8E-1.2.2.3.3.1",
+          "name": "Tessy Allen Thomas"
+        },
+        {
+          "id": "8E-1.2.2.3.3.2",
+          "name": "Tony Thomas"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 15,
+      "person_number": 4,
+      "book_page": 276,
+      "face_box_px": [
+        86.93,
+        83.18,
+        123.62,
+        119.87
+      ],
+      "crop_box_px": [
+        71,
+        74,
+        140,
+        148
+      ],
+      "width": 69,
+      "height": 74,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p276-photo15-person04.png",
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png",
+      "caption": "Thomas Thomas (Thampi), Naisy Thomas, Tessy Allen Thomas and Tony Thomas.",
+      "candidate_members": [
+        {
+          "id": "7E-1.2.2.3.3",
+          "name": "Thomas Thomas (Thampy)"
+        },
+        {
+          "id": "8E-1.2.2.3.3.1",
+          "name": "Tessy Allen Thomas"
+        },
+        {
+          "id": "8E-1.2.2.3.3.2",
+          "name": "Tony Thomas"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 16,
+      "person_number": 1,
+      "book_page": 278,
+      "face_box_px": [
+        728.92,
+        128.66,
+        794.32,
+        194.06
+      ],
+      "crop_box_px": [
+        701,
+        105,
+        823,
+        244
+      ],
+      "width": 122,
+      "height": 139,
+      "member_id": "9E-2.2.1.1.2.1.1",
+      "person_name": "Shibu Varghese",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p278-photo16-person01.png",
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "caption": "Suja, Cristina, Elizabeth Varghese, Elsa and Shibu Varghese, Padinjattomsery Thundiyil, Kaviyoor.",
+      "candidate_members": [
+        {
+          "id": "9E-2.2.1.1.2.1.1",
+          "name": "Shibu Varghese"
+        },
+        {
+          "id": "9E-2.2.1.1.2.1.1S",
+          "name": "Suja"
+        },
+        {
+          "id": "8E-2.2.1.1.2.1S",
+          "name": "Elizabeth Varghese"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.1",
+          "name": "ChristeenaShibu"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.2",
+          "name": "Unnamed"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Shibu Varghese",
+      "match_evidence": "Caption names the five people in left-to-right order; rightmost",
+      "file": "9E-2.2.1.1.2.1.1.png",
+      "sha256": "6a79489231db7e16dfb23c1a2db26125bfb367ee4b92cda230e236a119c0f438"
+    },
+    {
+      "source_photo_number": 16,
+      "person_number": 2,
+      "book_page": 278,
+      "face_box_px": [
+        252.64,
+        172.23,
+        316.37,
+        235.96
+      ],
+      "crop_box_px": [
+        225,
+        149,
+        344,
+        284
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": "9E-2.2.1.1.2.1.1S",
+      "person_name": "Suja",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p278-photo16-person02.png",
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "caption": "Suja, Cristina, Elizabeth Varghese, Elsa and Shibu Varghese, Padinjattomsery Thundiyil, Kaviyoor.",
+      "candidate_members": [
+        {
+          "id": "9E-2.2.1.1.2.1.1",
+          "name": "Shibu Varghese"
+        },
+        {
+          "id": "9E-2.2.1.1.2.1.1S",
+          "name": "Suja"
+        },
+        {
+          "id": "8E-2.2.1.1.2.1S",
+          "name": "Elizabeth Varghese"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.1",
+          "name": "ChristeenaShibu"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.2",
+          "name": "Unnamed"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Suja",
+      "match_evidence": "Caption left-to-right sequence; leftmost",
+      "file": "9E-2.2.1.1.2.1.1S.png",
+      "sha256": "bf75892c2e65803347a13b188b47bd7a82175da7f769b69c78b389d67613ab4d"
+    },
+    {
+      "source_photo_number": 16,
+      "person_number": 3,
+      "book_page": 278,
+      "face_box_px": [
+        398.51,
+        234.0,
+        456.07,
+        291.57
+      ],
+      "crop_box_px": [
+        374,
+        213,
+        481,
+        335
+      ],
+      "width": 107,
+      "height": 122,
+      "member_id": "10E-2.2.1.1.2.1.1.1",
+      "person_name": "ChristeenaShibu",
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p278-photo16-person03.png",
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "caption": "Suja, Cristina, Elizabeth Varghese, Elsa and Shibu Varghese, Padinjattomsery Thundiyil, Kaviyoor.",
+      "candidate_members": [
+        {
+          "id": "9E-2.2.1.1.2.1.1",
+          "name": "Shibu Varghese"
+        },
+        {
+          "id": "9E-2.2.1.1.2.1.1S",
+          "name": "Suja"
+        },
+        {
+          "id": "8E-2.2.1.1.2.1S",
+          "name": "Elizabeth Varghese"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.1",
+          "name": "ChristeenaShibu"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.2",
+          "name": "Unnamed"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Cristina",
+      "match_evidence": "Caption left-to-right sequence; second; Christeena spelling variant",
+      "file": "10E-2.2.1.1.2.1.1.1.png",
+      "sha256": "3986425804eba7ce906c1dd469dd10a23d3c0dafd9d11c785db624f6ff66045d"
+    },
+    {
+      "source_photo_number": 16,
+      "person_number": 4,
+      "book_page": 278,
+      "face_box_px": [
+        514.55,
+        309.29,
+        571.17,
+        365.9
+      ],
+      "crop_box_px": [
+        490,
+        289,
+        596,
+        409
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": "8E-2.2.1.1.2.1S",
+      "person_name": "Elizabeth Varghese",
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p278-photo16-person04.png",
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "caption": "Suja, Cristina, Elizabeth Varghese, Elsa and Shibu Varghese, Padinjattomsery Thundiyil, Kaviyoor.",
+      "candidate_members": [
+        {
+          "id": "9E-2.2.1.1.2.1.1",
+          "name": "Shibu Varghese"
+        },
+        {
+          "id": "9E-2.2.1.1.2.1.1S",
+          "name": "Suja"
+        },
+        {
+          "id": "8E-2.2.1.1.2.1S",
+          "name": "Elizabeth Varghese"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.1",
+          "name": "ChristeenaShibu"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.2",
+          "name": "Unnamed"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Elizabeth Varghese",
+      "match_evidence": "Caption left-to-right sequence; centre",
+      "file": "8E-2.2.1.1.2.1S.png",
+      "sha256": "4dfaf89f6cb60cebcf4af7e410fbc6b8886213030832ab5a5f62b8d0614d79dc"
+    },
+    {
+      "source_photo_number": 16,
+      "person_number": 5,
+      "book_page": 278,
+      "face_box_px": [
+        615.98,
+        340.45,
+        672.14,
+        396.61
+      ],
+      "crop_box_px": [
+        592,
+        320,
+        697,
+        439
+      ],
+      "width": 105,
+      "height": 119,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p278-photo16-person05.png",
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg",
+      "caption": "Suja, Cristina, Elizabeth Varghese, Elsa and Shibu Varghese, Padinjattomsery Thundiyil, Kaviyoor.",
+      "candidate_members": [
+        {
+          "id": "9E-2.2.1.1.2.1.1",
+          "name": "Shibu Varghese"
+        },
+        {
+          "id": "9E-2.2.1.1.2.1.1S",
+          "name": "Suja"
+        },
+        {
+          "id": "8E-2.2.1.1.2.1S",
+          "name": "Elizabeth Varghese"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.1",
+          "name": "ChristeenaShibu"
+        },
+        {
+          "id": "10E-2.2.1.1.2.1.1.2",
+          "name": "Unnamed"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption Elsa has no named member match; the corresponding child record is Unnamed."
+    },
+    {
+      "source_photo_number": 17,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        26.45,
+        67.61,
+        124.41,
+        165.57
+      ],
+      "crop_box_px": [
+        0,
+        33,
+        167,
+        240
+      ],
+      "width": 167,
+      "height": 207,
+      "member_id": "7E-2.2.2.1.4",
+      "person_name": "Philip(Baby)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo17-person01.png",
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png",
+      "caption": "K. V. Philip (Baby) and Sosamma Philip, Kunnumpurathu Prasad Villa, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.2.1.4",
+          "name": "Philip(Baby)"
+        },
+        {
+          "id": "7E-2.2.2.1.4S",
+          "name": "Sosamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "K. V. Philip (Baby)",
+      "match_evidence": "Named K. V. Philip and Sosamma couple panel",
+      "file": "7E-2.2.2.1.4.png",
+      "sha256": "10b8b17c17d08b8ac704d77d649bc66944fb57ba3f41673985c42308fefcd88d"
+    },
+    {
+      "source_photo_number": 17,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        273.73,
+        202.81,
+        370.37,
+        299.45
+      ],
+      "crop_box_px": [
+        232,
+        168,
+        412,
+        372
+      ],
+      "width": 180,
+      "height": 204,
+      "member_id": "7E-2.2.2.1.4S",
+      "person_name": "Sosamma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo17-person02.png",
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png",
+      "caption": "K. V. Philip (Baby) and Sosamma Philip, Kunnumpurathu Prasad Villa, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.2.1.4",
+          "name": "Philip(Baby)"
+        },
+        {
+          "id": "7E-2.2.2.1.4S",
+          "name": "Sosamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Sosamma Philip",
+      "match_evidence": "Named K. V. Philip and Sosamma couple panel",
+      "file": "7E-2.2.2.1.4S.png",
+      "sha256": "4c59aa3c181e278fdbd274f282a8b37567b0c805f22dfde364c4d572c4cecf8f"
+    },
+    {
+      "source_photo_number": 18,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        124.79,
+        29.35,
+        220.69,
+        125.25
+      ],
+      "crop_box_px": [
+        84,
+        0,
+        262,
+        198
+      ],
+      "width": 178,
+      "height": 198,
+      "member_id": "8E-2.2.2.1.4.1",
+      "person_name": "Prasad K Philip",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo18-person01.png",
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "caption": "Prasad K. Philip, Lijo Prasad, Noel and Abel.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.1",
+          "name": "Prasad K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.1S",
+          "name": "Lijo Jacob"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.1",
+          "name": "Noel Prasad"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.2",
+          "name": "Abel Prasad"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Prasad K Philip",
+      "match_evidence": "Named parents in the upper row of this family panel",
+      "file": "8E-2.2.2.1.4.1.png",
+      "sha256": "6eafb341a1ff5c3c5ad20c399713ceb86ee2c5495059ebcb44d52f00c53892b1"
+    },
+    {
+      "source_photo_number": 18,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        362.14,
+        79.58,
+        453.44,
+        170.88
+      ],
+      "crop_box_px": [
+        323,
+        47,
+        493,
+        240
+      ],
+      "width": 170,
+      "height": 193,
+      "member_id": "8E-2.2.2.1.4.1S",
+      "person_name": "Lijo Jacob",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo18-person02.png",
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "caption": "Prasad K. Philip, Lijo Prasad, Noel and Abel.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.1",
+          "name": "Prasad K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.1S",
+          "name": "Lijo Jacob"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.1",
+          "name": "Noel Prasad"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.2",
+          "name": "Abel Prasad"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Lijo Prasad",
+      "match_evidence": "Caption wife Lijo; member Lijo Jacob in the same family",
+      "file": "8E-2.2.2.1.4.1S.png",
+      "sha256": "1bff33d8b29bbe325e211543954dc2ee34ec6064bba5980e269da420e16036f0"
+    },
+    {
+      "source_photo_number": 18,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        239.75,
+        368.94,
+        329.02,
+        458.21
+      ],
+      "crop_box_px": [
+        201,
+        337,
+        367,
+        526
+      ],
+      "width": 166,
+      "height": 189,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo18-person03.png",
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "caption": "Prasad K. Philip, Lijo Prasad, Noel and Abel.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.1",
+          "name": "Prasad K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.1S",
+          "name": "Lijo Jacob"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.1",
+          "name": "Noel Prasad"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.2",
+          "name": "Abel Prasad"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 18,
+      "person_number": 4,
+      "book_page": 281,
+      "face_box_px": [
+        85.58,
+        531.0,
+        161.81,
+        607.23
+      ],
+      "crop_box_px": [
+        53,
+        504,
+        195,
+        665
+      ],
+      "width": 142,
+      "height": 161,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo18-person04.png",
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png",
+      "caption": "Prasad K. Philip, Lijo Prasad, Noel and Abel.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.1",
+          "name": "Prasad K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.1S",
+          "name": "Lijo Jacob"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.1",
+          "name": "Noel Prasad"
+        },
+        {
+          "id": "9E-2.2.2.1.4.1.2",
+          "name": "Abel Prasad"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 19,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        271.88,
+        46.89,
+        368.94,
+        143.95
+      ],
+      "crop_box_px": [
+        230,
+        12,
+        411,
+        217
+      ],
+      "width": 181,
+      "height": 205,
+      "member_id": "8E-2.2.2.1.4.2",
+      "person_name": "Pradeep K Philip",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo19-person01.png",
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "caption": "Pradeep K. Philip, Liji A. Chacko, Alwin and Abin.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.2",
+          "name": "Pradeep K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.2S",
+          "name": "Liji A Chacko"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.1",
+          "name": "Alvin K Pradeep"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.2",
+          "name": "Abin K Pradeep"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Pradeep K Philip",
+      "match_evidence": "Named parents in this Pradeep family panel",
+      "file": "8E-2.2.2.1.4.2.png",
+      "sha256": "71305a572022f2d6494f2e69776574830c06be88cb8e7aee9b50176cea7be1ff"
+    },
+    {
+      "source_photo_number": 19,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        86.41,
+        125.29,
+        177.36,
+        216.24
+      ],
+      "crop_box_px": [
+        47,
+        93,
+        217,
+        285
+      ],
+      "width": 170,
+      "height": 192,
+      "member_id": "8E-2.2.2.1.4.2S",
+      "person_name": "Liji A Chacko",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo19-person02.png",
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "caption": "Pradeep K. Philip, Liji A. Chacko, Alwin and Abin.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.2",
+          "name": "Pradeep K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.2S",
+          "name": "Liji A Chacko"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.1",
+          "name": "Alvin K Pradeep"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.2",
+          "name": "Abin K Pradeep"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Ligi A Chacko",
+      "match_evidence": "Caption wife Ligi A Chacko; Liji spelling variant",
+      "file": "8E-2.2.2.1.4.2S.png",
+      "sha256": "ae371210d55ee1b1e45598c26fe7f0ad64b202b73e0fc6d2317efbccfb9b1501"
+    },
+    {
+      "source_photo_number": 19,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        327.57,
+        357.28,
+        405.46,
+        435.16
+      ],
+      "crop_box_px": [
+        294,
+        330,
+        439,
+        494
+      ],
+      "width": 145,
+      "height": 164,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo19-person03.png",
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "caption": "Pradeep K. Philip, Liji A. Chacko, Alwin and Abin.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.2",
+          "name": "Pradeep K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.2S",
+          "name": "Liji A Chacko"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.1",
+          "name": "Alvin K Pradeep"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.2",
+          "name": "Abin K Pradeep"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 19,
+      "person_number": 4,
+      "book_page": 281,
+      "face_box_px": [
+        134.77,
+        451.62,
+        210.73,
+        527.59
+      ],
+      "crop_box_px": [
+        102,
+        425,
+        244,
+        585
+      ],
+      "width": 142,
+      "height": 160,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo19-person04.png",
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png",
+      "caption": "Pradeep K. Philip, Liji A. Chacko, Alwin and Abin.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.2",
+          "name": "Pradeep K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.2S",
+          "name": "Liji A Chacko"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.1",
+          "name": "Alvin K Pradeep"
+        },
+        {
+          "id": "9E-2.2.2.1.4.2.2",
+          "name": "Abin K Pradeep"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 20,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        60.74,
+        92.37,
+        183.0,
+        214.63
+      ],
+      "crop_box_px": [
+        8,
+        49,
+        235,
+        307
+      ],
+      "width": 227,
+      "height": 258,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo20-person01.png",
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "caption": "Pramod K. Philip, Liji Philippose and Ameya Sosa Pramod.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.3",
+          "name": "Pramod K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.3S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9E-2.2.2.1.4.3.1",
+          "name": "Ameya Sosa Pramod"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption Liji Philippose has no named match; the existing spouse record is Unknown."
+    },
+    {
+      "source_photo_number": 20,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        335.3,
+        55.93,
+        435.08,
+        155.72
+      ],
+      "crop_box_px": [
+        292,
+        21,
+        478,
+        231
+      ],
+      "width": 186,
+      "height": 210,
+      "member_id": "8E-2.2.2.1.4.3",
+      "person_name": "Pramod K Philip",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo20-person02.png",
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "caption": "Pramod K. Philip, Liji Philippose and Ameya Sosa Pramod.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.3",
+          "name": "Pramod K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.3S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9E-2.2.2.1.4.3.1",
+          "name": "Ameya Sosa Pramod"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Promod K Philip",
+      "match_evidence": "Named Pramod family panel; spelling variant",
+      "file": "8E-2.2.2.1.4.3.png",
+      "sha256": "7f31c556dc42b5583e2ff572d630a5d4d114148ba44f4b3f03920c43262c4f8f"
+    },
+    {
+      "source_photo_number": 20,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        235.52,
+        242.29,
+        318.91,
+        325.67
+      ],
+      "crop_box_px": [
+        200,
+        213,
+        355,
+        360
+      ],
+      "width": 155,
+      "height": 147,
+      "member_id": "9E-2.2.2.1.4.3.1",
+      "person_name": "Ameya Sosa Pramod",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p281-photo20-person03.png",
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png",
+      "caption": "Pramod K. Philip, Liji Philippose and Ameya Sosa Pramod.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.2.1.4.3",
+          "name": "Pramod K Philip"
+        },
+        {
+          "id": "8E-2.2.2.1.4.3S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9E-2.2.2.1.4.3.1",
+          "name": "Ameya Sosa Pramod"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Ameya Sosa Promod",
+      "match_evidence": "The sole child named in this three-person panel",
+      "file": "9E-2.2.2.1.4.3.1.png",
+      "sha256": "f52b2a7c301eabe4747c0158c77c5167a4d974b0eec0f429f85e44bc15142326"
+    },
+    {
+      "source_photo_number": 21,
+      "person_number": 1,
+      "book_page": 283,
+      "face_box_px": [
+        381.69,
+        139.95,
+        599.2,
+        357.45
+      ],
+      "crop_box_px": [
+        289,
+        63,
+        692,
+        521
+      ],
+      "width": 403,
+      "height": 458,
+      "member_id": "7E-2.2.2.2.5",
+      "person_name": "K Abraham Thomas",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p283-photo21-person01.png",
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg",
+      "caption": "Pastor Abraham Thomas and wife, Kunnumpurathu Maramon House, Chalakkara, Maramon.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.2.2.5",
+          "name": "K Abraham Thomas"
+        },
+        {
+          "id": "7E-2.2.2.2.5S",
+          "name": "Sosamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Pastor Abraham Thomas",
+      "match_evidence": "Pastor Abraham Thomas couple photograph caption and biography",
+      "file": "7E-2.2.2.2.5.png",
+      "sha256": "b2971ccb4945dab23ecc9d63f9b3903a134fc3adef1dc0c7bcc1e3df39520e87"
+    },
+    {
+      "source_photo_number": 21,
+      "person_number": 2,
+      "book_page": 283,
+      "face_box_px": [
+        811.8,
+        252.51,
+        1016.86,
+        457.57
+      ],
+      "crop_box_px": [
+        724,
+        180,
+        1105,
+        612
+      ],
+      "width": 381,
+      "height": 432,
+      "member_id": "7E-2.2.2.2.5S",
+      "person_name": "Sosamma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p283-photo21-person02.png",
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg",
+      "caption": "Pastor Abraham Thomas and wife, Kunnumpurathu Maramon House, Chalakkara, Maramon.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.2.2.5",
+          "name": "K Abraham Thomas"
+        },
+        {
+          "id": "7E-2.2.2.2.5S",
+          "name": "Sosamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Sosamma",
+      "match_evidence": "Spouse named in the adjacent biography for this couple",
+      "file": "7E-2.2.2.2.5S.png",
+      "sha256": "ac6a5cc90bd056e775557bcd30c0dd9a121e81531ba980af0b5c0021e4805ed8"
+    },
+    {
+      "source_photo_number": 22,
+      "person_number": 1,
+      "book_page": 288,
+      "face_box_px": [
+        165.77,
+        75.18,
+        260.27,
+        169.68
+      ],
+      "crop_box_px": [
+        125,
+        42,
+        301,
+        205
+      ],
+      "width": 176,
+      "height": 163,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p288-photo22-person01.png",
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "caption": "K. A. George (Kunjumon), Amminikutty (Mary), Nancy and Navin.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.3.1.3",
+          "name": "George (Kunjumon)"
+        },
+        {
+          "id": "7E-2.2.3.1.3S",
+          "name": "Amminikutty"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 22,
+      "person_number": 2,
+      "book_page": 288,
+      "face_box_px": [
+        508.2,
+        82.85,
+        594.19,
+        168.84
+      ],
+      "crop_box_px": [
+        471,
+        52,
+        631,
+        214
+      ],
+      "width": 160,
+      "height": 162,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p288-photo22-person02.png",
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "caption": "K. A. George (Kunjumon), Amminikutty (Mary), Nancy and Navin.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.3.1.3",
+          "name": "George (Kunjumon)"
+        },
+        {
+          "id": "7E-2.2.3.1.3S",
+          "name": "Amminikutty"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 22,
+      "person_number": 3,
+      "book_page": 288,
+      "face_box_px": [
+        246.6,
+        205.62,
+        351.08,
+        310.1
+      ],
+      "crop_box_px": [
+        202,
+        170,
+        396,
+        389
+      ],
+      "width": 194,
+      "height": 219,
+      "member_id": "7E-2.2.3.1.3",
+      "person_name": "George (Kunjumon)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p288-photo22-person03.png",
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "caption": "K. A. George (Kunjumon), Amminikutty (Mary), Nancy and Navin.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.3.1.3",
+          "name": "George (Kunjumon)"
+        },
+        {
+          "id": "7E-2.2.3.1.3S",
+          "name": "Amminikutty"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "K. A. George (Kunjumon)",
+      "match_evidence": "Caption names George and wife; parents row in family photo",
+      "file": "7E-2.2.3.1.3.png",
+      "sha256": "0666e510be41c07f2f0f802a6b56d9f0818109877c6fda00866da4af1395fb7c"
+    },
+    {
+      "source_photo_number": 22,
+      "person_number": 4,
+      "book_page": 288,
+      "face_box_px": [
+        432.03,
+        214.61,
+        533.6,
+        316.18
+      ],
+      "crop_box_px": [
+        388,
+        179,
+        577,
+        393
+      ],
+      "width": 189,
+      "height": 214,
+      "member_id": "7E-2.2.3.1.3S",
+      "person_name": "Amminikutty",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p288-photo22-person04.png",
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg",
+      "caption": "K. A. George (Kunjumon), Amminikutty (Mary), Nancy and Navin.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.3.1.3",
+          "name": "George (Kunjumon)"
+        },
+        {
+          "id": "7E-2.2.3.1.3S",
+          "name": "Amminikutty"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Amminikutty (Marry)",
+      "match_evidence": "Caption explicitly names the wife Amminikutty (Mary)",
+      "file": "7E-2.2.3.1.3S.png",
+      "sha256": "b96047833236cf058c018a5c48209018eb1c5d04401944a788a34f76777d8b2e"
+    },
+    {
+      "source_photo_number": 23,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        127.7,
+        48.39,
+        191.66,
+        112.35
+      ],
+      "crop_box_px": [
+        100,
+        26,
+        219,
+        161
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": "7E-2.2.4.1.1",
+      "person_name": "Samuel (Kunjoonjukutty)",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p289-photo23-person01.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png",
+      "caption": "K. V. Samuel (Kunjukutty) and Mariamma.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.4.1.1",
+          "name": "Samuel (Kunjoonjukutty)"
+        },
+        {
+          "id": "7E-2.2.4.1.1S",
+          "name": "Mariyamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "K. V. Samuel (Kunjukutty)",
+      "match_evidence": "Named Samuel and Mariamma couple panel",
+      "file": "7E-2.2.4.1.1.png",
+      "sha256": "aeaf6b6cc7e2c04527a79f1672a2a4ba8f9fb9a0ed5a8256349d4abe53b9d37f"
+    },
+    {
+      "source_photo_number": 23,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        279.2,
+        86.81,
+        343.17,
+        150.78
+      ],
+      "crop_box_px": [
+        252,
+        64,
+        371,
+        199
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": "7E-2.2.4.1.1S",
+      "person_name": "Mariyamma",
+      "review_notes": [],
+      "source_crop_filename": "KUN-p289-photo23-person02.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png",
+      "caption": "K. V. Samuel (Kunjukutty) and Mariamma.",
+      "candidate_members": [
+        {
+          "id": "7E-2.2.4.1.1",
+          "name": "Samuel (Kunjoonjukutty)"
+        },
+        {
+          "id": "7E-2.2.4.1.1S",
+          "name": "Mariyamma"
+        }
+      ],
+      "status": "caption_based_name_match",
+      "caption_name": "Mariamma",
+      "match_evidence": "Named couple panel; Mariyamma spelling variant",
+      "file": "7E-2.2.4.1.1S.png",
+      "sha256": "12b8e11105b50545db558b44930772d795d09e5c38364488f06ce743c3467187"
+    },
+    {
+      "source_photo_number": 24,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        87.95,
+        102.71,
+        131.95,
+        146.71
+      ],
+      "crop_box_px": [
+        69,
+        87,
+        148,
+        180
+      ],
+      "width": 79,
+      "height": 93,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo24-person01.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "caption": "Samuel Varghese (Babu) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.1",
+          "name": "Varghese (Babu)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 24,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        440.09,
+        117.5,
+        483.36,
+        160.77
+      ],
+      "crop_box_px": [
+        421,
+        102,
+        502,
+        194
+      ],
+      "width": 81,
+      "height": 92,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo24-person02.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "caption": "Samuel Varghese (Babu) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.1",
+          "name": "Varghese (Babu)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 24,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        148.59,
+        133.87,
+        193.82,
+        179.09
+      ],
+      "crop_box_px": [
+        132,
+        118,
+        214,
+        214
+      ],
+      "width": 82,
+      "height": 96,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo24-person03.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "caption": "Samuel Varghese (Babu) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.1",
+          "name": "Varghese (Babu)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 24,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        242.89,
+        144.72,
+        287.16,
+        188.99
+      ],
+      "crop_box_px": [
+        224,
+        129,
+        306,
+        223
+      ],
+      "width": 82,
+      "height": 94,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo24-person04.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "caption": "Samuel Varghese (Babu) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.1",
+          "name": "Varghese (Babu)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 24,
+      "person_number": 5,
+      "book_page": 289,
+      "face_box_px": [
+        356.42,
+        166.52,
+        398.84,
+        208.94
+      ],
+      "crop_box_px": [
+        338,
+        151,
+        417,
+        241
+      ],
+      "width": 79,
+      "height": 90,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo24-person05.png",
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png",
+      "caption": "Samuel Varghese (Babu) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.1",
+          "name": "Varghese (Babu)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 25,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        370.98,
+        33.89,
+        427.51,
+        90.43
+      ],
+      "crop_box_px": [
+        346,
+        14,
+        452,
+        133
+      ],
+      "width": 106,
+      "height": 119,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo25-person01.png",
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "caption": "Varkey Samuel (Reji) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.2",
+          "name": "Varkey (Reji)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 25,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        77.62,
+        94.9,
+        127.6,
+        144.88
+      ],
+      "crop_box_px": [
+        56,
+        77,
+        149,
+        183
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo25-person02.png",
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "caption": "Varkey Samuel (Reji) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.2",
+          "name": "Varkey (Reji)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 25,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        170.49,
+        76.58,
+        220.54,
+        126.63
+      ],
+      "crop_box_px": [
+        149,
+        59,
+        242,
+        165
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo25-person03.png",
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "caption": "Varkey Samuel (Reji) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.2",
+          "name": "Varkey (Reji)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 25,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        292.14,
+        85.75,
+        343.52,
+        137.13
+      ],
+      "crop_box_px": [
+        270,
+        67,
+        366,
+        176
+      ],
+      "width": 96,
+      "height": 109,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo25-person04.png",
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png",
+      "caption": "Varkey Samuel (Reji) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.2",
+          "name": "Varkey (Reji)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 26,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        176.97,
+        53.19,
+        233.67,
+        109.9
+      ],
+      "crop_box_px": [
+        152,
+        33,
+        258,
+        153
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo26-person01.png",
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "caption": "Abraham Samuel (Roy) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.3",
+          "name": "Abraham (Roy)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 26,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        302.39,
+        48.27,
+        362.73,
+        108.61
+      ],
+      "crop_box_px": [
+        276,
+        27,
+        389,
+        154
+      ],
+      "width": 113,
+      "height": 127,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p289-photo26-person02.png",
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "caption": "Abraham Samuel (Roy) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.3",
+          "name": "Abraham (Roy)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 26,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        215.58,
+        153.23,
+        276.62,
+        214.26
+      ],
+      "crop_box_px": [
+        189,
+        131,
+        303,
+        261
+      ],
+      "width": 114,
+      "height": 130,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p289-photo26-person03.png",
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "caption": "Abraham Samuel (Roy) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.3",
+          "name": "Abraham (Roy)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 26,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        368.15,
+        211.06,
+        421.62,
+        264.53
+      ],
+      "crop_box_px": [
+        345,
+        192,
+        445,
+        305
+      ],
+      "width": 100,
+      "height": 113,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p289-photo26-person04.png",
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png",
+      "caption": "Abraham Samuel (Roy) and family.",
+      "candidate_members": [
+        {
+          "id": "8E-2.2.4.1.1.3",
+          "name": "Abraham (Roy)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 1,
+      "book_page": 291,
+      "face_box_px": [
+        158.9,
+        70.46,
+        215.68,
+        127.25
+      ],
+      "crop_box_px": [
+        134,
+        50,
+        240,
+        170
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person01.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 2,
+      "book_page": 291,
+      "face_box_px": [
+        412.48,
+        101.31,
+        464.27,
+        153.1
+      ],
+      "crop_box_px": [
+        390,
+        83,
+        487,
+        192
+      ],
+      "width": 97,
+      "height": 109,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person02.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 3,
+      "book_page": 291,
+      "face_box_px": [
+        302.4,
+        112.97,
+        352.58,
+        163.15
+      ],
+      "crop_box_px": [
+        281,
+        95,
+        374,
+        201
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person03.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 4,
+      "book_page": 291,
+      "face_box_px": [
+        523.71,
+        140.55,
+        570.1,
+        186.95
+      ],
+      "crop_box_px": [
+        503,
+        124,
+        590,
+        222
+      ],
+      "width": 87,
+      "height": 98,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person04.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 5,
+      "book_page": 291,
+      "face_box_px": [
+        668.5,
+        124.08,
+        719.7,
+        175.29
+      ],
+      "crop_box_px": [
+        646,
+        106,
+        742,
+        211
+      ],
+      "width": 96,
+      "height": 105,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person05.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 6,
+      "book_page": 291,
+      "face_box_px": [
+        83.01,
+        190.07,
+        148.57,
+        255.63
+      ],
+      "crop_box_px": [
+        55,
+        167,
+        177,
+        305
+      ],
+      "width": 122,
+      "height": 138,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p291-photo27-person06.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 7,
+      "book_page": 291,
+      "face_box_px": [
+        238.44,
+        215.73,
+        296.22,
+        273.52
+      ],
+      "crop_box_px": [
+        213,
+        195,
+        321,
+        276
+      ],
+      "width": 108,
+      "height": 81,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face",
+        "tight crop around adjacent people"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person07.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 8,
+      "book_page": 291,
+      "face_box_px": [
+        394.47,
+        217.47,
+        455.24,
+        278.25
+      ],
+      "crop_box_px": [
+        368,
+        196,
+        475,
+        324
+      ],
+      "width": 107,
+      "height": 128,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p291-photo27-person08.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 9,
+      "book_page": 291,
+      "face_box_px": [
+        620.0,
+        211.92,
+        667.48,
+        259.41
+      ],
+      "crop_box_px": [
+        612,
+        195,
+        688,
+        296
+      ],
+      "width": 76,
+      "height": 101,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person09.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 10,
+      "book_page": 291,
+      "face_box_px": [
+        475.95,
+        269.52,
+        535.64,
+        329.21
+      ],
+      "crop_box_px": [
+        456,
+        248,
+        551,
+        374
+      ],
+      "width": 95,
+      "height": 126,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person10.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 11,
+      "book_page": 291,
+      "face_box_px": [
+        551.88,
+        238.85,
+        611.07,
+        298.04
+      ],
+      "crop_box_px": [
+        536,
+        218,
+        619,
+        343
+      ],
+      "width": 83,
+      "height": 125,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person11.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 12,
+      "book_page": 291,
+      "face_box_px": [
+        280.35,
+        276.09,
+        333.89,
+        329.63
+      ],
+      "crop_box_px": [
+        257,
+        274,
+        357,
+        370
+      ],
+      "width": 100,
+      "height": 96,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p291-photo27-person12.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 27,
+      "person_number": 13,
+      "book_page": 291,
+      "face_box_px": [
+        732.36,
+        273.84,
+        793.49,
+        334.98
+      ],
+      "crop_box_px": [
+        706,
+        252,
+        820,
+        381
+      ],
+      "width": 114,
+      "height": 129,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p291-photo27-person13.png",
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg",
+      "caption": "Saramma Abraham and family, Puthen Kannothu, Kunnumpuram.",
+      "candidate_members": [],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 1,
+      "book_page": 293,
+      "face_box_px": [
+        170.91,
+        98.9,
+        221.41,
+        149.4
+      ],
+      "crop_box_px": [
+        149,
+        81,
+        243,
+        188
+      ],
+      "width": 94,
+      "height": 107,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person01.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 2,
+      "book_page": 293,
+      "face_box_px": [
+        275.88,
+        107.59,
+        331.28,
+        163.0
+      ],
+      "crop_box_px": [
+        252,
+        88,
+        355,
+        205
+      ],
+      "width": 103,
+      "height": 117,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person02.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 3,
+      "book_page": 293,
+      "face_box_px": [
+        71.87,
+        127.73,
+        126.46,
+        182.32
+      ],
+      "crop_box_px": [
+        48,
+        108,
+        150,
+        224
+      ],
+      "width": 102,
+      "height": 116,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person03.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 4,
+      "book_page": 293,
+      "face_box_px": [
+        360.19,
+        157.55,
+        412.74,
+        210.1
+      ],
+      "crop_box_px": [
+        337,
+        139,
+        436,
+        250
+      ],
+      "width": 99,
+      "height": 111,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person04.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 5,
+      "book_page": 293,
+      "face_box_px": [
+        700.24,
+        142.21,
+        748.77,
+        190.73
+      ],
+      "crop_box_px": [
+        679,
+        125,
+        770,
+        228
+      ],
+      "width": 91,
+      "height": 103,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person05.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 6,
+      "book_page": 293,
+      "face_box_px": [
+        493.18,
+        190.5,
+        541.76,
+        239.08
+      ],
+      "crop_box_px": [
+        472,
+        173,
+        563,
+        276
+      ],
+      "width": 91,
+      "height": 103,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person06.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 7,
+      "book_page": 293,
+      "face_box_px": [
+        591.93,
+        178.46,
+        641.34,
+        227.88
+      ],
+      "crop_box_px": [
+        570,
+        161,
+        663,
+        265
+      ],
+      "width": 93,
+      "height": 104,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person07.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 8,
+      "book_page": 293,
+      "face_box_px": [
+        957.52,
+        163.39,
+        1014.85,
+        220.73
+      ],
+      "crop_box_px": [
+        933,
+        143,
+        1040,
+        264
+      ],
+      "width": 107,
+      "height": 121,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person08.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 28,
+      "person_number": 9,
+      "book_page": 293,
+      "face_box_px": [
+        833.85,
+        199.48,
+        885.6,
+        251.22
+      ],
+      "crop_box_px": [
+        811,
+        181,
+        908,
+        291
+      ],
+      "width": 97,
+      "height": 110,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p293-photo28-person09.png",
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg",
+      "caption": "K. P. George, A. S. Ishar Apartment, Bopadi, Khadki, Pune.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.1",
+          "name": "George (Georgekutty)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 1,
+      "book_page": 295,
+      "face_box_px": [
+        193.35,
+        19.11,
+        259.89,
+        85.65
+      ],
+      "crop_box_px": [
+        165,
+        0,
+        289,
+        136
+      ],
+      "width": 124,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person01.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 2,
+      "book_page": 295,
+      "face_box_px": [
+        365.9,
+        49.54,
+        433.42,
+        117.06
+      ],
+      "crop_box_px": [
+        337,
+        25,
+        463,
+        168
+      ],
+      "width": 126,
+      "height": 143,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person02.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 3,
+      "book_page": 295,
+      "face_box_px": [
+        705.06,
+        26.54,
+        773.31,
+        94.79
+      ],
+      "crop_box_px": [
+        676,
+        2,
+        803,
+        146
+      ],
+      "width": 127,
+      "height": 144,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person03.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 4,
+      "book_page": 295,
+      "face_box_px": [
+        72.22,
+        59.62,
+        139.28,
+        126.68
+      ],
+      "crop_box_px": [
+        43,
+        36,
+        168,
+        177
+      ],
+      "width": 125,
+      "height": 141,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person04.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 5,
+      "book_page": 295,
+      "face_box_px": [
+        471.04,
+        68.65,
+        535.05,
+        132.66
+      ],
+      "crop_box_px": [
+        443,
+        46,
+        563,
+        181
+      ],
+      "width": 120,
+      "height": 135,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person05.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 6,
+      "book_page": 295,
+      "face_box_px": [
+        619.35,
+        82.5,
+        666.95,
+        130.1
+      ],
+      "crop_box_px": [
+        599,
+        65,
+        688,
+        166
+      ],
+      "width": 89,
+      "height": 101,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_crop_filename": "KUN-p295-photo29-person06.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 7,
+      "book_page": 295,
+      "face_box_px": [
+        875.54,
+        72.8,
+        939.99,
+        137.26
+      ],
+      "crop_box_px": [
+        848,
+        50,
+        968,
+        186
+      ],
+      "width": 120,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person07.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 8,
+      "book_page": 295,
+      "face_box_px": [
+        492.08,
+        213.21,
+        560.43,
+        281.56
+      ],
+      "crop_box_px": [
+        463,
+        189,
+        590,
+        333
+      ],
+      "width": 127,
+      "height": 144,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person08.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 9,
+      "book_page": 295,
+      "face_box_px": [
+        629.31,
+        242.59,
+        689.71,
+        302.99
+      ],
+      "crop_box_px": [
+        603,
+        221,
+        716,
+        349
+      ],
+      "width": 113,
+      "height": 128,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person09.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 29,
+      "person_number": 10,
+      "book_page": 295,
+      "face_box_px": [
+        277.44,
+        276.45,
+        346.74,
+        345.74
+      ],
+      "crop_box_px": [
+        247,
+        252,
+        377,
+        398
+      ],
+      "width": 130,
+      "height": 146,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo29-person10.png",
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg",
+      "caption": "Abraham Philip and family, Kannothu, Kuttapuzha, Thiruvalla.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.3",
+          "name": "Abraham (Kunjavarachan)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 1,
+      "book_page": 295,
+      "face_box_px": [
+        505.67,
+        57.81,
+        617.49,
+        169.62
+      ],
+      "crop_box_px": [
+        458,
+        18,
+        666,
+        254
+      ],
+      "width": 208,
+      "height": 236,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person01.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 2,
+      "book_page": 295,
+      "face_box_px": [
+        841.66,
+        39.93,
+        948.96,
+        147.23
+      ],
+      "crop_box_px": [
+        796,
+        2,
+        995,
+        228
+      ],
+      "width": 199,
+      "height": 226,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person02.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 3,
+      "book_page": 295,
+      "face_box_px": [
+        69.51,
+        177.67,
+        169.58,
+        277.74
+      ],
+      "crop_box_px": [
+        26,
+        142,
+        213,
+        353
+      ],
+      "width": 187,
+      "height": 211,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person03.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 4,
+      "book_page": 295,
+      "face_box_px": [
+        332.13,
+        175.35,
+        430.03,
+        273.24
+      ],
+      "crop_box_px": [
+        290,
+        141,
+        472,
+        347
+      ],
+      "width": 182,
+      "height": 206,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person04.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 5,
+      "book_page": 295,
+      "face_box_px": [
+        742.0,
+        309.96,
+        846.43,
+        414.4
+      ],
+      "crop_box_px": [
+        697,
+        273,
+        891,
+        493
+      ],
+      "width": 194,
+      "height": 220,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person05.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    },
+    {
+      "source_photo_number": 30,
+      "person_number": 6,
+      "book_page": 295,
+      "face_box_px": [
+        476.49,
+        406.5,
+        577.12,
+        507.13
+      ],
+      "crop_box_px": [
+        433,
+        371,
+        620,
+        583
+      ],
+      "width": 187,
+      "height": 212,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_crop_filename": "KUN-p295-photo30-person06.png",
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg",
+      "caption": "K. P. John and family, Kannoth House, Kuttapuzha.",
+      "candidate_members": [
+        {
+          "id": "7E-2.3.1.3.4",
+          "name": "John (Johny)"
+        }
+      ],
+      "status": "pending_caption_or_position_confirmation",
+      "reason": "Caption does not establish a unique member and individual position."
+    }
+  ]
+}
