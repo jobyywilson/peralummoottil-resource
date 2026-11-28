@@ -1,0 +1,2977 @@
+{
+  "source_directory": "Kunnumpurath family photos",
+  "portrait_count": 120,
+  "source_photo_count": 30,
+  "identities_assigned": false,
+  "notes": "Portraits are crops of the original pixels. No facial reconstruction, retouching, background replacement or added image text. Numbering is by source photo, then row and left-to-right position. Quality varies with source resolution.",
+  "portraits": [
+    {
+      "file": "KUN-p270-photo01-person01.png",
+      "source_photo_number": 1,
+      "person_number": 1,
+      "book_page": 270,
+      "face_box_px": [
+        62.76,
+        195.66,
+        222.32,
+        355.23
+      ],
+      "crop_box_px": [
+        0,
+        139,
+        291,
+        475
+      ],
+      "width": 291,
+      "height": 336,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg"
+    },
+    {
+      "file": "KUN-p270-photo01-person02.png",
+      "source_photo_number": 1,
+      "person_number": 2,
+      "book_page": 270,
+      "face_box_px": [
+        453.36,
+        143.64,
+        584.71,
+        274.99
+      ],
+      "crop_box_px": [
+        397,
+        97,
+        624,
+        374
+      ],
+      "width": 227,
+      "height": 277,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p270-thomas-varghese-achamma.jpg"
+    },
+    {
+      "file": "KUN-p271-photo02-person01.png",
+      "source_photo_number": 2,
+      "person_number": 1,
+      "book_page": 271,
+      "face_box_px": [
+        71.57,
+        78.82,
+        205.86,
+        213.11
+      ],
+      "crop_box_px": [
+        14,
+        31,
+        263,
+        314
+      ],
+      "width": 249,
+      "height": 283,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg"
+    },
+    {
+      "file": "KUN-p271-photo02-person02.png",
+      "source_photo_number": 2,
+      "person_number": 2,
+      "book_page": 271,
+      "face_box_px": [
+        298.44,
+        81.48,
+        439.71,
+        222.75
+      ],
+      "crop_box_px": [
+        238,
+        32,
+        497,
+        329
+      ],
+      "width": 259,
+      "height": 297,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p271-varghese-mathen-eliyamma.jpg"
+    },
+    {
+      "file": "KUN-p272-photo03-person01.png",
+      "source_photo_number": 3,
+      "person_number": 1,
+      "book_page": 272,
+      "face_box_px": [
+        822.91,
+        71.78,
+        909.92,
+        158.79
+      ],
+      "crop_box_px": [
+        785,
+        41,
+        947,
+        225
+      ],
+      "width": 162,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p272-photo03-person02.png",
+      "source_photo_number": 3,
+      "person_number": 2,
+      "book_page": 272,
+      "face_box_px": [
+        40.05,
+        154.39,
+        302.13,
+        416.47
+      ],
+      "crop_box_px": [
+        0,
+        62,
+        414,
+        521
+      ],
+      "width": 414,
+      "height": 459,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p272-photo03-person03.png",
+      "source_photo_number": 3,
+      "person_number": 3,
+      "book_page": 272,
+      "face_box_px": [
+        474.25,
+        151.1,
+        560.07,
+        236.92
+      ],
+      "crop_box_px": [
+        437,
+        121,
+        597,
+        302
+      ],
+      "width": 160,
+      "height": 181,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p272-photo03-person04.png",
+      "source_photo_number": 3,
+      "person_number": 4,
+      "book_page": 272,
+      "face_box_px": [
+        666.02,
+        155.35,
+        740.11,
+        229.43
+      ],
+      "crop_box_px": [
+        634,
+        129,
+        772,
+        285
+      ],
+      "width": 138,
+      "height": 156,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p272-am-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p273-photo04-person01.png",
+      "source_photo_number": 4,
+      "person_number": 1,
+      "book_page": 273,
+      "face_box_px": [
+        729.54,
+        76.44,
+        814.74,
+        161.64
+      ],
+      "crop_box_px": [
+        693,
+        46,
+        851,
+        226
+      ],
+      "width": 158,
+      "height": 180,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person02.png",
+      "source_photo_number": 4,
+      "person_number": 2,
+      "book_page": 273,
+      "face_box_px": [
+        930.82,
+        114.23,
+        1013.37,
+        196.78
+      ],
+      "crop_box_px": [
+        895,
+        85,
+        1042,
+        259
+      ],
+      "width": 147,
+      "height": 174,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person03.png",
+      "source_photo_number": 4,
+      "person_number": 3,
+      "book_page": 273,
+      "face_box_px": [
+        1152.51,
+        96.23,
+        1238.97,
+        182.69
+      ],
+      "crop_box_px": [
+        1115,
+        65,
+        1276,
+        238
+      ],
+      "width": 161,
+      "height": 173,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person04.png",
+      "source_photo_number": 4,
+      "person_number": 4,
+      "book_page": 273,
+      "face_box_px": [
+        144.61,
+        194.11,
+        231.89,
+        281.38
+      ],
+      "crop_box_px": [
+        107,
+        163,
+        269,
+        347
+      ],
+      "width": 162,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person05.png",
+      "source_photo_number": 4,
+      "person_number": 5,
+      "book_page": 273,
+      "face_box_px": [
+        379.25,
+        154.31,
+        469.26,
+        244.33
+      ],
+      "crop_box_px": [
+        340,
+        122,
+        508,
+        312
+      ],
+      "width": 168,
+      "height": 190,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person06.png",
+      "source_photo_number": 4,
+      "person_number": 6,
+      "book_page": 273,
+      "face_box_px": [
+        592.69,
+        170.08,
+        672.04,
+        249.43
+      ],
+      "crop_box_px": [
+        558,
+        142,
+        706,
+        309
+      ],
+      "width": 148,
+      "height": 167,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person07.png",
+      "source_photo_number": 4,
+      "person_number": 7,
+      "book_page": 273,
+      "face_box_px": [
+        1042.93,
+        238.31,
+        1124.83,
+        320.21
+      ],
+      "crop_box_px": [
+        1008,
+        209,
+        1160,
+        382
+      ],
+      "width": 152,
+      "height": 173,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p273-photo04-person08.png",
+      "source_photo_number": 4,
+      "person_number": 8,
+      "book_page": 273,
+      "face_box_px": [
+        311.71,
+        516.97,
+        415.07,
+        620.33
+      ],
+      "crop_box_px": [
+        267,
+        480,
+        459,
+        698
+      ],
+      "width": 192,
+      "height": 218,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p273-saji-varghese-family.png"
+    },
+    {
+      "file": "KUN-p274-photo05-person01.png",
+      "source_photo_number": 5,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        88.89,
+        45.3,
+        167.23,
+        123.63
+      ],
+      "crop_box_px": [
+        55,
+        17,
+        201,
+        183
+      ],
+      "width": 146,
+      "height": 166,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png"
+    },
+    {
+      "file": "KUN-p274-photo05-person02.png",
+      "source_photo_number": 5,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        246.36,
+        103.1,
+        337.81,
+        194.55
+      ],
+      "crop_box_px": [
+        207,
+        71,
+        377,
+        264
+      ],
+      "width": 170,
+      "height": 193,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-chacko-elikutty.png"
+    },
+    {
+      "file": "KUN-p274-photo06-person01.png",
+      "source_photo_number": 6,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        242.09,
+        36.28,
+        311.19,
+        105.38
+      ],
+      "crop_box_px": [
+        212,
+        12,
+        341,
+        158
+      ],
+      "width": 129,
+      "height": 146,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png"
+    },
+    {
+      "file": "KUN-p274-photo06-person02.png",
+      "source_photo_number": 6,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        84.7,
+        79.68,
+        154.58,
+        149.57
+      ],
+      "crop_box_px": [
+        55,
+        55,
+        185,
+        202
+      ],
+      "width": 130,
+      "height": 147,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-abraham-susamma.png"
+    },
+    {
+      "file": "KUN-p274-photo07-person01.png",
+      "source_photo_number": 7,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        104.7,
+        41.96,
+        168.73,
+        105.99
+      ],
+      "crop_box_px": [
+        77,
+        19,
+        196,
+        155
+      ],
+      "width": 119,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png"
+    },
+    {
+      "file": "KUN-p274-photo07-person02.png",
+      "source_photo_number": 7,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.33,
+        62.34,
+        317.32,
+        127.33
+      ],
+      "crop_box_px": [
+        224,
+        39,
+        345,
+        177
+      ],
+      "width": 121,
+      "height": 138,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-varghese-jaimole.png"
+    },
+    {
+      "file": "KUN-p274-photo08-person01.png",
+      "source_photo_number": 8,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        78.11,
+        48.37,
+        183.64,
+        153.9
+      ],
+      "crop_box_px": [
+        33,
+        11,
+        229,
+        234
+      ],
+      "width": 196,
+      "height": 223,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png"
+    },
+    {
+      "file": "KUN-p274-photo08-person02.png",
+      "source_photo_number": 8,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        337.84,
+        53.83,
+        446.32,
+        162.31
+      ],
+      "crop_box_px": [
+        291,
+        15,
+        486,
+        244
+      ],
+      "width": 195,
+      "height": 229,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-thomas-susy.png"
+    },
+    {
+      "file": "KUN-p274-photo09-person01.png",
+      "source_photo_number": 9,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        49.67,
+        41.2,
+        150.93,
+        142.47
+      ],
+      "crop_box_px": [
+        6,
+        5,
+        194,
+        219
+      ],
+      "width": 188,
+      "height": 214,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png"
+    },
+    {
+      "file": "KUN-p274-photo09-person02.png",
+      "source_photo_number": 9,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        230.06,
+        59.37,
+        344.99,
+        174.3
+      ],
+      "crop_box_px": [
+        181,
+        19,
+        373,
+        245
+      ],
+      "width": 192,
+      "height": 226,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-mathen-rahel.png"
+    },
+    {
+      "file": "KUN-p274-photo10-person01.png",
+      "source_photo_number": 10,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        78.37,
+        68.28,
+        159.79,
+        149.7
+      ],
+      "crop_box_px": [
+        43,
+        39,
+        195,
+        211
+      ],
+      "width": 152,
+      "height": 172,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png"
+    },
+    {
+      "file": "KUN-p274-photo10-person02.png",
+      "source_photo_number": 10,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        251.39,
+        47.31,
+        335.36,
+        131.28
+      ],
+      "crop_box_px": [
+        215,
+        17,
+        372,
+        195
+      ],
+      "width": 157,
+      "height": 178,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-mathew-maya.png"
+    },
+    {
+      "file": "KUN-p274-photo11-person01.png",
+      "source_photo_number": 11,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        97.81,
+        26.55,
+        165.16,
+        93.89
+      ],
+      "crop_box_px": [
+        69,
+        2,
+        194,
+        145
+      ],
+      "width": 125,
+      "height": 143,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png"
+    },
+    {
+      "file": "KUN-p274-photo11-person02.png",
+      "source_photo_number": 11,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.92,
+        105.07,
+        319.63,
+        171.78
+      ],
+      "crop_box_px": [
+        224,
+        81,
+        348,
+        222
+      ],
+      "width": 124,
+      "height": 141,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-thomas-leelamma.png"
+    },
+    {
+      "file": "KUN-p274-photo12-person01.png",
+      "source_photo_number": 12,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        91.26,
+        47.23,
+        178.09,
+        134.06
+      ],
+      "crop_box_px": [
+        54,
+        16,
+        215,
+        200
+      ],
+      "width": 161,
+      "height": 184,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png"
+    },
+    {
+      "file": "KUN-p274-photo12-person02.png",
+      "source_photo_number": 12,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        336.84,
+        142.23,
+        414.73,
+        220.12
+      ],
+      "crop_box_px": [
+        303,
+        114,
+        448,
+        250
+      ],
+      "width": 145,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-scariakutty-eliykutty.png"
+    },
+    {
+      "file": "KUN-p274-photo13-person01.png",
+      "source_photo_number": 13,
+      "person_number": 1,
+      "book_page": 274,
+      "face_box_px": [
+        72.48,
+        41.67,
+        148.08,
+        117.28
+      ],
+      "crop_box_px": [
+        40,
+        15,
+        181,
+        174
+      ],
+      "width": 141,
+      "height": 159,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png"
+    },
+    {
+      "file": "KUN-p274-photo13-person02.png",
+      "source_photo_number": 13,
+      "person_number": 2,
+      "book_page": 274,
+      "face_box_px": [
+        252.08,
+        104.34,
+        336.77,
+        189.04
+      ],
+      "crop_box_px": [
+        216,
+        74,
+        373,
+        253
+      ],
+      "width": 157,
+      "height": 179,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p274-monachen-gracy.png"
+    },
+    {
+      "file": "KUN-p276-photo14-person01.png",
+      "source_photo_number": 14,
+      "person_number": 1,
+      "book_page": 276,
+      "face_box_px": [
+        99.05,
+        35.26,
+        137.91,
+        74.11
+      ],
+      "crop_box_px": [
+        82,
+        21,
+        155,
+        104
+      ],
+      "width": 73,
+      "height": 83,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+    },
+    {
+      "file": "KUN-p276-photo14-person02.png",
+      "source_photo_number": 14,
+      "person_number": 2,
+      "book_page": 276,
+      "face_box_px": [
+        178.17,
+        41.74,
+        217.38,
+        80.95
+      ],
+      "crop_box_px": [
+        161,
+        28,
+        235,
+        111
+      ],
+      "width": 74,
+      "height": 83,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+    },
+    {
+      "file": "KUN-p276-photo14-person03.png",
+      "source_photo_number": 14,
+      "person_number": 3,
+      "book_page": 276,
+      "face_box_px": [
+        79.18,
+        121.17,
+        120.75,
+        162.74
+      ],
+      "crop_box_px": [
+        61,
+        106,
+        139,
+        194
+      ],
+      "width": 78,
+      "height": 88,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+    },
+    {
+      "file": "KUN-p276-photo14-person04.png",
+      "source_photo_number": 14,
+      "person_number": 4,
+      "book_page": 276,
+      "face_box_px": [
+        196.4,
+        115.17,
+        237.64,
+        156.4
+      ],
+      "crop_box_px": [
+        178,
+        100,
+        256,
+        188
+      ],
+      "width": 78,
+      "height": 88,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+    },
+    {
+      "file": "KUN-p276-photo14-person05.png",
+      "source_photo_number": 14,
+      "person_number": 5,
+      "book_page": 276,
+      "face_box_px": [
+        150.2,
+        191.31,
+        193.38,
+        234.5
+      ],
+      "crop_box_px": [
+        131,
+        176,
+        212,
+        267
+      ],
+      "width": 81,
+      "height": 91,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-rajan-family.png"
+    },
+    {
+      "file": "KUN-p276-photo15-person01.png",
+      "source_photo_number": 15,
+      "person_number": 1,
+      "book_page": 276,
+      "face_box_px": [
+        55.63,
+        38.92,
+        90.21,
+        73.5
+      ],
+      "crop_box_px": [
+        40,
+        26,
+        101,
+        83
+      ],
+      "width": 61,
+      "height": 57,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+    },
+    {
+      "file": "KUN-p276-photo15-person02.png",
+      "source_photo_number": 15,
+      "person_number": 2,
+      "book_page": 276,
+      "face_box_px": [
+        101.53,
+        24.07,
+        137.67,
+        60.21
+      ],
+      "crop_box_px": [
+        91,
+        11,
+        154,
+        83
+      ],
+      "width": 63,
+      "height": 72,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+    },
+    {
+      "file": "KUN-p276-photo15-person03.png",
+      "source_photo_number": 15,
+      "person_number": 3,
+      "book_page": 276,
+      "face_box_px": [
+        163.9,
+        28.61,
+        200.39,
+        65.1
+      ],
+      "crop_box_px": [
+        148,
+        15,
+        216,
+        93
+      ],
+      "width": 68,
+      "height": 78,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+    },
+    {
+      "file": "KUN-p276-photo15-person04.png",
+      "source_photo_number": 15,
+      "person_number": 4,
+      "book_page": 276,
+      "face_box_px": [
+        86.93,
+        83.18,
+        123.62,
+        119.87
+      ],
+      "crop_box_px": [
+        71,
+        74,
+        140,
+        148
+      ],
+      "width": 69,
+      "height": 74,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p276-thomas-thomas-family.png"
+    },
+    {
+      "file": "KUN-p278-photo16-person01.png",
+      "source_photo_number": 16,
+      "person_number": 1,
+      "book_page": 278,
+      "face_box_px": [
+        728.92,
+        128.66,
+        794.32,
+        194.06
+      ],
+      "crop_box_px": [
+        701,
+        105,
+        823,
+        244
+      ],
+      "width": 122,
+      "height": 139,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+    },
+    {
+      "file": "KUN-p278-photo16-person02.png",
+      "source_photo_number": 16,
+      "person_number": 2,
+      "book_page": 278,
+      "face_box_px": [
+        252.64,
+        172.23,
+        316.37,
+        235.96
+      ],
+      "crop_box_px": [
+        225,
+        149,
+        344,
+        284
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+    },
+    {
+      "file": "KUN-p278-photo16-person03.png",
+      "source_photo_number": 16,
+      "person_number": 3,
+      "book_page": 278,
+      "face_box_px": [
+        398.51,
+        234.0,
+        456.07,
+        291.57
+      ],
+      "crop_box_px": [
+        374,
+        213,
+        481,
+        335
+      ],
+      "width": 107,
+      "height": 122,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+    },
+    {
+      "file": "KUN-p278-photo16-person04.png",
+      "source_photo_number": 16,
+      "person_number": 4,
+      "book_page": 278,
+      "face_box_px": [
+        514.55,
+        309.29,
+        571.17,
+        365.9
+      ],
+      "crop_box_px": [
+        490,
+        289,
+        596,
+        409
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+    },
+    {
+      "file": "KUN-p278-photo16-person05.png",
+      "source_photo_number": 16,
+      "person_number": 5,
+      "book_page": 278,
+      "face_box_px": [
+        615.98,
+        340.45,
+        672.14,
+        396.61
+      ],
+      "crop_box_px": [
+        592,
+        320,
+        697,
+        439
+      ],
+      "width": 105,
+      "height": 119,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p278-shibu-varghese-family.jpg"
+    },
+    {
+      "file": "KUN-p281-photo17-person01.png",
+      "source_photo_number": 17,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        26.45,
+        67.61,
+        124.41,
+        165.57
+      ],
+      "crop_box_px": [
+        0,
+        33,
+        167,
+        240
+      ],
+      "width": 167,
+      "height": 207,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png"
+    },
+    {
+      "file": "KUN-p281-photo17-person02.png",
+      "source_photo_number": 17,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        273.73,
+        202.81,
+        370.37,
+        299.45
+      ],
+      "crop_box_px": [
+        232,
+        168,
+        412,
+        372
+      ],
+      "width": 180,
+      "height": 204,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-philip-sosamma.png"
+    },
+    {
+      "file": "KUN-p281-photo18-person01.png",
+      "source_photo_number": 18,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        124.79,
+        29.35,
+        220.69,
+        125.25
+      ],
+      "crop_box_px": [
+        84,
+        0,
+        262,
+        198
+      ],
+      "width": 178,
+      "height": 198,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo18-person02.png",
+      "source_photo_number": 18,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        362.14,
+        79.58,
+        453.44,
+        170.88
+      ],
+      "crop_box_px": [
+        323,
+        47,
+        493,
+        240
+      ],
+      "width": 170,
+      "height": 193,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo18-person03.png",
+      "source_photo_number": 18,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        239.75,
+        368.94,
+        329.02,
+        458.21
+      ],
+      "crop_box_px": [
+        201,
+        337,
+        367,
+        526
+      ],
+      "width": 166,
+      "height": 189,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo18-person04.png",
+      "source_photo_number": 18,
+      "person_number": 4,
+      "book_page": 281,
+      "face_box_px": [
+        85.58,
+        531.0,
+        161.81,
+        607.23
+      ],
+      "crop_box_px": [
+        53,
+        504,
+        195,
+        665
+      ],
+      "width": 142,
+      "height": 161,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-prasad-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo19-person01.png",
+      "source_photo_number": 19,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        271.88,
+        46.89,
+        368.94,
+        143.95
+      ],
+      "crop_box_px": [
+        230,
+        12,
+        411,
+        217
+      ],
+      "width": 181,
+      "height": 205,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo19-person02.png",
+      "source_photo_number": 19,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        86.41,
+        125.29,
+        177.36,
+        216.24
+      ],
+      "crop_box_px": [
+        47,
+        93,
+        217,
+        285
+      ],
+      "width": 170,
+      "height": 192,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo19-person03.png",
+      "source_photo_number": 19,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        327.57,
+        357.28,
+        405.46,
+        435.16
+      ],
+      "crop_box_px": [
+        294,
+        330,
+        439,
+        494
+      ],
+      "width": 145,
+      "height": 164,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo19-person04.png",
+      "source_photo_number": 19,
+      "person_number": 4,
+      "book_page": 281,
+      "face_box_px": [
+        134.77,
+        451.62,
+        210.73,
+        527.59
+      ],
+      "crop_box_px": [
+        102,
+        425,
+        244,
+        585
+      ],
+      "width": 142,
+      "height": 160,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pradeep-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo20-person01.png",
+      "source_photo_number": 20,
+      "person_number": 1,
+      "book_page": 281,
+      "face_box_px": [
+        60.74,
+        92.37,
+        183.0,
+        214.63
+      ],
+      "crop_box_px": [
+        8,
+        49,
+        235,
+        307
+      ],
+      "width": 227,
+      "height": 258,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo20-person02.png",
+      "source_photo_number": 20,
+      "person_number": 2,
+      "book_page": 281,
+      "face_box_px": [
+        335.3,
+        55.93,
+        435.08,
+        155.72
+      ],
+      "crop_box_px": [
+        292,
+        21,
+        478,
+        231
+      ],
+      "width": 186,
+      "height": 210,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+    },
+    {
+      "file": "KUN-p281-photo20-person03.png",
+      "source_photo_number": 20,
+      "person_number": 3,
+      "book_page": 281,
+      "face_box_px": [
+        235.52,
+        242.29,
+        318.91,
+        325.67
+      ],
+      "crop_box_px": [
+        200,
+        213,
+        355,
+        360
+      ],
+      "width": 155,
+      "height": 147,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p281-pramod-philip-family.png"
+    },
+    {
+      "file": "KUN-p283-photo21-person01.png",
+      "source_photo_number": 21,
+      "person_number": 1,
+      "book_page": 283,
+      "face_box_px": [
+        381.69,
+        139.95,
+        599.2,
+        357.45
+      ],
+      "crop_box_px": [
+        289,
+        63,
+        692,
+        521
+      ],
+      "width": 403,
+      "height": 458,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg"
+    },
+    {
+      "file": "KUN-p283-photo21-person02.png",
+      "source_photo_number": 21,
+      "person_number": 2,
+      "book_page": 283,
+      "face_box_px": [
+        811.8,
+        252.51,
+        1016.86,
+        457.57
+      ],
+      "crop_box_px": [
+        724,
+        180,
+        1105,
+        612
+      ],
+      "width": 381,
+      "height": 432,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p283-abraham-thomas-sosamma.jpg"
+    },
+    {
+      "file": "KUN-p288-photo22-person01.png",
+      "source_photo_number": 22,
+      "person_number": 1,
+      "book_page": 288,
+      "face_box_px": [
+        165.77,
+        75.18,
+        260.27,
+        169.68
+      ],
+      "crop_box_px": [
+        125,
+        42,
+        301,
+        205
+      ],
+      "width": 176,
+      "height": 163,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+    },
+    {
+      "file": "KUN-p288-photo22-person02.png",
+      "source_photo_number": 22,
+      "person_number": 2,
+      "book_page": 288,
+      "face_box_px": [
+        508.2,
+        82.85,
+        594.19,
+        168.84
+      ],
+      "crop_box_px": [
+        471,
+        52,
+        631,
+        214
+      ],
+      "width": 160,
+      "height": 162,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+    },
+    {
+      "file": "KUN-p288-photo22-person03.png",
+      "source_photo_number": 22,
+      "person_number": 3,
+      "book_page": 288,
+      "face_box_px": [
+        246.6,
+        205.62,
+        351.08,
+        310.1
+      ],
+      "crop_box_px": [
+        202,
+        170,
+        396,
+        389
+      ],
+      "width": 194,
+      "height": 219,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+    },
+    {
+      "file": "KUN-p288-photo22-person04.png",
+      "source_photo_number": 22,
+      "person_number": 4,
+      "book_page": 288,
+      "face_box_px": [
+        432.03,
+        214.61,
+        533.6,
+        316.18
+      ],
+      "crop_box_px": [
+        388,
+        179,
+        577,
+        393
+      ],
+      "width": 189,
+      "height": 214,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p288-ka-george-family.jpg"
+    },
+    {
+      "file": "KUN-p289-photo23-person01.png",
+      "source_photo_number": 23,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        127.7,
+        48.39,
+        191.66,
+        112.35
+      ],
+      "crop_box_px": [
+        100,
+        26,
+        219,
+        161
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png"
+    },
+    {
+      "file": "KUN-p289-photo23-person02.png",
+      "source_photo_number": 23,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        279.2,
+        86.81,
+        343.17,
+        150.78
+      ],
+      "crop_box_px": [
+        252,
+        64,
+        371,
+        199
+      ],
+      "width": 119,
+      "height": 135,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p289-samuel-mariamma.png"
+    },
+    {
+      "file": "KUN-p289-photo24-person01.png",
+      "source_photo_number": 24,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        87.95,
+        102.71,
+        131.95,
+        146.71
+      ],
+      "crop_box_px": [
+        69,
+        87,
+        148,
+        180
+      ],
+      "width": 79,
+      "height": 93,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+    },
+    {
+      "file": "KUN-p289-photo24-person02.png",
+      "source_photo_number": 24,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        440.09,
+        117.5,
+        483.36,
+        160.77
+      ],
+      "crop_box_px": [
+        421,
+        102,
+        502,
+        194
+      ],
+      "width": 81,
+      "height": 92,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+    },
+    {
+      "file": "KUN-p289-photo24-person03.png",
+      "source_photo_number": 24,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        148.59,
+        133.87,
+        193.82,
+        179.09
+      ],
+      "crop_box_px": [
+        132,
+        118,
+        214,
+        214
+      ],
+      "width": 82,
+      "height": 96,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+    },
+    {
+      "file": "KUN-p289-photo24-person04.png",
+      "source_photo_number": 24,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        242.89,
+        144.72,
+        287.16,
+        188.99
+      ],
+      "crop_box_px": [
+        224,
+        129,
+        306,
+        223
+      ],
+      "width": 82,
+      "height": 94,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+    },
+    {
+      "file": "KUN-p289-photo24-person05.png",
+      "source_photo_number": 24,
+      "person_number": 5,
+      "book_page": 289,
+      "face_box_px": [
+        356.42,
+        166.52,
+        398.84,
+        208.94
+      ],
+      "crop_box_px": [
+        338,
+        151,
+        417,
+        241
+      ],
+      "width": 79,
+      "height": 90,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-samuel-varghese-family.png"
+    },
+    {
+      "file": "KUN-p289-photo25-person01.png",
+      "source_photo_number": 25,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        370.98,
+        33.89,
+        427.51,
+        90.43
+      ],
+      "crop_box_px": [
+        346,
+        14,
+        452,
+        133
+      ],
+      "width": 106,
+      "height": 119,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo25-person02.png",
+      "source_photo_number": 25,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        77.62,
+        94.9,
+        127.6,
+        144.88
+      ],
+      "crop_box_px": [
+        56,
+        77,
+        149,
+        183
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo25-person03.png",
+      "source_photo_number": 25,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        170.49,
+        76.58,
+        220.54,
+        126.63
+      ],
+      "crop_box_px": [
+        149,
+        59,
+        242,
+        165
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo25-person04.png",
+      "source_photo_number": 25,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        292.14,
+        85.75,
+        343.52,
+        137.13
+      ],
+      "crop_box_px": [
+        270,
+        67,
+        366,
+        176
+      ],
+      "width": 96,
+      "height": 109,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-varkey-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo26-person01.png",
+      "source_photo_number": 26,
+      "person_number": 1,
+      "book_page": 289,
+      "face_box_px": [
+        176.97,
+        53.19,
+        233.67,
+        109.9
+      ],
+      "crop_box_px": [
+        152,
+        33,
+        258,
+        153
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo26-person02.png",
+      "source_photo_number": 26,
+      "person_number": 2,
+      "book_page": 289,
+      "face_box_px": [
+        302.39,
+        48.27,
+        362.73,
+        108.61
+      ],
+      "crop_box_px": [
+        276,
+        27,
+        389,
+        154
+      ],
+      "width": 113,
+      "height": 127,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo26-person03.png",
+      "source_photo_number": 26,
+      "person_number": 3,
+      "book_page": 289,
+      "face_box_px": [
+        215.58,
+        153.23,
+        276.62,
+        214.26
+      ],
+      "crop_box_px": [
+        189,
+        131,
+        303,
+        261
+      ],
+      "width": 114,
+      "height": 130,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+    },
+    {
+      "file": "KUN-p289-photo26-person04.png",
+      "source_photo_number": 26,
+      "person_number": 4,
+      "book_page": 289,
+      "face_box_px": [
+        368.15,
+        211.06,
+        421.62,
+        264.53
+      ],
+      "crop_box_px": [
+        345,
+        192,
+        445,
+        305
+      ],
+      "width": 100,
+      "height": 113,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p289-abraham-samuel-family.png"
+    },
+    {
+      "file": "KUN-p291-photo27-person01.png",
+      "source_photo_number": 27,
+      "person_number": 1,
+      "book_page": 291,
+      "face_box_px": [
+        158.9,
+        70.46,
+        215.68,
+        127.25
+      ],
+      "crop_box_px": [
+        134,
+        50,
+        240,
+        170
+      ],
+      "width": 106,
+      "height": 120,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person02.png",
+      "source_photo_number": 27,
+      "person_number": 2,
+      "book_page": 291,
+      "face_box_px": [
+        412.48,
+        101.31,
+        464.27,
+        153.1
+      ],
+      "crop_box_px": [
+        390,
+        83,
+        487,
+        192
+      ],
+      "width": 97,
+      "height": 109,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person03.png",
+      "source_photo_number": 27,
+      "person_number": 3,
+      "book_page": 291,
+      "face_box_px": [
+        302.4,
+        112.97,
+        352.58,
+        163.15
+      ],
+      "crop_box_px": [
+        281,
+        95,
+        374,
+        201
+      ],
+      "width": 93,
+      "height": 106,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person04.png",
+      "source_photo_number": 27,
+      "person_number": 4,
+      "book_page": 291,
+      "face_box_px": [
+        523.71,
+        140.55,
+        570.1,
+        186.95
+      ],
+      "crop_box_px": [
+        503,
+        124,
+        590,
+        222
+      ],
+      "width": 87,
+      "height": 98,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person05.png",
+      "source_photo_number": 27,
+      "person_number": 5,
+      "book_page": 291,
+      "face_box_px": [
+        668.5,
+        124.08,
+        719.7,
+        175.29
+      ],
+      "crop_box_px": [
+        646,
+        106,
+        742,
+        211
+      ],
+      "width": 96,
+      "height": 105,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person06.png",
+      "source_photo_number": 27,
+      "person_number": 6,
+      "book_page": 291,
+      "face_box_px": [
+        83.01,
+        190.07,
+        148.57,
+        255.63
+      ],
+      "crop_box_px": [
+        55,
+        167,
+        177,
+        305
+      ],
+      "width": 122,
+      "height": 138,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person07.png",
+      "source_photo_number": 27,
+      "person_number": 7,
+      "book_page": 291,
+      "face_box_px": [
+        238.44,
+        215.73,
+        296.22,
+        273.52
+      ],
+      "crop_box_px": [
+        213,
+        195,
+        321,
+        276
+      ],
+      "width": 108,
+      "height": 81,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face",
+        "tight crop around adjacent people"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person08.png",
+      "source_photo_number": 27,
+      "person_number": 8,
+      "book_page": 291,
+      "face_box_px": [
+        394.47,
+        217.47,
+        455.24,
+        278.25
+      ],
+      "crop_box_px": [
+        368,
+        196,
+        475,
+        324
+      ],
+      "width": 107,
+      "height": 128,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person09.png",
+      "source_photo_number": 27,
+      "person_number": 9,
+      "book_page": 291,
+      "face_box_px": [
+        620.0,
+        211.92,
+        667.48,
+        259.41
+      ],
+      "crop_box_px": [
+        612,
+        195,
+        688,
+        296
+      ],
+      "width": 76,
+      "height": 101,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person10.png",
+      "source_photo_number": 27,
+      "person_number": 10,
+      "book_page": 291,
+      "face_box_px": [
+        475.95,
+        269.52,
+        535.64,
+        329.21
+      ],
+      "crop_box_px": [
+        456,
+        248,
+        551,
+        374
+      ],
+      "width": 95,
+      "height": 126,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person11.png",
+      "source_photo_number": 27,
+      "person_number": 11,
+      "book_page": 291,
+      "face_box_px": [
+        551.88,
+        238.85,
+        611.07,
+        298.04
+      ],
+      "crop_box_px": [
+        536,
+        218,
+        619,
+        343
+      ],
+      "width": 83,
+      "height": 125,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person12.png",
+      "source_photo_number": 27,
+      "person_number": 12,
+      "book_page": 291,
+      "face_box_px": [
+        280.35,
+        276.09,
+        333.89,
+        329.63
+      ],
+      "crop_box_px": [
+        257,
+        274,
+        357,
+        370
+      ],
+      "width": 100,
+      "height": 96,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p291-photo27-person13.png",
+      "source_photo_number": 27,
+      "person_number": 13,
+      "book_page": 291,
+      "face_box_px": [
+        732.36,
+        273.84,
+        793.49,
+        334.98
+      ],
+      "crop_box_px": [
+        706,
+        252,
+        820,
+        381
+      ],
+      "width": 114,
+      "height": 129,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p291-saramma-abraham-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person01.png",
+      "source_photo_number": 28,
+      "person_number": 1,
+      "book_page": 293,
+      "face_box_px": [
+        170.91,
+        98.9,
+        221.41,
+        149.4
+      ],
+      "crop_box_px": [
+        149,
+        81,
+        243,
+        188
+      ],
+      "width": 94,
+      "height": 107,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person02.png",
+      "source_photo_number": 28,
+      "person_number": 2,
+      "book_page": 293,
+      "face_box_px": [
+        275.88,
+        107.59,
+        331.28,
+        163.0
+      ],
+      "crop_box_px": [
+        252,
+        88,
+        355,
+        205
+      ],
+      "width": 103,
+      "height": 117,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person03.png",
+      "source_photo_number": 28,
+      "person_number": 3,
+      "book_page": 293,
+      "face_box_px": [
+        71.87,
+        127.73,
+        126.46,
+        182.32
+      ],
+      "crop_box_px": [
+        48,
+        108,
+        150,
+        224
+      ],
+      "width": 102,
+      "height": 116,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person04.png",
+      "source_photo_number": 28,
+      "person_number": 4,
+      "book_page": 293,
+      "face_box_px": [
+        360.19,
+        157.55,
+        412.74,
+        210.1
+      ],
+      "crop_box_px": [
+        337,
+        139,
+        436,
+        250
+      ],
+      "width": 99,
+      "height": 111,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person05.png",
+      "source_photo_number": 28,
+      "person_number": 5,
+      "book_page": 293,
+      "face_box_px": [
+        700.24,
+        142.21,
+        748.77,
+        190.73
+      ],
+      "crop_box_px": [
+        679,
+        125,
+        770,
+        228
+      ],
+      "width": 91,
+      "height": 103,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person06.png",
+      "source_photo_number": 28,
+      "person_number": 6,
+      "book_page": 293,
+      "face_box_px": [
+        493.18,
+        190.5,
+        541.76,
+        239.08
+      ],
+      "crop_box_px": [
+        472,
+        173,
+        563,
+        276
+      ],
+      "width": 91,
+      "height": 103,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person07.png",
+      "source_photo_number": 28,
+      "person_number": 7,
+      "book_page": 293,
+      "face_box_px": [
+        591.93,
+        178.46,
+        641.34,
+        227.88
+      ],
+      "crop_box_px": [
+        570,
+        161,
+        663,
+        265
+      ],
+      "width": 93,
+      "height": 104,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person08.png",
+      "source_photo_number": 28,
+      "person_number": 8,
+      "book_page": 293,
+      "face_box_px": [
+        957.52,
+        163.39,
+        1014.85,
+        220.73
+      ],
+      "crop_box_px": [
+        933,
+        143,
+        1040,
+        264
+      ],
+      "width": 107,
+      "height": 121,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p293-photo28-person09.png",
+      "source_photo_number": 28,
+      "person_number": 9,
+      "book_page": 293,
+      "face_box_px": [
+        833.85,
+        199.48,
+        885.6,
+        251.22
+      ],
+      "crop_box_px": [
+        811,
+        181,
+        908,
+        291
+      ],
+      "width": 97,
+      "height": 110,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p293-kp-george-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person01.png",
+      "source_photo_number": 29,
+      "person_number": 1,
+      "book_page": 295,
+      "face_box_px": [
+        193.35,
+        19.11,
+        259.89,
+        85.65
+      ],
+      "crop_box_px": [
+        165,
+        0,
+        289,
+        136
+      ],
+      "width": 124,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person02.png",
+      "source_photo_number": 29,
+      "person_number": 2,
+      "book_page": 295,
+      "face_box_px": [
+        365.9,
+        49.54,
+        433.42,
+        117.06
+      ],
+      "crop_box_px": [
+        337,
+        25,
+        463,
+        168
+      ],
+      "width": 126,
+      "height": 143,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person03.png",
+      "source_photo_number": 29,
+      "person_number": 3,
+      "book_page": 295,
+      "face_box_px": [
+        705.06,
+        26.54,
+        773.31,
+        94.79
+      ],
+      "crop_box_px": [
+        676,
+        2,
+        803,
+        146
+      ],
+      "width": 127,
+      "height": 144,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person04.png",
+      "source_photo_number": 29,
+      "person_number": 4,
+      "book_page": 295,
+      "face_box_px": [
+        72.22,
+        59.62,
+        139.28,
+        126.68
+      ],
+      "crop_box_px": [
+        43,
+        36,
+        168,
+        177
+      ],
+      "width": 125,
+      "height": 141,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person05.png",
+      "source_photo_number": 29,
+      "person_number": 5,
+      "book_page": 295,
+      "face_box_px": [
+        471.04,
+        68.65,
+        535.05,
+        132.66
+      ],
+      "crop_box_px": [
+        443,
+        46,
+        563,
+        181
+      ],
+      "width": 120,
+      "height": 135,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person06.png",
+      "source_photo_number": 29,
+      "person_number": 6,
+      "book_page": 295,
+      "face_box_px": [
+        619.35,
+        82.5,
+        666.95,
+        130.1
+      ],
+      "crop_box_px": [
+        599,
+        65,
+        688,
+        166
+      ],
+      "width": 89,
+      "height": 101,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [
+        "small source face"
+      ],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person07.png",
+      "source_photo_number": 29,
+      "person_number": 7,
+      "book_page": 295,
+      "face_box_px": [
+        875.54,
+        72.8,
+        939.99,
+        137.26
+      ],
+      "crop_box_px": [
+        848,
+        50,
+        968,
+        186
+      ],
+      "width": 120,
+      "height": 136,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person08.png",
+      "source_photo_number": 29,
+      "person_number": 8,
+      "book_page": 295,
+      "face_box_px": [
+        492.08,
+        213.21,
+        560.43,
+        281.56
+      ],
+      "crop_box_px": [
+        463,
+        189,
+        590,
+        333
+      ],
+      "width": 127,
+      "height": 144,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person09.png",
+      "source_photo_number": 29,
+      "person_number": 9,
+      "book_page": 295,
+      "face_box_px": [
+        629.31,
+        242.59,
+        689.71,
+        302.99
+      ],
+      "crop_box_px": [
+        603,
+        221,
+        716,
+        349
+      ],
+      "width": 113,
+      "height": 128,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo29-person10.png",
+      "source_photo_number": 29,
+      "person_number": 10,
+      "book_page": 295,
+      "face_box_px": [
+        277.44,
+        276.45,
+        346.74,
+        345.74
+      ],
+      "crop_box_px": [
+        247,
+        252,
+        377,
+        398
+      ],
+      "width": 130,
+      "height": 146,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-abraham-philip-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person01.png",
+      "source_photo_number": 30,
+      "person_number": 1,
+      "book_page": 295,
+      "face_box_px": [
+        505.67,
+        57.81,
+        617.49,
+        169.62
+      ],
+      "crop_box_px": [
+        458,
+        18,
+        666,
+        254
+      ],
+      "width": 208,
+      "height": 236,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person02.png",
+      "source_photo_number": 30,
+      "person_number": 2,
+      "book_page": 295,
+      "face_box_px": [
+        841.66,
+        39.93,
+        948.96,
+        147.23
+      ],
+      "crop_box_px": [
+        796,
+        2,
+        995,
+        228
+      ],
+      "width": 199,
+      "height": 226,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person03.png",
+      "source_photo_number": 30,
+      "person_number": 3,
+      "book_page": 295,
+      "face_box_px": [
+        69.51,
+        177.67,
+        169.58,
+        277.74
+      ],
+      "crop_box_px": [
+        26,
+        142,
+        213,
+        353
+      ],
+      "width": 187,
+      "height": 211,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person04.png",
+      "source_photo_number": 30,
+      "person_number": 4,
+      "book_page": 295,
+      "face_box_px": [
+        332.13,
+        175.35,
+        430.03,
+        273.24
+      ],
+      "crop_box_px": [
+        290,
+        141,
+        472,
+        347
+      ],
+      "width": 182,
+      "height": 206,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person05.png",
+      "source_photo_number": 30,
+      "person_number": 5,
+      "book_page": 295,
+      "face_box_px": [
+        742.0,
+        309.96,
+        846.43,
+        414.4
+      ],
+      "crop_box_px": [
+        697,
+        273,
+        891,
+        493
+      ],
+      "width": 194,
+      "height": 220,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    },
+    {
+      "file": "KUN-p295-photo30-person06.png",
+      "source_photo_number": 30,
+      "person_number": 6,
+      "book_page": 295,
+      "face_box_px": [
+        476.49,
+        406.5,
+        577.12,
+        507.13
+      ],
+      "crop_box_px": [
+        433,
+        371,
+        620,
+        583
+      ],
+      "width": 187,
+      "height": 212,
+      "member_id": null,
+      "person_name": null,
+      "review_notes": [],
+      "source_photo_filename": "kunnumpurath-p295-kp-john-family.jpg"
+    }
+  ],
+  "update_policy": "Preserve all existing member photos. Only fill missing member photos after identity is confirmed."
+}
