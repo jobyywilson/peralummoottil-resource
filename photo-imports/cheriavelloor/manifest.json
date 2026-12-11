@@ -1,0 +1,1645 @@
+{
+  "source_pdf": "3. cheriavelloor 125-212 final.pdf",
+  "member_photos_added": 22,
+  "family_photos": 53,
+  "existing_photos_preserved": true,
+  "deployment": "Held by user; local commit only; no push or live gallery import",
+  "portraits": [
+    {
+      "member_id": "7C-1.2.2.1.8",
+      "name": "V.P.Mathewkutty",
+      "basis": "Separate printed labels beside the two portraits on page 144",
+      "book_page": 144,
+      "status": "ready_to_add",
+      "destination": "7C-1.2.2.1.8.png"
+    },
+    {
+      "member_id": "7C-1.2.2.1.8S",
+      "name": "Gracy Mathew",
+      "basis": "Separate printed labels beside the two portraits on page 144",
+      "book_page": 144,
+      "status": "ready_to_add",
+      "destination": "7C-1.2.2.1.8S.png"
+    },
+    {
+      "member_id": "9C-1.2.2.2.2.1.1",
+      "name": "Ashwin (Idiculla P Elias)",
+      "basis": "Four-person caption lists Ashwin, Elias Idiculla, Elizabeth and Punnan in horizontal order on page 146",
+      "book_page": 146,
+      "status": "ready_to_add",
+      "destination": "9C-1.2.2.2.2.1.1.png"
+    },
+    {
+      "member_id": "8C-1.2.2.2.2.1",
+      "name": "Prasad (Elias Idiculla)",
+      "basis": "Four-person caption lists Ashwin, Elias Idiculla, Elizabeth and Punnan in horizontal order on page 146",
+      "book_page": 146,
+      "status": "ready_to_add",
+      "destination": "8C-1.2.2.2.2.1.png"
+    },
+    {
+      "member_id": "8C-1.2.2.2.2.1S",
+      "name": "Elizabeth",
+      "basis": "Four-person caption lists Ashwin, Elias Idiculla, Elizabeth and Punnan in horizontal order on page 146",
+      "book_page": 146,
+      "status": "ready_to_add",
+      "destination": "8C-1.2.2.2.2.1S.png"
+    },
+    {
+      "member_id": "9C-1.2.2.2.2.1.2",
+      "name": "Amal (Punneen P Elias)",
+      "basis": "Four-person caption lists Ashwin, Elias Idiculla, Elizabeth and Punnan in horizontal order on page 146",
+      "book_page": 146,
+      "status": "ready_to_add",
+      "destination": "9C-1.2.2.2.2.1.2.png"
+    },
+    {
+      "member_id": "8C-1.2.2.5.1.1S",
+      "name": "Annie",
+      "basis": "Four-person caption lists Annie, Ashley, K. P. Kurian and Anish/Ashish in horizontal order on page 153",
+      "book_page": 153,
+      "status": "ready_to_add",
+      "destination": "8C-1.2.2.5.1.1S.png"
+    },
+    {
+      "member_id": "9C-1.2.2.5.1.1.2",
+      "name": "Ashly Sara Kurian",
+      "basis": "Four-person caption lists Annie, Ashley, K. P. Kurian and Anish/Ashish in horizontal order on page 153",
+      "book_page": 153,
+      "status": "ready_to_add",
+      "destination": "9C-1.2.2.5.1.1.2.png"
+    },
+    {
+      "member_id": "8C-1.2.2.5.1.1",
+      "name": "K P Kurian (Thampachan)",
+      "basis": "Four-person caption lists Annie, Ashley, K. P. Kurian and Anish/Ashish in horizontal order on page 153",
+      "book_page": 153,
+      "status": "ready_to_add",
+      "destination": "8C-1.2.2.5.1.1.png"
+    },
+    {
+      "member_id": "9C-1.2.2.5.1.1.1",
+      "name": "Ashish Philip Kurian",
+      "basis": "Four-person caption lists Annie, Ashley, K. P. Kurian and Anish/Ashish in horizontal order on page 153",
+      "book_page": 153,
+      "status": "ready_to_add",
+      "destination": "9C-1.2.2.5.1.1.1.png"
+    },
+    {
+      "member_id": "7C-1.5.2.2.4",
+      "name": "K C Mathai",
+      "basis": "Page 160 caption lists the five siblings in horizontal order",
+      "book_page": 160,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.5.2.2.3",
+      "name": "K C Varughese",
+      "basis": "Page 160 caption lists the five siblings in horizontal order",
+      "book_page": 160,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.5.2.2.2",
+      "name": "K C Chandapillai (Podi)",
+      "basis": "Page 160 caption lists the five siblings in horizontal order",
+      "book_page": 160,
+      "status": "ready_to_add",
+      "destination": "7C-1.5.2.2.2.png"
+    },
+    {
+      "member_id": "7C-1.5.2.2.1",
+      "name": "K C Chacko (Kunjachan) Expired-Unmarried",
+      "basis": "Page 160 caption lists the five siblings in horizontal order",
+      "book_page": 160,
+      "status": "ready_to_add",
+      "destination": "7C-1.5.2.2.1.png"
+    },
+    {
+      "member_id": "7C-1.5.2.2.5",
+      "name": "K C Aleyamma \u2013Unmarried-Expired",
+      "basis": "Page 160 caption lists the five siblings in horizontal order",
+      "book_page": 160,
+      "status": "ready_to_add",
+      "destination": "7C-1.5.2.2.5.png"
+    },
+    {
+      "member_id": "9C-1.7.5.1.2.2.1",
+      "name": "Paul Philip",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10C-1.7.5.1.2.2.1.1",
+      "name": "Neveha Mary Paul",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "ready_to_add",
+      "destination": "10C-1.7.5.1.2.2.1.1.png"
+    },
+    {
+      "member_id": "9C-1.7.5.1.2.2.1S",
+      "name": "Rinu Mathew",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "ready_to_add",
+      "destination": "9C-1.7.5.1.2.2.1S.png"
+    },
+    {
+      "member_id": "8C-1.7.5.1.2.2S",
+      "name": "Rajamma",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10C-1.7.5.1.2.2.1.2",
+      "name": "Nicole Elsa Philp",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "ready_to_add",
+      "destination": "10C-1.7.5.1.2.2.1.2.png"
+    },
+    {
+      "member_id": "8C-1.7.5.1.2.2",
+      "name": "K.P.Philipose",
+      "basis": "Page 178 caption explicitly separates standing and sitting names, each in horizontal order",
+      "book_page": 178,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10C-1.1.1.1.2.1.1.1",
+      "name": "Leo Varughese",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 127,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9C-1.1.1.2.3.2.3",
+      "name": "Abraham Mathew",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 131,
+      "status": "ready_to_add",
+      "destination": "9C-1.1.1.2.3.2.3.png"
+    },
+    {
+      "member_id": "7C-1.1.1.3.2",
+      "name": "P.M.Abraham",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 133,
+      "status": "ready_to_add",
+      "destination": "7C-1.1.1.3.2.png"
+    },
+    {
+      "member_id": "8C-1.2.2.1.7.1",
+      "name": "Varughese Philip",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 143,
+      "status": "ready_to_add",
+      "destination": "8C-1.2.2.1.7.1.png"
+    },
+    {
+      "member_id": "8C-1.2.2.1.6.2",
+      "name": "V K Mammen",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 143,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.2.2.3.1",
+      "name": "Adv.P J Kurian (Thankachan)",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 149,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.2.2.5.2",
+      "name": "P B Kocheepan (Kunjappan)",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 154,
+      "status": "ready_to_add",
+      "destination": "7C-1.2.2.5.2.png"
+    },
+    {
+      "member_id": "7C-1.2.3.1.1",
+      "name": "Eapen (Kunjunju)",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 154,
+      "status": "ready_to_add",
+      "destination": "7C-1.2.3.1.1.png"
+    },
+    {
+      "member_id": "5C-1.4.1",
+      "name": "Kalloor Oommen Philipose",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 156,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.7.3.2.4",
+      "name": "A P Philipose (Kunjachan)",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 174,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7C-1.7.4.1.2",
+      "name": "Idiculla K V (Podi)",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 175,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8C-1.7.4.1.2.1S",
+      "name": "Leelamma",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 175,
+      "status": "ready_to_add",
+      "destination": "8C-1.7.4.1.2.1S.png"
+    },
+    {
+      "member_id": "7C-1.7.6.4.1",
+      "name": "C Thomas ",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 183,
+      "status": "existing_photo_preserved"
+    }
+  ],
+  "gallery": [
+    {
+      "filename": "cheriavelloor-p127-gallery-01.png",
+      "title": "K. T. Varghese and Akkamma Varghese",
+      "book_page": 127,
+      "pdf_page": 3,
+      "source_image": "127-2.png",
+      "crop_box": null,
+      "width": 679,
+      "height": 360,
+      "sha256": "d807ff0dddf95ac16a18ca388281d53a091244908486a15b964624fd396691bc",
+      "member_tags": [
+        {
+          "id": "9C-1.1.1.1.2.1.1",
+          "name": "K T  Varughese"
+        },
+        {
+          "id": "9C-1.1.1.1.2.1.1S",
+          "name": "Akkamma Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p127-gallery-02.png",
+      "title": "K. C. Thomas and Aleyamma Thomas",
+      "book_page": 127,
+      "pdf_page": 3,
+      "source_image": "127-5.png",
+      "crop_box": null,
+      "width": 679,
+      "height": 310,
+      "sha256": "3fe22964172c90cacb768416916f9eb896ba78b8fd69696c6115f88d587d33a3",
+      "member_tags": [
+        {
+          "id": "8C-1.1.1.1.2.1",
+          "name": "K C Thomas"
+        },
+        {
+          "id": "8C-1.1.1.1.2.1S",
+          "name": "Aleyamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p129-gallery-01.png",
+      "title": "P. K. Mathai and family",
+      "book_page": 129,
+      "pdf_page": 5,
+      "source_image": "129-2.png",
+      "crop_box": null,
+      "width": 664,
+      "height": 982,
+      "sha256": "cba99d65e850600abf5d6882d35f114a00a187f37af7f56ce7e068d075ed20c8",
+      "member_tags": [
+        {
+          "id": "8C-1.1.1.1.5.2",
+          "name": "P K Mathai"
+        },
+        {
+          "id": "8C-1.1.1.1.5.2S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p135-gallery-01.png",
+      "title": "K. C. Scariah, Ammini Scariah and K. S. Chandy",
+      "book_page": 135,
+      "pdf_page": 11,
+      "source_image": "135-2.png",
+      "crop_box": null,
+      "width": 1023,
+      "height": 694,
+      "sha256": "37f4ba3b9b3f14392296f28aff66072353581c215cbf7e9a6cb4ea1ae9385615",
+      "member_tags": [
+        {
+          "id": "7C-1.1.2.1.4",
+          "name": "K C Scariah "
+        },
+        {
+          "id": "7C-1.1.2.1.4S",
+          "name": "Andamma"
+        },
+        {
+          "id": "8C-1.1.2.1.4.1",
+          "name": "Chandy ( Achenkunju)"
+        }
+      ],
+      "notes": "Memorial composition retained intact."
+    },
+    {
+      "filename": "cheriavelloor-p137-gallery-01.png",
+      "title": "P. M. Abraham and Gracy Abraham",
+      "book_page": 137,
+      "pdf_page": 13,
+      "source_image": "137-2.png",
+      "crop_box": null,
+      "width": 494,
+      "height": 332,
+      "sha256": "5cb91698105801c2f19191f25519c87d22edaced94d1ff68cde552e7938b0ef9",
+      "member_tags": [
+        {
+          "id": "8C-1.1.2.2.3.1",
+          "name": "Avarachan"
+        },
+        {
+          "id": "8C-1.1.2.2.3.1S",
+          "name": "Gracy Abraham"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p141-gallery-01.png",
+      "title": "Pennamma Joseph and V. P. Joseph",
+      "book_page": 141,
+      "pdf_page": 17,
+      "source_image": "141-2.png",
+      "crop_box": [
+        0,
+        0,
+        1029,
+        506
+      ],
+      "width": 1029,
+      "height": 506,
+      "sha256": "89c27c67a75eae29ce373801254aa4f5d3ac590c83fe11e8e0652c6e31905d6e",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.1.4",
+          "name": "V.P. Joseph(Pappachan)"
+        },
+        {
+          "id": "7C-1.2.2.1.4S",
+          "name": "Pennamma Joseph "
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p141-gallery-02.png",
+      "title": "Mariamma (Leelamma) and Joseph Philipose",
+      "book_page": 141,
+      "pdf_page": 17,
+      "source_image": "141-2.png",
+      "crop_box": [
+        0,
+        553,
+        510,
+        886
+      ],
+      "width": 510,
+      "height": 333,
+      "sha256": "1f681bf408d869421d4d2d3addec2db9d3850e434d460f7ddc7915d7873f3895",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.1.4.1",
+          "name": "Joseph Philipose (Rajan)"
+        },
+        {
+          "id": "8C-1.2.2.1.4.1S",
+          "name": "Mariamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p141-gallery-03.png",
+      "title": "Baby Thomas, Annu Joseph and children",
+      "book_page": 141,
+      "pdf_page": 17,
+      "source_image": "141-2.png",
+      "crop_box": [
+        518,
+        553,
+        1029,
+        886
+      ],
+      "width": 511,
+      "height": 333,
+      "sha256": "28c615a658eb25b1c458ffd603e84e2d2ea456bfc80db75c4a240b4d9f0b9efa",
+      "member_tags": [],
+      "notes": "Named caption present; member IDs not yet established."
+    },
+    {
+      "filename": "cheriavelloor-p141-gallery-04.png",
+      "title": "Joji Joseph and family",
+      "book_page": 141,
+      "pdf_page": 17,
+      "source_image": "141-2.png",
+      "crop_box": [
+        0,
+        943,
+        510,
+        1330
+      ],
+      "width": 510,
+      "height": 387,
+      "sha256": "5af908909f11bc8c9aeeb41ed39902eb5a48386518e815ffabb400a7c8000fdb",
+      "member_tags": [
+        {
+          "id": "9C-1.2.2.1.4.1.1",
+          "name": "Joji  Joseph"
+        },
+        {
+          "id": "9C-1.2.2.1.4.1.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "10C-1.2.2.1.4.1.1.1",
+          "name": "Juban Joji"
+        },
+        {
+          "id": "10C-1.2.2.1.4.1.1.2",
+          "name": "Jovina Joji"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p141-gallery-05.png",
+      "title": "Ajith Joseph and family",
+      "book_page": 141,
+      "pdf_page": 17,
+      "source_image": "141-2.png",
+      "crop_box": [
+        518,
+        943,
+        1029,
+        1330
+      ],
+      "width": 511,
+      "height": 387,
+      "sha256": "4b0015ae879e3256adcb22d95f96728c919621d102235bfd96028d8c7359a748",
+      "member_tags": [
+        {
+          "id": "9C-1.2.2.1.4.1.2",
+          "name": "Ajith Joseph"
+        },
+        {
+          "id": "9C-1.2.2.1.4.1.2S",
+          "name": "Unknown"
+        },
+        {
+          "id": "10C-1.2.2.1.4.1.2.1",
+          "name": "Neithan Ajith"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p143-gallery-01.png",
+      "title": "Thankamma and V. P. Varghese",
+      "book_page": 143,
+      "pdf_page": 19,
+      "source_image": "143-2.png",
+      "crop_box": [
+        28,
+        40,
+        670,
+        408
+      ],
+      "width": 642,
+      "height": 368,
+      "sha256": "8048c91bf9dd25f120494e26dbc38e1a23aa1dfc1bcc1f05d1bdf37aca2ea943",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.1.7",
+          "name": "V P Varghese"
+        },
+        {
+          "id": "7C-1.2.2.1.7S",
+          "name": "Thankamma Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p143-gallery-02.png",
+      "title": "V. P. Kochukunju and Achamma",
+      "book_page": 143,
+      "pdf_page": 19,
+      "source_image": "143-2.png",
+      "crop_box": [
+        36,
+        483,
+        658,
+        844
+      ],
+      "width": 622,
+      "height": 361,
+      "sha256": "665d99403eb239d52fd228bde72f7f6cdb0c9192c4d2223641eee097394e0e98",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.1.6",
+          "name": "V P Kochukunju"
+        },
+        {
+          "id": "7C-1.2.2.1.6S",
+          "name": "Achamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p144-gallery-01.png",
+      "title": "Pannikottu Vadakkedathu historical family photo",
+      "book_page": 144,
+      "pdf_page": 20,
+      "source_image": "144-3.png",
+      "crop_box": [
+        12,
+        11,
+        1011,
+        371
+      ],
+      "width": 999,
+      "height": 360,
+      "sha256": "2cffb6655dbba7cc39154fcebee835ef30260ed675254b1a7529ce95fdc94f1a",
+      "member_tags": [],
+      "notes": "Family caption; individual identities are not specified."
+    },
+    {
+      "filename": "cheriavelloor-p144-gallery-02.png",
+      "title": "V. P. Mathukutty and Gracy Mathew",
+      "book_page": 144,
+      "pdf_page": 20,
+      "source_image": "144-3.png",
+      "crop_box": [
+        171,
+        406,
+        849,
+        710
+      ],
+      "width": 678,
+      "height": 304,
+      "sha256": "7385bce632d48f28bec61ebfb51c100d78863add7721be9c1bb3f4120dfc06d9",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.1.8",
+          "name": "V.P.Mathewkutty"
+        },
+        {
+          "id": "7C-1.2.2.1.8S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p144-gallery-03.png",
+      "title": "Johnson, James, Janet, Juliet and their families",
+      "book_page": 144,
+      "pdf_page": 20,
+      "source_image": "144-3.png",
+      "crop_box": [
+        20,
+        735,
+        1004,
+        1325
+      ],
+      "width": 984,
+      "height": 590,
+      "sha256": "f90cfcd12ce30b94ac715150715926febaafbd02f355c27dd432fc0996ad9560",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.1.8.1",
+          "name": "Johnson Mathew"
+        },
+        {
+          "id": "8C-1.2.2.1.8.2",
+          "name": "James Mathew"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p146-gallery-01.png",
+      "title": "Achamma and K. E. Idiculla",
+      "book_page": 146,
+      "pdf_page": 22,
+      "source_image": "146-3.png",
+      "crop_box": [
+        17,
+        26,
+        651,
+        516
+      ],
+      "width": 634,
+      "height": 490,
+      "sha256": "decad3ae7f8f469830f8c5adcc5075e16fa35ece5a2dc103c3ec16b047e0551f",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.2.2",
+          "name": "K  E  Idiculla (Kochunnoonny)"
+        },
+        {
+          "id": "7C-1.2.2.2.2S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p146-gallery-02.png",
+      "title": "Ashwin, Elias Idiculla, Elizabeth and Punnan",
+      "book_page": 146,
+      "pdf_page": 22,
+      "source_image": "146-3.png",
+      "crop_box": [
+        17,
+        563,
+        651,
+        981
+      ],
+      "width": 634,
+      "height": 418,
+      "sha256": "1b27419fa21039a2f0a4b7fe0fd4b253fc1471ecbb7eab4ecd52dca18a395446",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.2.2.1",
+          "name": "Prasad (Elias Idiculla)"
+        },
+        {
+          "id": "8C-1.2.2.2.2.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.2.2.2.2.1.1",
+          "name": "Ashwin (Idiculla P Elias)"
+        },
+        {
+          "id": "9C-1.2.2.2.2.1.2",
+          "name": "Amal (Punneen P Elias)"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p147-gallery-01.png",
+      "title": "K. A. Abraham and Leelamma Abraham",
+      "book_page": 147,
+      "pdf_page": 23,
+      "source_image": "147-2.png",
+      "crop_box": [
+        31,
+        34,
+        999,
+        612
+      ],
+      "width": 968,
+      "height": 578,
+      "sha256": "bd9879d81b96d5d2cb62b2f5cabd15a95660d85af11bbeaeabd115d88cc1e346",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.2.5",
+          "name": "K A Abraham (Thampy)"
+        },
+        {
+          "id": "7C-1.2.2.2.5S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p147-gallery-02.png",
+      "title": "Advocate Abraham Abraham and family",
+      "book_page": 147,
+      "pdf_page": 23,
+      "source_image": "147-2.png",
+      "crop_box": [
+        31,
+        695,
+        999,
+        1307
+      ],
+      "width": 968,
+      "height": 612,
+      "sha256": "d0311cf1966e7026c4a4529007efece3a1f3608874b00e612685ce1d9ca51b4b",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.2.5.1",
+          "name": "Adv.Abraham Abraham (Rajee)"
+        },
+        {
+          "id": "8C-1.2.2.2.5.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.2.2.2.5.1.1",
+          "name": "Jeevan Abraham"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p150-gallery-01.png",
+      "title": "Thomas Kurian and family",
+      "book_page": 150,
+      "pdf_page": 26,
+      "source_image": "150-3.png",
+      "crop_box": null,
+      "width": 755,
+      "height": 513,
+      "sha256": "1c837060abb34df2cf26fc83222ef0927e6163392720fa7dbab8a3c667dac58e",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.4.1.3",
+          "name": "Thomas Kurian (Bappu)"
+        },
+        {
+          "id": "8C-1.2.2.4.1.3S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p151-gallery-01.png",
+      "title": "P. K. Punnan and Mary Punnan",
+      "book_page": 151,
+      "pdf_page": 27,
+      "source_image": "151-2.png",
+      "crop_box": null,
+      "width": 864,
+      "height": 567,
+      "sha256": "a1601a394b56da7155ce10d52eccf740fe5cbbf315a63c300d04be61c685f5e3",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.4.2",
+          "name": "P K Punnen (Achankunju) (Ex \u2013 Aramco)"
+        },
+        {
+          "id": "7C-1.2.2.4.2S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p152-gallery-01.png",
+      "title": "K. P. Joseph, Renu Joseph and Nikhil Kurian Joseph",
+      "book_page": 152,
+      "pdf_page": 28,
+      "source_image": "152-3.png",
+      "crop_box": null,
+      "width": 704,
+      "height": 679,
+      "sha256": "601efd8fe165c311817c6d9f051a1b1607c196e996f81b5dc0e659af16edd988",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.5.1.2",
+          "name": "K P Joseph (Kunju)"
+        },
+        {
+          "id": "8C-1.2.2.5.1.2S",
+          "name": "Reenu Joseph"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p152-gallery-02.png",
+      "title": "P. K. Philip and Pennamma",
+      "book_page": 152,
+      "pdf_page": 28,
+      "source_image": "152-4.png",
+      "crop_box": null,
+      "width": 702,
+      "height": 355,
+      "sha256": "87524319fee1fff2c52ed17656405ff8645ccd8853f0fb2f216de02493cc87d6",
+      "member_tags": [
+        {
+          "id": "7C-1.2.2.5.1",
+          "name": "P K Philip (Pappachan)"
+        },
+        {
+          "id": "7C-1.2.2.5.1S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p153-gallery-01.png",
+      "title": "Annie, Ashley, K. P. Kurian and Ashish",
+      "book_page": 153,
+      "pdf_page": 29,
+      "source_image": "153-2.png",
+      "crop_box": null,
+      "width": 948,
+      "height": 615,
+      "sha256": "4e2ef09b88cb0c50be79e9fcdda11e19a72e45676511ba44bc69e6c60f6bd029",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.5.1.1",
+          "name": "K P Kurian (Thampachan)"
+        },
+        {
+          "id": "8C-1.2.2.5.1.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.2.2.5.1.1.1",
+          "name": "Ashish Philip Kurian"
+        },
+        {
+          "id": "9C-1.2.2.5.1.1.2",
+          "name": "Ashly Sara Kurian"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p154-gallery-01.png",
+      "title": "Joseph Eappen, Susan, Ruben and Alex",
+      "book_page": 154,
+      "pdf_page": 30,
+      "source_image": "154-4.png",
+      "crop_box": null,
+      "width": 858,
+      "height": 757,
+      "sha256": "ecc7d314f69bac62ed2f5c7787598206d2299711c50509c1f37771e9e96df767",
+      "member_tags": [
+        {
+          "id": "8C-1.2.2.5.2.1",
+          "name": "Joseph Eappen (Josemon)"
+        },
+        {
+          "id": "8C-1.2.2.5.2.1S",
+          "name": "Susan Joseph"
+        },
+        {
+          "id": "9C-1.2.2.5.2.1.1",
+          "name": "Reuben Joseph"
+        },
+        {
+          "id": "9C-1.2.2.5.2.1.2",
+          "name": "Alex Joseph"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p160-gallery-01.png",
+      "title": "K. C. siblings",
+      "book_page": 160,
+      "pdf_page": 36,
+      "source_image": "160-3.png",
+      "crop_box": null,
+      "width": 1023,
+      "height": 664,
+      "sha256": "c8bc2b66053c8085d8124166753eccd0f1fed905a2949767c618cd8907e96020",
+      "member_tags": [
+        {
+          "id": "7C-1.5.2.2.4",
+          "name": "K C Mathai"
+        },
+        {
+          "id": "7C-1.5.2.2.3",
+          "name": "K C Varughese"
+        },
+        {
+          "id": "7C-1.5.2.2.2",
+          "name": "K C Chandapillai (Podi)"
+        },
+        {
+          "id": "7C-1.5.2.2.1",
+          "name": "K C Chacko (Kunjachan) Expired-Unmarried"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p161-gallery-01.png",
+      "title": "K. C. Varghese and Achiamma Varghese",
+      "book_page": 161,
+      "pdf_page": 37,
+      "source_image": "161-2.png",
+      "crop_box": [
+        0,
+        0,
+        552,
+        343
+      ],
+      "width": 552,
+      "height": 343,
+      "sha256": "7f569ff0fd6dd645bcbd15ddf62fcb55879f9416f1596c669ce1cd263effe57e",
+      "member_tags": [
+        {
+          "id": "7C-1.5.2.2.3",
+          "name": "K C Varughese"
+        },
+        {
+          "id": "7C-1.5.2.2.3S",
+          "name": "Achiamma Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p161-gallery-02.png",
+      "title": "K. V. Jacob and Mary Jacob",
+      "book_page": 161,
+      "pdf_page": 37,
+      "source_image": "161-2.png",
+      "crop_box": [
+        563,
+        0,
+        1023,
+        343
+      ],
+      "width": 460,
+      "height": 343,
+      "sha256": "82679533d1bce0920928e866df541a479df6b2f6cbcbaea3374243c49311d25e",
+      "member_tags": [
+        {
+          "id": "8C-1.5.2.2.3.1",
+          "name": "K V Jacob (Babu)"
+        },
+        {
+          "id": "8C-1.5.2.2.3.1S",
+          "name": "Mary Jacob"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p161-gallery-03.png",
+      "title": "Sharron, Varghese, Rishon, Susan and Joann",
+      "book_page": 161,
+      "pdf_page": 37,
+      "source_image": "161-2.png",
+      "crop_box": [
+        0,
+        415,
+        1023,
+        849
+      ],
+      "width": 1023,
+      "height": 434,
+      "sha256": "1b7d750555adc27bc5db6e8458aa3db3543c5bdf295fa27b938651310175c590",
+      "member_tags": [],
+      "notes": "Caption names have no confirmed member-ID mapping."
+    },
+    {
+      "filename": "cheriavelloor-p161-gallery-04.png",
+      "title": "Varghese Jacob and family",
+      "book_page": 161,
+      "pdf_page": 37,
+      "source_image": "161-2.png",
+      "crop_box": [
+        0,
+        891,
+        537,
+        1336
+      ],
+      "width": 537,
+      "height": 445,
+      "sha256": "a5f6d81d6d26d352f10a9db35b60f256c802d326a0716cc9fd61b7c31b1b3150",
+      "member_tags": [
+        {
+          "id": "9C-1.5.2.2.3.1.1",
+          "name": "Varghese Jacob (Prasanth)"
+        },
+        {
+          "id": "9C-1.5.2.2.3.1.1S",
+          "name": "Geena"
+        },
+        {
+          "id": "10C-1.5.2.2.3.1.1.1",
+          "name": "Mannah Mary Varghese"
+        },
+        {
+          "id": "10C-1.5.2.2.3.1.1.2",
+          "name": "Noah Jacob Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p161-gallery-05.png",
+      "title": "Blessy, Jonah and Philip Jacob",
+      "book_page": 161,
+      "pdf_page": 37,
+      "source_image": "161-2.png",
+      "crop_box": [
+        547,
+        891,
+        1023,
+        1336
+      ],
+      "width": 476,
+      "height": 445,
+      "sha256": "1e92ae2c091d47319c2a7b136540a7e06c3c398a5960e7ca8140f8b3e0a3ca13",
+      "member_tags": [
+        {
+          "id": "9C-1.5.2.2.3.1.2",
+          "name": "Philip Jacob (Prakash)"
+        },
+        {
+          "id": "9C-1.5.2.2.3.1.2S",
+          "name": "Blessy"
+        },
+        {
+          "id": "10C-1.5.2.2.3.1.2.1",
+          "name": "Jonnah Jacob Philip"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p163-gallery-01.png",
+      "title": "Thomas Kurian and Sosamma",
+      "book_page": 163,
+      "pdf_page": 39,
+      "source_image": "163-2.png",
+      "crop_box": null,
+      "width": 1023,
+      "height": 595,
+      "sha256": "8ff72e4774da38df0597753b708453be47b88f7ed53926e578f18afa239c54bf",
+      "member_tags": [
+        {
+          "id": "7C-1.5.2.3.2",
+          "name": "Thomas Kurian (George)"
+        },
+        {
+          "id": "7C-1.5.2.3.2S",
+          "name": "Sossamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p164-gallery-01.png",
+      "title": "Mathew Mathai and Thankamma",
+      "book_page": 164,
+      "pdf_page": 40,
+      "source_image": "164-3.png",
+      "crop_box": [
+        36,
+        248,
+        512,
+        789
+      ],
+      "width": 476,
+      "height": 541,
+      "sha256": "668220cd6961398b1cf842bac923b028f234882b0c5494a38ca44ba77180ea70",
+      "member_tags": [
+        {
+          "id": "7C-1.5.3.1.1",
+          "name": "M M Mathai (Kunjachan)"
+        },
+        {
+          "id": "7C-1.5.3.1.1S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p164-gallery-02.png",
+      "title": "M. M. Mathai and wife",
+      "book_page": 164,
+      "pdf_page": 40,
+      "source_image": "164-3.png",
+      "crop_box": [
+        526,
+        248,
+        992,
+        789
+      ],
+      "width": 466,
+      "height": 541,
+      "sha256": "92af6ddf572d34df830870a28f0475e77ea6fb01801fca3b86e06773d722ca6e",
+      "member_tags": [
+        {
+          "id": "7C-1.5.3.1.2",
+          "name": "M M Mathai (Kunjukutty)"
+        }
+      ],
+      "notes": "Caption names the wife Thankamma; biography names Mariamma. Spouse identity left for review."
+    },
+    {
+      "filename": "cheriavelloor-p164-gallery-03.png",
+      "title": "M. M. Joseph and Aleyamma",
+      "book_page": 164,
+      "pdf_page": 40,
+      "source_image": "164-3.png",
+      "crop_box": [
+        263,
+        899,
+        771,
+        1289
+      ],
+      "width": 508,
+      "height": 390,
+      "sha256": "13094334fc411f944d058ba773c843376381f487aa418ae69d505ba3ead3376d",
+      "member_tags": [
+        {
+          "id": "7C-1.5.3.1.3",
+          "name": "M M Joseph"
+        },
+        {
+          "id": "7C-1.5.3.1.3S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p166-gallery-01.png",
+      "title": "John Thomas (Moni) and family",
+      "book_page": 166,
+      "pdf_page": 42,
+      "source_image": "166-3.png",
+      "crop_box": null,
+      "width": 1400,
+      "height": 989,
+      "sha256": "be11bc598aa5c274513008b70018385a680d98a7ddf72fec37433ea8f9262af2",
+      "member_tags": [
+        {
+          "id": "8C-1.6.1.1.1.1",
+          "name": "John Thomas"
+        },
+        {
+          "id": "8C-1.6.1.1.1.1S",
+          "name": "Sosamma John"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p167-gallery-01.png",
+      "title": "Yohannan Varghese and Annamma",
+      "book_page": 167,
+      "pdf_page": 43,
+      "source_image": "167-2.png",
+      "crop_box": null,
+      "width": 501,
+      "height": 347,
+      "sha256": "1ee0b6b7e13159d7e22ae3bc4bfc749bb81b6d4c3ef22cf815b3258beb1892b9",
+      "member_tags": [
+        {
+          "id": "7C-1.6.1.1.2",
+          "name": "Yohannan Varghese (Kochunnoonny)"
+        },
+        {
+          "id": "7C-1.6.1.1.2S",
+          "name": "Annamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p167-gallery-02.png",
+      "title": "K. V. Varghese, Raji, Rinku and Mebin",
+      "book_page": 167,
+      "pdf_page": 43,
+      "source_image": "167-3.png",
+      "crop_box": null,
+      "width": 673,
+      "height": 444,
+      "sha256": "9a6b4fb574a71727dc2f4fb4070905ea9f35cd2fb3c8c1c7a06334c671702f92",
+      "member_tags": [
+        {
+          "id": "8C-1.6.1.1.2.4",
+          "name": "K V Varughese (Monachan)"
+        },
+        {
+          "id": "8C-1.6.1.1.2.4S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.6.1.1.2.4.1",
+          "name": "Rinku Varghese"
+        },
+        {
+          "id": "9C-1.6.1.1.2.4.2",
+          "name": "Mebin Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p168-gallery-01.png",
+      "title": "Yohannan Philipose and family",
+      "book_page": 168,
+      "pdf_page": 44,
+      "source_image": "168-3.png",
+      "crop_box": null,
+      "width": 1023,
+      "height": 675,
+      "sha256": "605d318ac473a96683a2c499577588bad107fb49b1f704e76c34f313ebf144bb",
+      "member_tags": [
+        {
+          "id": "7C-1.6.2.1.3",
+          "name": "Yohannan Philipose (Pappachan)"
+        }
+      ],
+      "notes": "Two marriages in the biography; spouse tag withheld."
+    },
+    {
+      "filename": "cheriavelloor-p171-gallery-01.png",
+      "title": "Sunny (Chandy Varghese) and family",
+      "book_page": 171,
+      "pdf_page": 47,
+      "source_image": "171-2.png",
+      "crop_box": null,
+      "width": 1085,
+      "height": 632,
+      "sha256": "4936b38bf33f15cb25cb6ce8cdff90d192f1a2a9a680023614d70d0aedb13a80",
+      "member_tags": [
+        {
+          "id": "9C-1.7.3.1.2.1.2",
+          "name": "Chandy Varughese (Sunny)"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p172-gallery-01.png",
+      "title": "A. P. Abraham (Avarachan)",
+      "book_page": 172,
+      "pdf_page": 48,
+      "source_image": "172-3.png",
+      "crop_box": null,
+      "width": 663,
+      "height": 378,
+      "sha256": "93db7c2887011605c78521ec8a9fd1ca6e8b212a7ba6f24777a06c58d24be421",
+      "member_tags": [],
+      "notes": "Printed ID conflicts with Supabase name; gallery association withheld."
+    },
+    {
+      "filename": "cheriavelloor-p172-gallery-02.png",
+      "title": "A. P. Thomas and family",
+      "book_page": 172,
+      "pdf_page": 48,
+      "source_image": "172-5.png",
+      "crop_box": null,
+      "width": 682,
+      "height": 512,
+      "sha256": "ea60959f4da824659b4947a6090325e2150d58e7715e9631538db0ec34fe44cb",
+      "member_tags": [
+        {
+          "id": "7C-1.7.3.2.3",
+          "name": "A P Thomas (Kunjukutty)"
+        }
+      ],
+      "notes": "Memorial inset composition retained intact."
+    },
+    {
+      "filename": "cheriavelloor-p173-gallery-01.png",
+      "title": "A. T. Philipose and family",
+      "book_page": 173,
+      "pdf_page": 49,
+      "source_image": "173-2.png",
+      "crop_box": null,
+      "width": 687,
+      "height": 407,
+      "sha256": "e562f5c40cf97b615c6d6e1a3842161b67c398d5bfdda8ed22c63afd2e972465",
+      "member_tags": [
+        {
+          "id": "8C-1.7.3.2.3.1",
+          "name": "A T Philipose (Ponnachan)"
+        },
+        {
+          "id": "8C-1.7.3.2.3.1S",
+          "name": "Elsy Philipose"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p173-gallery-02.png",
+      "title": "A. T. Abraham and family",
+      "book_page": 173,
+      "pdf_page": 49,
+      "source_image": "173-3.png",
+      "crop_box": null,
+      "width": 691,
+      "height": 461,
+      "sha256": "36652f9db62ced930270d48d09d5ba11eed7183257b3fa6959d4b3a1c300b3b4",
+      "member_tags": [
+        {
+          "id": "8C-1.7.3.2.3.3",
+          "name": "A T Abraham (Achankunju)"
+        },
+        {
+          "id": "8C-1.7.3.2.3.3S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.7.3.2.3.3.1",
+          "name": "Sachin Abraham"
+        },
+        {
+          "id": "9C-1.7.3.2.3.3.2",
+          "name": "Sani Anna Abraham"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-01.png",
+      "title": "Itty Paulose and Mariamma",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        338,
+        43,
+        685,
+        321
+      ],
+      "width": 347,
+      "height": 278,
+      "sha256": "bd7ec1dbd7a44251d9c75c6824335d31227a093a08f6b9a08c2d0a3755e1ba86",
+      "member_tags": [
+        {
+          "id": "6C-1.7.4.2",
+          "name": "Itty Paulose"
+        },
+        {
+          "id": "6C-1.7.4.2S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-02.png",
+      "title": "K. P. Paulose and Rajamma",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        53,
+        437,
+        328,
+        658
+      ],
+      "width": 275,
+      "height": 221,
+      "sha256": "704c37b2497b50c3c6067fed26d7acf62881cbe40669202c38e3bc1410b66a05",
+      "member_tags": [
+        {
+          "id": "7C-1.7.4.2.3",
+          "name": "K.P Poulose"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-03.png",
+      "title": "K. P. Varghese and Ammini Varghese",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        380,
+        437,
+        655,
+        658
+      ],
+      "width": 275,
+      "height": 221,
+      "sha256": "688885dc62d38c09c07735f5a61f87760a8934d005f9456c5eb14d97bd911098",
+      "member_tags": [
+        {
+          "id": "7C-1.7.4.2.1",
+          "name": "K.P Varughese"
+        },
+        {
+          "id": "7C-1.7.4.2.1S",
+          "name": "Ammini Varghse"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-04.png",
+      "title": "K. P. George and Thankamma George",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        707,
+        437,
+        982,
+        658
+      ],
+      "width": 275,
+      "height": 221,
+      "sha256": "52bec9cff2059423a9b1ce068130b328b5f2dda67ca704688812b6013e905c7a",
+      "member_tags": [
+        {
+          "id": "7C-1.7.4.2.2",
+          "name": "K.P George"
+        },
+        {
+          "id": "7C-1.7.4.2.2S",
+          "name": "Thankamma George"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-05.png",
+      "title": "Sunnykutty, Alice, Manu, Elizabeth, Jane and Norah",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        194,
+        761,
+        808,
+        956
+      ],
+      "width": 614,
+      "height": 195,
+      "sha256": "30f434524ef616c97e1f53524f7dd52caeaa5992a67de08611a65e77a1bd08f6",
+      "member_tags": [
+        {
+          "id": "8C-1.7.4.2.2.1",
+          "name": "Sunnykutty George"
+        },
+        {
+          "id": "8C-1.7.4.2.2.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.7.4.2.2.1.1",
+          "name": "Manu K. Sunny(Infosys)"
+        },
+        {
+          "id": "9C-1.7.4.2.2.1.2",
+          "name": "Elizabeth K. Sunny"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p176-gallery-06.png",
+      "title": "Saji, Silva, Shilpa and Sherin",
+      "book_page": 176,
+      "pdf_page": 52,
+      "source_image": "176-3.png",
+      "crop_box": [
+        256,
+        1052,
+        762,
+        1335
+      ],
+      "width": 506,
+      "height": 283,
+      "sha256": "f255190bd6b417b90ae750aacf6b9e2ad1fbe22ef8a795314dfca7f130e29a24",
+      "member_tags": [
+        {
+          "id": "8C-1.7.4.2.2.2",
+          "name": "Poulose K. George(Saji)"
+        },
+        {
+          "id": "8C-1.7.4.2.2.2S",
+          "name": "Unknown"
+        },
+        {
+          "id": "9C-1.7.4.2.2.2.1",
+          "name": "SilpaPoulose"
+        },
+        {
+          "id": "9C-1.7.4.2.2.2.2",
+          "name": "SharinPoulose"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p177-gallery-01.png",
+      "title": "Ammini Varghese, Moncy, Lilly, Alan and Alvin",
+      "book_page": 177,
+      "pdf_page": 53,
+      "source_image": "177-2.png",
+      "crop_box": null,
+      "width": 1191,
+      "height": 794,
+      "sha256": "4a1be4285d3f65c0eb9154b49f384ca5382cc9be83c0934c1645ba7d9aa1f58b",
+      "member_tags": [
+        {
+          "id": "8C-1.7.4.2.1.1",
+          "name": "Moncey K Varughese"
+        },
+        {
+          "id": "8C-1.7.4.2.1.1S",
+          "name": "Unknown"
+        },
+        {
+          "id": "7C-1.7.4.2.1S",
+          "name": "Ammini Varghse"
+        },
+        {
+          "id": "9C-1.7.4.2.1.1.1",
+          "name": "Allan K. Moncey"
+        },
+        {
+          "id": "9C-1.7.4.2.1.1.2",
+          "name": "Alwin K. Moncey"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p178-gallery-01.png",
+      "title": "K. P. Philipose and Paul Philip family",
+      "book_page": 178,
+      "pdf_page": 54,
+      "source_image": "178-3.png",
+      "crop_box": null,
+      "width": 1402,
+      "height": 911,
+      "sha256": "7b9ac5570897235fd30edb11c402489ceaeccdad61d5259284d09d998d561490",
+      "member_tags": [
+        {
+          "id": "8C-1.7.5.1.2.2",
+          "name": "K.P.Philipose"
+        },
+        {
+          "id": "8C-1.7.5.1.2.2S",
+          "name": "Rajamma"
+        },
+        {
+          "id": "9C-1.7.5.1.2.2.1",
+          "name": "Paul Philip"
+        },
+        {
+          "id": "9C-1.7.5.1.2.2.1S",
+          "name": "Rinu Mathew"
+        },
+        {
+          "id": "10C-1.7.5.1.2.2.1.1",
+          "name": "Neveha Mary Paul"
+        },
+        {
+          "id": "10C-1.7.5.1.2.2.1.2",
+          "name": "Nicole Elsa Philp"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "cheriavelloor-p180-gallery-01.png",
+      "title": "K. T. Philip and family",
+      "book_page": 180,
+      "pdf_page": 56,
+      "source_image": "180-3.png",
+      "crop_box": null,
+      "width": 1024,
+      "height": 665,
+      "sha256": "8e629ca5812d9ab897b06570affc69770636e7b6d9806a6cda4787d459e99745",
+      "member_tags": [
+        {
+          "id": "7C-1.7.5.5.1",
+          "name": "K.T.Philip(Joykutty)"
+        },
+        {
+          "id": "7C-1.7.5.5.1S",
+          "name": "Unknown"
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}
