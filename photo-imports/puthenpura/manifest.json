@@ -1,0 +1,1929 @@
+{
+  "source_pdf": "4. puthenpura  213-268 final.pdf",
+  "member_photos_added": 35,
+  "family_photos": 38,
+  "existing_photos_preserved": true,
+  "deployment": "Held by user; local commit only; no push or live gallery import",
+  "portraits": [
+    {
+      "member_id": "8D-1.1.1.3.1.1",
+      "name": "T C Jacob",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 218,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.3.1S",
+      "name": "M K Mathew",
+      "basis": "Page 249 caption names Annamma and M K Mathew horizontally; existing relationship confirms the two records",
+      "book_page": 249,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.3.1",
+      "name": "Annamma",
+      "basis": "Page 249 caption names Annamma and M K Mathew horizontally; existing relationship confirms the two records",
+      "book_page": 249,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.2.2.2",
+      "name": "Mathai",
+      "basis": "Page 228 caption names M C Mathai and Marykutty horizontally",
+      "book_page": 228,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.2.2.2S",
+      "name": "Marykutty",
+      "basis": "Page 228 caption names M C Mathai and Marykutty horizontally",
+      "book_page": 228,
+      "status": "ready_to_add",
+      "destination": "7D-1.4.2.2.2S.png"
+    },
+    {
+      "member_id": "8D-2.1.1.1.1.3",
+      "name": "V T Thomas",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 240,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.1.2S",
+      "name": "Saramma",
+      "basis": "Page 245 caption names Saramma and P E Esho horizontally",
+      "book_page": 245,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.1.2.1.1",
+      "name": "N C George",
+      "basis": "Page 216 upper paired caption names Susy George and N C George horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.1.2.1.1S",
+      "name": "Sussy",
+      "basis": "Page 216 upper paired caption names Susy George and N C George horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.1.2",
+      "name": "P E Esho",
+      "basis": "Page 245 caption names Saramma and P E Esho horizontally",
+      "book_page": 245,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-2.1.1.1.2.1",
+      "name": "John Skariya",
+      "basis": "Page 241 caption names John Zachariah and Mariamma horizontally",
+      "book_page": 241,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.1.1.2.1",
+      "name": "Ninan",
+      "basis": "Page 214 paired caption names Ninan and Accamma in horizontal order",
+      "book_page": 214,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-2.1.1.1.2.1S",
+      "name": "Mariyamma Cheriyil",
+      "basis": "Page 241 caption names John Zachariah and Mariamma horizontally",
+      "book_page": 241,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.1.1",
+      "name": "P E Mammen",
+      "basis": "Page 243 upper paired caption names P E Mammen and Aleyamma horizontally",
+      "book_page": 243,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "6D-1.4.2.2",
+      "name": "Chandapilla",
+      "basis": "Page 229 caption names Chandapilla and Mariamma horizontally",
+      "book_page": 229,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.2.2.4",
+      "name": "Chacko",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 229,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.1.3.1.4S",
+      "name": "Sosamma",
+      "basis": "Page 223 paired caption names Abraham Mathai and Sosamma Abraham horizontally",
+      "book_page": 223,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-2.1.4.1.1S",
+      "name": "Aleyamma",
+      "basis": "Page 243 upper paired caption names P E Mammen and Aleyamma horizontally",
+      "book_page": 243,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "6D-1.4.2.2S",
+      "name": "Mariamma",
+      "basis": "Page 229 caption names Chandapilla and Mariamma horizontally",
+      "book_page": 229,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-2.1.4.1.1.1",
+      "name": "George Mammen",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 243,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-2.1.4.1.1.3",
+      "name": "Jacob Mammen",
+      "basis": "Page 243 middle caption lists Jency, Jacob Mammen and Roslin horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "8D-2.1.4.1.1.3.png"
+    },
+    {
+      "member_id": "7D-1.1.3.1.4",
+      "name": "N M Abraham",
+      "basis": "Page 223 paired caption names Abraham Mathai and Sosamma Abraham horizontally",
+      "book_page": 223,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.4.1.1.1",
+      "name": "Thomas Ninan",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 237,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.2.2.3S",
+      "name": "Gracy",
+      "basis": "Page 227 caption names Gracykutty and M C Thomas horizontally",
+      "book_page": 227,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-2.1.4.1.1.3S",
+      "name": "Roseline J Mammen",
+      "basis": "Page 243 middle caption lists Jency, Jacob Mammen and Roslin horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "8D-2.1.4.1.1.3S.png"
+    },
+    {
+      "member_id": "8D-1.1.1.1.2.1S",
+      "name": "Accamma",
+      "basis": "Page 214 paired caption names Ninan and Accamma in horizontal order",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.1.1.2.1S.png"
+    },
+    {
+      "member_id": "7D-1.4.3.4.1",
+      "name": "Thomas Jacob",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.2.2.3",
+      "name": "Thomas",
+      "basis": "Page 227 caption names Gracykutty and M C Thomas horizontally",
+      "book_page": 227,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.4.1.1.1S",
+      "name": "Mariamma Thomas",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 237,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-2.1.4.1.1.3.1",
+      "name": "Jincy Mammen",
+      "basis": "Page 243 middle caption lists Jency, Jacob Mammen and Roslin horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "9D-2.1.4.1.1.3.1.png"
+    },
+    {
+      "member_id": "7D-1.4.4.1.1",
+      "name": "V T Ninan",
+      "basis": "Page 237 upper paired caption names Aleyamma and V T Ninan horizontally",
+      "book_page": 237,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.3.4.2",
+      "name": "Johnson Jacob",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.4.1.1.2.2",
+      "name": "Anwin",
+      "basis": "Page 238 upper caption lists Anupama, Joyamma, V N Varghese and Alwin horizontally; spouse association withheld",
+      "book_page": 238,
+      "status": "ready_to_add",
+      "destination": "9D-1.4.4.1.1.2.2.png"
+    },
+    {
+      "member_id": "7D-1.4.3.4.2S",
+      "name": "Susamma Johnson",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.4.4.1.1S",
+      "name": "Aleyamma",
+      "basis": "Page 237 upper paired caption names Aleyamma and V T Ninan horizontally",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "7D-1.4.4.1.1S.png"
+    },
+    {
+      "member_id": "9D-1.4.4.1.1.1.2",
+      "name": "Vinish Mathew",
+      "basis": "Page 237 family caption lists Vinish, Evania and Shonia; biography resolves duplicated printed ID",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "9D-1.4.4.1.1.1.2.png"
+    },
+    {
+      "member_id": "9D-1.4.4.1.1.1.2S",
+      "name": "Shonia",
+      "basis": "Page 237 family caption lists Vinish, Evania and Shonia; biography resolves duplicated printed ID",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "9D-1.4.4.1.1.1.2S.png"
+    },
+    {
+      "member_id": "7D-1.1.1.2.1",
+      "name": "NG Chacko",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.1.2.1.2",
+      "name": "Jacob Ninan",
+      "basis": "Page 214 bottom caption lists Shaji, Tessy, Ann and Jerry horizontally",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.1.1.2.1.2.png"
+    },
+    {
+      "member_id": "8D-1.1.1.2.1.2",
+      "name": "Rev Dr James N Jacob",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.2.2.1",
+      "name": "Arathana Susan",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.1.2.1.2.1",
+      "name": "Jerry",
+      "basis": "Page 214 bottom caption lists Shaji, Tessy, Ann and Jerry horizontally",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "10D-1.1.1.1.2.1.2.1.png"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.2.2",
+      "name": "Benjamin N George",
+      "basis": "Page 216 Thomas family caption lists Andrew, Isabel, Thomas, Cardine and Benjamin horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.1.1.2.1S",
+      "name": "Aleyamma Chacko",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.1.2.4.2",
+      "name": "Varghese",
+      "basis": "Page 221 paired caption names Aleyamma and Baby horizontally",
+      "book_page": 221,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.2.4.2.2.2",
+      "name": "Joby Wilson Mathews",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.2.4.2.2.2.png"
+    },
+    {
+      "member_id": "8D-1.4.3.4.2.2",
+      "name": "Vinod",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.4.4.1.1.1.1.1",
+      "name": "Nathan T.Vinod",
+      "basis": "Page 237 family caption lists Nethan, Vinod, Nadalia and Sonia in horizontal order",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "10D-1.4.4.1.1.1.1.1.png"
+    },
+    {
+      "member_id": "9D-1.4.3.4.2.1.2",
+      "name": "Nova Jacob",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.4.1.1.2",
+      "name": "V N Varghese",
+      "basis": "Page 238 upper caption lists Anupama, Joyamma, V N Varghese and Alwin horizontally; spouse association withheld",
+      "book_page": 238,
+      "status": "ready_to_add",
+      "destination": "8D-1.4.4.1.1.2.png"
+    },
+    {
+      "member_id": "9D-1.1.1.1.2.1.1",
+      "name": "Eapen Ninan",
+      "basis": "Page 214 caption explicitly separates standing Rohan/Resmi/Priya and sitting Mercy/Sam/Diya/Serah/Eapen",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.1.1.2.1.1.png"
+    },
+    {
+      "member_id": "8D-1.1.2.4.2.2",
+      "name": "Mathews T Varghese",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.2.2.2",
+      "name": "Anika Elsa Thomas",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.2.4.2.2.1",
+      "name": "Siby Wilson Mathews",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.2.1.1",
+      "name": "Bryan Jacob",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.2.1",
+      "name": "Sushil Chacko Jacob",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.1.2.1.1.1",
+      "name": "Rohan Ninan",
+      "basis": "Page 214 caption explicitly separates standing Rohan/Resmi/Priya and sitting Mercy/Sam/Diya/Serah/Eapen",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "10D-1.1.1.1.2.1.1.1.png"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.2.1",
+      "name": "Andrew N George",
+      "basis": "Page 216 Thomas family caption lists Andrew, Isabel, Thomas, Cardine and Benjamin horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "7D-1.1.2.4.2S",
+      "name": "Aleyamma Varghese",
+      "basis": "Page 221 paired caption names Aleyamma and Baby horizontally",
+      "book_page": 221,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.1.2.1.2S",
+      "name": "Ninni",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.2.1S",
+      "name": "Maju Jacob",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.2.2S",
+      "name": "Manju Johnson",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.2.3",
+      "name": "Manju Mary",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.1.2",
+      "name": "Dr Thomas N George",
+      "basis": "Page 216 Thomas family caption lists Andrew, Isabel, Thomas, Cardine and Benjamin horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.2.2",
+      "name": "Sneha Elizabeth Jacob",
+      "basis": "Page 217 caption explicitly lists standing and sitting rows of the four-generation family",
+      "book_page": 217,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.1.2.1.2.1S",
+      "name": "Ann",
+      "basis": "Page 214 bottom caption lists Shaji, Tessy, Ann and Jerry horizontally",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "10D-1.1.1.1.2.1.2.1S.png"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.2.3",
+      "name": "Isabel Susan George",
+      "basis": "Page 216 Thomas family caption lists Andrew, Isabel, Thomas, Cardine and Benjamin horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.4.1.1.1.1S",
+      "name": "Sonia",
+      "basis": "Page 237 family caption lists Nethan, Vinod, Nadalia and Sonia in horizontal order",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "9D-1.4.4.1.1.1.1S.png"
+    },
+    {
+      "member_id": "9D-1.1.1.1.2.1.2S",
+      "name": "Tessy",
+      "basis": "Page 214 bottom caption lists Shaji, Tessy, Ann and Jerry horizontally",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.1.1.2.1.2S.png"
+    },
+    {
+      "member_id": "8D-1.4.3.4.2.1",
+      "name": "Jacob",
+      "basis": "Page 236 caption explicitly separates standing and sitting names in horizontal order",
+      "book_page": 236,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.1.2S",
+      "name": "Dr Caraline",
+      "basis": "Page 216 Thomas family caption lists Andrew, Isabel, Thomas, Cardine and Benjamin horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.2.4.2.2S",
+      "name": "Elizabeth Mathews",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.1.2.1.1.1S",
+      "name": "Resmi",
+      "basis": "Page 214 caption explicitly separates standing Rohan/Resmi/Priya and sitting Mercy/Sam/Diya/Serah/Eapen",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "10D-1.1.1.1.2.1.1.1S.png"
+    },
+    {
+      "member_id": "9D-1.4.4.1.1.1.1",
+      "name": "Vinod Ninan",
+      "basis": "Page 237 family caption lists Nethan, Vinod, Nadalia and Sonia in horizontal order",
+      "book_page": 237,
+      "status": "ready_to_add",
+      "destination": "9D-1.4.4.1.1.1.1.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.2",
+      "name": "N A Alexander",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "crop_quality_review"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.1.1",
+      "name": "Jacob N George",
+      "basis": "Page 216 Jacob family caption lists Jacob, Steven, Elizabeth, Mathew and Susan horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.2.4.2.2.1S",
+      "name": "Angel Mary Alex",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.2.4.2.2.1S.png"
+    },
+    {
+      "member_id": "9D-1.1.1.1.2.1.1S",
+      "name": "Mercy",
+      "basis": "Page 214 caption explicitly separates standing Rohan/Resmi/Priya and sitting Mercy/Sam/Diya/Serah/Eapen",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "9D-1.1.1.1.2.1.1S.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.5S",
+      "name": "Leelamma",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.5S.png"
+    },
+    {
+      "member_id": "7D-1.4.3.4.1S",
+      "name": "Rachel Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.1.2.1",
+      "name": "Amil Thomas Philip",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.2",
+      "name": "Philip Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.1",
+      "name": "Jacob Joseph",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.3",
+      "name": "Saju Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.1S",
+      "name": "Jaisy",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.1.2",
+      "name": "Steven N George",
+      "basis": "Page 216 Jacob family caption lists Jacob, Steven, Elizabeth, Mathew and Susan horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.1.1.2.1.1.1S",
+      "name": "Susan",
+      "basis": "Page 216 Jacob family caption lists Jacob, Steven, Elizabeth, Mathew and Susan horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.1.1.1",
+      "name": "Ginu Jacob",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.2S",
+      "name": "Beena Philp",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.4.3.4.1.3S",
+      "name": "Laila Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.1.3",
+      "name": "Mathew Joseph George",
+      "basis": "Page 216 Jacob family caption lists Jacob, Steven, Elizabeth, Mathew and Susan horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.1.2.2",
+      "name": "Rohit Joseph Philip",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "10D-1.1.1.2.1.1.1.1",
+      "name": "Elizabeth Linda George",
+      "basis": "Page 216 Jacob family caption lists Jacob, Steven, Elizabeth, Mathew and Susan horizontally",
+      "book_page": 216,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.4",
+      "name": "N A Jameskutty",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.4.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.5",
+      "name": "N A Georgekutty",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "9D-1.4.3.4.1.3.2",
+      "name": "Steve Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.3",
+      "name": "N A Abraham",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.3.png"
+    },
+    {
+      "member_id": "9D-1.4.3.4.1.3.1",
+      "name": "Swetha Thomas",
+      "basis": "Page 235 separate upper memorial label and captioned standing/sitting rows",
+      "book_page": 235,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "5D-2.1.1",
+      "name": "Thommy Azhakanal Cheriyil",
+      "basis": "Standalone portrait with printed name/ID caption",
+      "book_page": 239,
+      "status": "existing_photo_preserved"
+    },
+    {
+      "member_id": "11D-1.1.1.1.2.1.1.1.1",
+      "name": "Sam Eapen Ninan",
+      "basis": "Page 214 caption explicitly separates standing Rohan/Resmi/Priya and sitting Mercy/Sam/Diya/Serah/Eapen",
+      "book_page": 214,
+      "status": "ready_to_add",
+      "destination": "11D-1.1.1.1.2.1.1.1.1.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.1",
+      "name": "Mathew Abraham",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.1.png"
+    },
+    {
+      "member_id": "10D-1.1.2.4.2.2.1.1",
+      "name": "Aiden Siby Mathews",
+      "basis": "Page 221 caption names Joby, Elizabeth, Mathews, Siby, Aiden and Angel in horizontal order",
+      "book_page": 221,
+      "status": "ready_to_add",
+      "destination": "10D-1.1.2.4.2.2.1.1.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.4S",
+      "name": "Anitha",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "crop_quality_review"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.2S",
+      "name": "Sussamma",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.2S.png"
+    },
+    {
+      "member_id": "8D-2.1.4.1.1.2",
+      "name": "Eapen Jacob",
+      "basis": "Page 243 lower-left caption lists Juby, Juna, Mariamma and Eappen horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "8D-2.1.4.1.1.2.png"
+    },
+    {
+      "member_id": "9D-2.1.4.1.1.2.1",
+      "name": "Juby John",
+      "basis": "Page 243 lower-left caption lists Juby, Juna, Mariamma and Eappen horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "9D-2.1.4.1.1.2.1.png"
+    },
+    {
+      "member_id": "8D-1.1.3.1.4.3S",
+      "name": "K S Theyamma",
+      "basis": "Page 223 caption explicitly says standing and sitting left to right",
+      "book_page": 223,
+      "status": "ready_to_add",
+      "destination": "8D-1.1.3.1.4.3S.png"
+    },
+    {
+      "member_id": "9D-2.1.4.1.1.2.2",
+      "name": "Jena Mammen",
+      "basis": "Page 243 lower-left caption lists Juby, Juna, Mariamma and Eappen horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "9D-2.1.4.1.1.2.2.png"
+    },
+    {
+      "member_id": "8D-2.1.4.1.1.2S",
+      "name": "Mariyamma Mammen",
+      "basis": "Page 243 lower-left caption lists Juby, Juna, Mariamma and Eappen horizontally",
+      "book_page": 243,
+      "status": "ready_to_add",
+      "destination": "8D-2.1.4.1.1.2S.png"
+    }
+  ],
+  "gallery": [
+    {
+      "filename": "puthenpura-p214-gallery-01.png",
+      "title": "Ninan and Accamma",
+      "book_page": 214,
+      "pdf_page": 2,
+      "source_image": "214-3.png",
+      "crop_box": [
+        21,
+        18,
+        1005,
+        400
+      ],
+      "width": 984,
+      "height": 382,
+      "sha256": "ab1a093f8de7961fdd9dcbc6985a4d51fee977ec7a40cfce1b43427228171b42",
+      "member_tags": [
+        {
+          "id": "8D-1.1.1.1.2.1",
+          "name": "Ninan"
+        },
+        {
+          "id": "8D-1.1.1.1.2.1S",
+          "name": "Accamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p214-gallery-02.png",
+      "title": "Eapen Ninan and family",
+      "book_page": 214,
+      "pdf_page": 2,
+      "source_image": "214-3.png",
+      "crop_box": [
+        113,
+        410,
+        906,
+        934
+      ],
+      "width": 793,
+      "height": 524,
+      "sha256": "96c66637a7c8311504f8b0fff748da9524d2e606108e38a9c92910695add0e9b",
+      "member_tags": [
+        {
+          "id": "9D-1.1.1.1.2.1.1",
+          "name": "Eapen Ninan"
+        },
+        {
+          "id": "9D-1.1.1.1.2.1.1S",
+          "name": "Mercy"
+        },
+        {
+          "id": "10D-1.1.1.1.2.1.1.1",
+          "name": "Rohan Ninan"
+        },
+        {
+          "id": "10D-1.1.1.1.2.1.1.1S",
+          "name": "Resmi"
+        },
+        {
+          "id": "11D-1.1.1.1.2.1.1.1.1",
+          "name": "Sam Eapen Ninan"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p214-gallery-03.png",
+      "title": "Shaji Jacob Ninan, Tessy, Ann and Jerry",
+      "book_page": 214,
+      "pdf_page": 2,
+      "source_image": "214-3.png",
+      "crop_box": [
+        21,
+        938,
+        1009,
+        1299
+      ],
+      "width": 988,
+      "height": 361,
+      "sha256": "d99b26fad449cc4268c64413d1e0d90826bc3d0f3b79f53528380b54673ea30b",
+      "member_tags": [
+        {
+          "id": "9D-1.1.1.1.2.1.2",
+          "name": "Jacob Ninan"
+        },
+        {
+          "id": "9D-1.1.1.1.2.1.2S",
+          "name": "Tessy"
+        },
+        {
+          "id": "10D-1.1.1.1.2.1.2.1",
+          "name": "Jerry"
+        },
+        {
+          "id": "10D-1.1.1.1.2.1.2.1S",
+          "name": "Ann"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p216-gallery-01.png",
+      "title": "Susy George and N. C. George",
+      "book_page": 216,
+      "pdf_page": 4,
+      "source_image": "216-3.png",
+      "crop_box": [
+        33,
+        22,
+        995,
+        470
+      ],
+      "width": 962,
+      "height": 448,
+      "sha256": "3803e5fabb4a27168fc430fd66d7107c8d4692cb1e3a7cc74299f7b47907ce15",
+      "member_tags": [
+        {
+          "id": "8D-1.1.1.2.1.1",
+          "name": "N C George"
+        },
+        {
+          "id": "8D-1.1.1.2.1.1S",
+          "name": "Sussy"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p216-gallery-02.png",
+      "title": "Jacob N. George and family",
+      "book_page": 216,
+      "pdf_page": 4,
+      "source_image": "216-3.png",
+      "crop_box": [
+        35,
+        518,
+        995,
+        892
+      ],
+      "width": 960,
+      "height": 374,
+      "sha256": "cac393198a7b18bdcf607e5789d76a1b695e38a6a7ea3a97bbc32df162047951",
+      "member_tags": [
+        {
+          "id": "9D-1.1.1.2.1.1.1",
+          "name": "Jacob N George"
+        },
+        {
+          "id": "9D-1.1.1.2.1.1.1S",
+          "name": "Susan"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.1.1",
+          "name": "Elizabeth Linda George"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.1.2",
+          "name": "Steven N George"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.1.3",
+          "name": "Mathew Joseph George"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p216-gallery-03.png",
+      "title": "Thomas N. George and family",
+      "book_page": 216,
+      "pdf_page": 4,
+      "source_image": "216-3.png",
+      "crop_box": [
+        36,
+        943,
+        996,
+        1314
+      ],
+      "width": 960,
+      "height": 371,
+      "sha256": "d674bbc28a3a32ec45137fd2e3ac3fe20225a7e987d2a12a38e5967fe5e0ad9c",
+      "member_tags": [
+        {
+          "id": "9D-1.1.1.2.1.1.2",
+          "name": "Dr Thomas N George"
+        },
+        {
+          "id": "9D-1.1.1.2.1.1.2S",
+          "name": "Dr Caraline"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.2.1",
+          "name": "Andrew N George"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.2.2",
+          "name": "Benjamin N George"
+        },
+        {
+          "id": "10D-1.1.1.2.1.1.2.3",
+          "name": "Isabel Susan George"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p217-gallery-01.png",
+      "title": "Rev. Dr. James N. Jacob family, four generations",
+      "book_page": 217,
+      "pdf_page": 5,
+      "source_image": "217-2.png",
+      "crop_box": null,
+      "width": 1019,
+      "height": 610,
+      "sha256": "fa6824168521a84921f10825a8eaf24a65e200da55953e22eab7dd1ecf32424e",
+      "member_tags": [
+        {
+          "id": "8D-1.1.1.2.1.2",
+          "name": "Rev Dr James N Jacob"
+        },
+        {
+          "id": "8D-1.1.1.2.1.2S",
+          "name": "Ninni"
+        },
+        {
+          "id": "7D-1.1.1.2.1",
+          "name": "NG Chacko"
+        },
+        {
+          "id": "7D-1.1.1.2.1S",
+          "name": "Aleyamma Chacko"
+        },
+        {
+          "id": "9D-1.1.1.2.1.2.1",
+          "name": "Sushil Chacko Jacob"
+        }
+      ],
+      "notes": "Memorial family composition retained intact."
+    },
+    {
+      "filename": "puthenpura-p218-gallery-01.png",
+      "title": "T. C. Jacob, Thuruthippallil Glenvans family",
+      "book_page": 218,
+      "pdf_page": 6,
+      "source_image": "218-3.png",
+      "crop_box": [
+        0,
+        746,
+        1023,
+        1271
+      ],
+      "width": 1023,
+      "height": 525,
+      "sha256": "150782bd81d2c461756a7e814bf7124b90747ef187d6f7bd03d2e8e80a92aee1",
+      "member_tags": [
+        {
+          "id": "8D-1.1.1.3.1.1",
+          "name": "T C Jacob"
+        },
+        {
+          "id": "8D-1.1.1.3.1.1S",
+          "name": "Saramma Jacob"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p221-gallery-01.png",
+      "title": "Joby, Elizabeth, Mathews T. Varghese, Siby, Aiden and Angel",
+      "book_page": 221,
+      "pdf_page": 9,
+      "source_image": "221-2.png",
+      "crop_box": null,
+      "width": 1028,
+      "height": 643,
+      "sha256": "e2f42bbd4bc0620d07e993d05bb26d1c5401d0c15e60067b71dccc4f1fe78bc4",
+      "member_tags": [
+        {
+          "id": "8D-1.1.2.4.2.2",
+          "name": "Mathews T Varghese"
+        },
+        {
+          "id": "8D-1.1.2.4.2.2S",
+          "name": "Elizabeth Mathews"
+        },
+        {
+          "id": "9D-1.1.2.4.2.2.2",
+          "name": "Joby Wilson Mathews"
+        },
+        {
+          "id": "9D-1.1.2.4.2.2.1",
+          "name": "Siby Wilson Mathews"
+        },
+        {
+          "id": "9D-1.1.2.4.2.2.1S",
+          "name": "Angel Mary Alex"
+        },
+        {
+          "id": "10D-1.1.2.4.2.2.1.1",
+          "name": "Aiden Siby Mathews"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p221-gallery-02.png",
+      "title": "Aleyamma and Baby Varghese",
+      "book_page": 221,
+      "pdf_page": 9,
+      "source_image": "221-3.png",
+      "crop_box": null,
+      "width": 412,
+      "height": 237,
+      "sha256": "abc88c9b8fe76d60ca955007eb7844e2694458a51a2aeaee8c28211461681217",
+      "member_tags": [
+        {
+          "id": "7D-1.1.2.4.2",
+          "name": "Varghese"
+        },
+        {
+          "id": "7D-1.1.2.4.2S",
+          "name": "Aleyamma Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p223-gallery-01.png",
+      "title": "Abraham Mathai and Sosamma Abraham",
+      "book_page": 223,
+      "pdf_page": 11,
+      "source_image": "223-3.png",
+      "crop_box": null,
+      "width": 713,
+      "height": 448,
+      "sha256": "9e47730ba6326d358e403e4ca3c432bc2c2a7bceeb61bf8edad21a9806947f6f",
+      "member_tags": [
+        {
+          "id": "7D-1.1.3.1.4",
+          "name": "N M Abraham"
+        },
+        {
+          "id": "7D-1.1.3.1.4S",
+          "name": "Sosamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p223-gallery-02.png",
+      "title": "N. M. Abraham children and family",
+      "book_page": 223,
+      "pdf_page": 11,
+      "source_image": "223-2.png",
+      "crop_box": null,
+      "width": 1004,
+      "height": 848,
+      "sha256": "91532a4d61c034f298b5070bf75ea8dde728fb5084c0148872f5025b840c3514",
+      "member_tags": [
+        {
+          "id": "8D-1.1.3.1.4.1",
+          "name": "Mathew Abraham"
+        },
+        {
+          "id": "8D-1.1.3.1.4.2",
+          "name": "N A Alexander"
+        },
+        {
+          "id": "8D-1.1.3.1.4.2S",
+          "name": "Sussamma"
+        },
+        {
+          "id": "8D-1.1.3.1.4.3",
+          "name": "N A Abraham"
+        },
+        {
+          "id": "8D-1.1.3.1.4.3S",
+          "name": "K S Theyamma"
+        },
+        {
+          "id": "8D-1.1.3.1.4.4",
+          "name": "N A Jameskutty"
+        },
+        {
+          "id": "8D-1.1.3.1.4.4S",
+          "name": "Anitha"
+        },
+        {
+          "id": "8D-1.1.3.1.4.5",
+          "name": "N A Georgekutty"
+        },
+        {
+          "id": "8D-1.1.3.1.4.5S",
+          "name": "Leelamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p227-gallery-01.png",
+      "title": "Gracykutty and M. C. Thomas",
+      "book_page": 227,
+      "pdf_page": 15,
+      "source_image": "227-2.png",
+      "crop_box": null,
+      "width": 663,
+      "height": 473,
+      "sha256": "660b79bfbead855ee57ac1154c944fcc195423589a575c34347eb4b137b1198e",
+      "member_tags": [
+        {
+          "id": "7D-1.4.2.2.3",
+          "name": "Thomas"
+        },
+        {
+          "id": "7D-1.4.2.2.3S",
+          "name": "Gracy"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p228-gallery-01.png",
+      "title": "M. C. Mathai and Marykutty Mathai",
+      "book_page": 228,
+      "pdf_page": 16,
+      "source_image": "228-3.png",
+      "crop_box": [
+        14,
+        14,
+        1007,
+        1207
+      ],
+      "width": 993,
+      "height": 1193,
+      "sha256": "864bd8d77742fa2000526bed5ffe96a3cb5f790ddbb9943019d215ab876797a8",
+      "member_tags": [
+        {
+          "id": "7D-1.4.2.2.2",
+          "name": "Mathai"
+        },
+        {
+          "id": "7D-1.4.2.2.2S",
+          "name": "Marykutty"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p229-gallery-01.png",
+      "title": "Chandapilla and Mariamma",
+      "book_page": 229,
+      "pdf_page": 17,
+      "source_image": "229-2.png",
+      "crop_box": [
+        24,
+        81,
+        635,
+        472
+      ],
+      "width": 611,
+      "height": 391,
+      "sha256": "93f6864b0b164cd6884766a9179c4ac6612a6fc1a6e56bccf0e7b9083077d656",
+      "member_tags": [
+        {
+          "id": "6D-1.4.2.2",
+          "name": "Chandapilla"
+        },
+        {
+          "id": "6D-1.4.2.2S",
+          "name": "Mariamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p229-gallery-02.png",
+      "title": "M. C. Chacko family",
+      "book_page": 229,
+      "pdf_page": 17,
+      "source_image": "229-2.png",
+      "crop_box": [
+        23,
+        725,
+        1004,
+        1256
+      ],
+      "width": 981,
+      "height": 531,
+      "sha256": "81d3594a4876fb81c1aa094cbc2ad11870638b60d3c897d79016809b7fd36d08",
+      "member_tags": [
+        {
+          "id": "7D-1.4.2.2.4",
+          "name": "Chacko"
+        }
+      ],
+      "notes": "Caption says Mrs Thankamma Chacko; biography names wife Ammukutty. Spouse tag withheld."
+    },
+    {
+      "filename": "puthenpura-p231-gallery-01.png",
+      "title": "Rachel Thomas Kunjamma and V. T. Thomas Baby",
+      "book_page": 231,
+      "pdf_page": 19,
+      "source_image": "231-2.png",
+      "crop_box": null,
+      "width": 1021,
+      "height": 673,
+      "sha256": "020aa1aca4c35d2ef925514d35a770c628825be1922bce65144f29f3e94d9c55",
+      "member_tags": [
+        {
+          "id": "7D-1.4.3.1.1",
+          "name": "V T Thomas"
+        },
+        {
+          "id": "7D-1.4.3.1.1S",
+          "name": "Kunjamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p233-gallery-01.png",
+      "title": "Thomas T. Thuruthippally family",
+      "book_page": 233,
+      "pdf_page": 21,
+      "source_image": "233-2.png",
+      "crop_box": null,
+      "width": 1030,
+      "height": 699,
+      "sha256": "6a4bd6543ebe27e7b279f1868aca53224a9f45eb7f48f9225680af828916592d",
+      "member_tags": [],
+      "notes": "Memorial composition retained intact. Printed member ID belongs to Joseph T. Thuruthippally, while caption names Thomas T.; association withheld for review."
+    },
+    {
+      "filename": "puthenpura-p234-gallery-01.png",
+      "title": "V. T. Joseph Thampy and family",
+      "book_page": 234,
+      "pdf_page": 22,
+      "source_image": "234-3.png",
+      "crop_box": null,
+      "width": 1027,
+      "height": 643,
+      "sha256": "5fdb0058233a6a4f0363ad4efad11d8202562a35cbd9f92eb0689f8f5cbce579",
+      "member_tags": [
+        {
+          "id": "7D-1.4.3.3.3",
+          "name": "V T Joseph"
+        },
+        {
+          "id": "7D-1.4.3.3.3S",
+          "name": "Sosamma"
+        },
+        {
+          "id": "8D-1.4.3.3.3.1",
+          "name": "Thomas T Joseph"
+        },
+        {
+          "id": "8D-1.4.3.3.3.1S",
+          "name": "Annamma Thomas"
+        },
+        {
+          "id": "8D-1.4.3.3.3.2",
+          "name": "Bobby Joseph"
+        },
+        {
+          "id": "8D-1.4.3.3.3.2S",
+          "name": "Finny Mary Thomas"
+        },
+        {
+          "id": "9D-1.4.3.3.3.1.1",
+          "name": "Jose Thomas"
+        },
+        {
+          "id": "9D-1.4.3.3.3.1.1S",
+          "name": "Jincy"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p235-gallery-01.png",
+      "title": "Thomas Jacob Thomaskutty and family",
+      "book_page": 235,
+      "pdf_page": 23,
+      "source_image": "235-2.png",
+      "crop_box": null,
+      "width": 1391,
+      "height": 988,
+      "sha256": "f22c9b378f9cdbba080fe21e24598e11cda6ffdc6b274a6936ff09856c40dcee",
+      "member_tags": [
+        {
+          "id": "7D-1.4.3.4.1",
+          "name": "Thomas Jacob"
+        },
+        {
+          "id": "7D-1.4.3.4.1S",
+          "name": "Rachel Thomas"
+        },
+        {
+          "id": "8D-1.4.3.4.1.1",
+          "name": "Jacob Joseph"
+        },
+        {
+          "id": "8D-1.4.3.4.1.1S",
+          "name": "Jaisy"
+        },
+        {
+          "id": "8D-1.4.3.4.1.2",
+          "name": "Philip Thomas"
+        },
+        {
+          "id": "8D-1.4.3.4.1.2S",
+          "name": "Beena Philp"
+        },
+        {
+          "id": "8D-1.4.3.4.1.3",
+          "name": "Saju Thomas"
+        },
+        {
+          "id": "8D-1.4.3.4.1.3S",
+          "name": "Laila Thomas"
+        }
+      ],
+      "notes": "Memorial composition retained intact."
+    },
+    {
+      "filename": "puthenpura-p236-gallery-01.png",
+      "title": "Johnson Jacob Anandan family",
+      "book_page": 236,
+      "pdf_page": 24,
+      "source_image": "236-3.png",
+      "crop_box": null,
+      "width": 1039,
+      "height": 683,
+      "sha256": "4e0c19a1c42f4b2450f2596d23e5bef56c89e34c5497538c578bca24aa1d4386",
+      "member_tags": [
+        {
+          "id": "7D-1.4.3.4.2",
+          "name": "Johnson Jacob"
+        },
+        {
+          "id": "7D-1.4.3.4.2S",
+          "name": "Susamma Johnson"
+        },
+        {
+          "id": "8D-1.4.3.4.2.1",
+          "name": "Jacob"
+        },
+        {
+          "id": "8D-1.4.3.4.2.1S",
+          "name": "Maju Jacob"
+        },
+        {
+          "id": "8D-1.4.3.4.2.2",
+          "name": "Vinod"
+        },
+        {
+          "id": "8D-1.4.3.4.2.2S",
+          "name": "Manju Johnson"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p237-gallery-01.png",
+      "title": "Aleyamma and V. T. Ninan",
+      "book_page": 237,
+      "pdf_page": 25,
+      "source_image": "237-2.png",
+      "crop_box": [
+        26,
+        36,
+        679,
+        418
+      ],
+      "width": 653,
+      "height": 382,
+      "sha256": "b6cc6f36e1c2a894600640d3be2a57814afaf01823423f20f33dc26a99e12aed",
+      "member_tags": [
+        {
+          "id": "7D-1.4.4.1.1",
+          "name": "V T Ninan"
+        },
+        {
+          "id": "7D-1.4.4.1.1S",
+          "name": "Aleyamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p237-gallery-02.png",
+      "title": "Vinod Ninan and family",
+      "book_page": 237,
+      "pdf_page": 25,
+      "source_image": "237-2.png",
+      "crop_box": [
+        325,
+        480,
+        994,
+        866
+      ],
+      "width": 669,
+      "height": 386,
+      "sha256": "f56da64d319ef66e334dc54de6a582ca33f056acca0642e9370bcfe901870ec6",
+      "member_tags": [
+        {
+          "id": "9D-1.4.4.1.1.1.1",
+          "name": "Vinod Ninan"
+        },
+        {
+          "id": "9D-1.4.4.1.1.1.1S",
+          "name": "Sonia"
+        },
+        {
+          "id": "10D-1.4.4.1.1.1.1.1",
+          "name": "Nathan T.Vinod"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p237-gallery-03.png",
+      "title": "Vineesh Mathew Thomas and family",
+      "book_page": 237,
+      "pdf_page": 25,
+      "source_image": "237-2.png",
+      "crop_box": [
+        18,
+        940,
+        523,
+        1286
+      ],
+      "width": 505,
+      "height": 346,
+      "sha256": "f3ca7ac9dc8da760dbfb8575f05c960a3a405e027ce7d047bb6a36c6709827e7",
+      "member_tags": [
+        {
+          "id": "9D-1.4.4.1.1.1.2",
+          "name": "Vinish Mathew"
+        },
+        {
+          "id": "9D-1.4.4.1.1.1.2S",
+          "name": "Shonia"
+        }
+      ],
+      "notes": "Caption repeats Vinod ID; link follows distinct Vineesh name and biography."
+    },
+    {
+      "filename": "puthenpura-p237-gallery-04.png",
+      "title": "Manu, Vineetha, Praise and Persis",
+      "book_page": 237,
+      "pdf_page": 25,
+      "source_image": "237-2.png",
+      "crop_box": [
+        541,
+        940,
+        1005,
+        1286
+      ],
+      "width": 464,
+      "height": 346,
+      "sha256": "ff7bb04ad707b20288aa9b0fa69662e72fec215e65f863a066dc52fbfee547eb",
+      "member_tags": [],
+      "notes": "Caption names the family; existing member IDs require review."
+    },
+    {
+      "filename": "puthenpura-p238-gallery-01.png",
+      "title": "Anupama, Joyamma, V. N. Varghese and Alwin",
+      "book_page": 238,
+      "pdf_page": 26,
+      "source_image": "238-3.png",
+      "crop_box": [
+        8,
+        11,
+        1014,
+        602
+      ],
+      "width": 1006,
+      "height": 591,
+      "sha256": "5152e8596dbdddaff62022a6c8c43fb553a4105c8d2344a290a2e7ed6c234155",
+      "member_tags": [
+        {
+          "id": "8D-1.4.4.1.1.2",
+          "name": "V N Varghese"
+        },
+        {
+          "id": "9D-1.4.4.1.1.2.2",
+          "name": "Anwin"
+        }
+      ],
+      "notes": "Two marriages; spouse tag withheld until correct relationship is verified."
+    },
+    {
+      "filename": "puthenpura-p238-gallery-02.png",
+      "title": "Reena, Ava and Chris Varghese",
+      "book_page": 238,
+      "pdf_page": 26,
+      "source_image": "238-3.png",
+      "crop_box": [
+        8,
+        611,
+        1014,
+        1333
+      ],
+      "width": 1006,
+      "height": 722,
+      "sha256": "b5596f201700b78e61c23508399e5ee32533301ece972c2953484709e59a393a",
+      "member_tags": [
+        {
+          "id": "9D-1.4.4.1.1.2.1",
+          "name": "Chris Varghese"
+        },
+        {
+          "id": "9D-1.4.4.1.1.2.1S",
+          "name": "Reena"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p240-gallery-01.png",
+      "title": "V. T. Philip and wife",
+      "book_page": 240,
+      "pdf_page": 28,
+      "source_image": "240-4.png",
+      "crop_box": null,
+      "width": 664,
+      "height": 475,
+      "sha256": "86baecfed90909c56735c849569ddadb76d0f9ea129b389fb8342bda6b2429ec",
+      "member_tags": [
+        {
+          "id": "8D-2.1.1.1.1.4",
+          "name": "V T Philip"
+        },
+        {
+          "id": "8D-2.1.1.1.1.4S",
+          "name": "Marykutty"
+        }
+      ],
+      "notes": "Printed caption ID is inconsistent; V T Philip name and Cheriyil biography establish the family link."
+    },
+    {
+      "filename": "puthenpura-p241-gallery-01.png",
+      "title": "John Zachariah and Mariamma",
+      "book_page": 241,
+      "pdf_page": 29,
+      "source_image": "241-2.png",
+      "crop_box": null,
+      "width": 664,
+      "height": 474,
+      "sha256": "49ee247fca2c334aad256f540c34d26aa5474c4a59f38dd729d065e657395278",
+      "member_tags": [
+        {
+          "id": "8D-2.1.1.1.2.1",
+          "name": "John Skariya"
+        },
+        {
+          "id": "8D-2.1.1.1.2.1S",
+          "name": "Mariyamma Cheriyil"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p243-gallery-01.png",
+      "title": "P. E. Mammen Kunjappi and Aleyamma",
+      "book_page": 243,
+      "pdf_page": 31,
+      "source_image": "243-2.png",
+      "crop_box": null,
+      "width": 649,
+      "height": 388,
+      "sha256": "64ebf96f837b5d979eb9d2f26e2fe0a56c73d7d30eb1f433ded458ee8347d02b",
+      "member_tags": [
+        {
+          "id": "7D-2.1.4.1.1",
+          "name": "P E Mammen"
+        },
+        {
+          "id": "7D-2.1.4.1.1S",
+          "name": "Aleyamma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p243-gallery-02.png",
+      "title": "Juby, Juna, Mariamma and Eappen Jacob",
+      "book_page": 243,
+      "pdf_page": 31,
+      "source_image": "243-3.png",
+      "crop_box": null,
+      "width": 440,
+      "height": 307,
+      "sha256": "4cb4db77ac24a8f87ebea1c12e0dc81ea871d7114cbe3b94a39fd1b208a1e0bf",
+      "member_tags": [
+        {
+          "id": "8D-2.1.4.1.1.2",
+          "name": "Eapen Jacob"
+        },
+        {
+          "id": "8D-2.1.4.1.1.2S",
+          "name": "Mariyamma Mammen"
+        },
+        {
+          "id": "9D-2.1.4.1.1.2.1",
+          "name": "Juby John"
+        },
+        {
+          "id": "9D-2.1.4.1.1.2.2",
+          "name": "Jena Mammen"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p243-gallery-03.png",
+      "title": "George Mammen and family",
+      "book_page": 243,
+      "pdf_page": 31,
+      "source_image": "243-4.png",
+      "crop_box": null,
+      "width": 373,
+      "height": 275,
+      "sha256": "8ba848394bca57c7b54ee8669c6486b3e81ffd99f8fbf4a5928ac45b663ceffe",
+      "member_tags": [
+        {
+          "id": "8D-2.1.4.1.1.1",
+          "name": "George Mammen"
+        },
+        {
+          "id": "8D-2.1.4.1.1.1S",
+          "name": "Aniyamma"
+        },
+        {
+          "id": "9D-2.1.4.1.1.1.1",
+          "name": "Victor M George"
+        },
+        {
+          "id": "9D-2.1.4.1.1.1.1S",
+          "name": "Sneha"
+        },
+        {
+          "id": "9D-2.1.4.1.1.1.2",
+          "name": "Vinu Jacob George"
+        },
+        {
+          "id": "10D-2.1.4.1.1.1.1.1",
+          "name": "Praise George Victor"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p243-gallery-04.png",
+      "title": "Jency, Jacob Mammen and Roslin",
+      "book_page": 243,
+      "pdf_page": 31,
+      "source_image": "243-5.png",
+      "crop_box": null,
+      "width": 1021,
+      "height": 580,
+      "sha256": "44886f259430fe17a00d93be4c0a9dadfaa769ca72d98dd1bf1f08804d670d66",
+      "member_tags": [
+        {
+          "id": "8D-2.1.4.1.1.3",
+          "name": "Jacob Mammen"
+        },
+        {
+          "id": "8D-2.1.4.1.1.3S",
+          "name": "Roseline J Mammen"
+        },
+        {
+          "id": "9D-2.1.4.1.1.3.1",
+          "name": "Jincy Mammen"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p245-gallery-01.png",
+      "title": "Saramma and P. E. Esho",
+      "book_page": 245,
+      "pdf_page": 33,
+      "source_image": "245-2.png",
+      "crop_box": null,
+      "width": 1022,
+      "height": 627,
+      "sha256": "96054e2287eee865c13c03c5c4d68d30faeef8881d8ca566b03e33961ed282e1",
+      "member_tags": [
+        {
+          "id": "7D-2.1.4.1.2",
+          "name": "P E Esho"
+        },
+        {
+          "id": "7D-2.1.4.1.2S",
+          "name": "Saramma"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p246-gallery-01.png",
+      "title": "Roy Koshy and family",
+      "book_page": 246,
+      "pdf_page": 34,
+      "source_image": "246-3.png",
+      "crop_box": null,
+      "width": 1023,
+      "height": 668,
+      "sha256": "fa99b678ee313118765f753a0b7a7c7fb4b46cc07ec6ae51cf334f42ed8169c5",
+      "member_tags": [
+        {
+          "id": "8D-2.1.4.2.2.1",
+          "name": "Roy Koshy"
+        },
+        {
+          "id": "8D-2.1.4.2.2.1S",
+          "name": "Susan Mathew"
+        },
+        {
+          "id": "7D-2.1.4.2.2",
+          "name": "A K Koshy"
+        },
+        {
+          "id": "7D-2.1.4.2.2S",
+          "name": "Saramma Koshy (Dennamma)"
+        },
+        {
+          "id": "9D-2.1.4.2.2.1.1",
+          "name": "Roby Koshy"
+        }
+      ],
+      "notes": "Memorial inset composition retained intact."
+    },
+    {
+      "filename": "puthenpura-p248-gallery-01.png",
+      "title": "Esho Koshy, Saramma, George A. Koshy and family",
+      "book_page": 248,
+      "pdf_page": 36,
+      "source_image": "248-3.png",
+      "crop_box": [
+        0,
+        0,
+        1023,
+        826
+      ],
+      "width": 1023,
+      "height": 826,
+      "sha256": "ccc05b930ca46a96699e38b603538eacd0c7e85ab2f9f4bb72434668cc43c342",
+      "member_tags": [
+        {
+          "id": "6D-2.1.4.2",
+          "name": "Esho Koshy"
+        },
+        {
+          "id": "6D-2.1.4.2S",
+          "name": "Saramma"
+        },
+        {
+          "id": "7D-2.1.4.2.6",
+          "name": "George A Koshy"
+        },
+        {
+          "id": "7D-2.1.4.2.6S",
+          "name": "Sosamma"
+        }
+      ],
+      "notes": "Memorial inset composition retained intact."
+    },
+    {
+      "filename": "puthenpura-p248-gallery-02.png",
+      "title": "Jacob George and Ani Varghese with family",
+      "book_page": 248,
+      "pdf_page": 36,
+      "source_image": "248-3.png",
+      "crop_box": [
+        4,
+        874,
+        1018,
+        1321
+      ],
+      "width": 1014,
+      "height": 447,
+      "sha256": "a3c46f804759023f16d912892d3277c6cb8244d9b22d3e45216a4379af45ba45",
+      "member_tags": [
+        {
+          "id": "8D-2.1.4.2.6.1",
+          "name": "Jacob George"
+        },
+        {
+          "id": "8D-2.1.4.2.6.1S",
+          "name": "Ani Varghese"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "filename": "puthenpura-p249-gallery-01.png",
+      "title": "Annamma Mathew and M. K. Mathew Mathukutty",
+      "book_page": 249,
+      "pdf_page": 37,
+      "source_image": "249-2.png",
+      "crop_box": null,
+      "width": 1049,
+      "height": 690,
+      "sha256": "c51e2008f63c9789827876c19c14ebdcb0b5f4c40ca6b6b95a0a4e3bb9e8b622",
+      "member_tags": [
+        {
+          "id": "7D-2.1.4.3.1",
+          "name": "Annamma"
+        },
+        {
+          "id": "7D-2.1.4.3.1S",
+          "name": "M K Mathew"
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}
